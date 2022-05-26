@@ -1,5 +1,5 @@
-## Blocks
+### Blocks
 * Clay and Fireclay [Crucible](Crucible)
 
-## Items
+### Items
 * [Ore Bits](Ore-Bits)
