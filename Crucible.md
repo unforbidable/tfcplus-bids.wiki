@@ -42,7 +42,7 @@ Capabilities of all crucibles:
 |Crucible|Input|Size|Max Volume|Max Temp|Notes|
 |---|---|---|---|---|---|
 |Classic|1 item|Any|3000|?|Can catch pig iron|
-|Clay|4 stacks|Small only|1500|1100|Cannot smelt a whole anvil|
+|Clay|4 stacks|Small only|1500|1100|Cannot smelt larger items (anvil)|
 |Fireclay|12 stacks|Any|3000|1800||
 
 ### More on the temperature
@@ -60,5 +60,5 @@ Solid input materials are heated up from the heat source, as well as from any mo
 * Fireclay crucible has a gray color as to be distinguished from classic TFC crucible
 
 ### Planned features
-* Clay crucible will replace the smelting of ores in kilns
+* Clay crucible will replace the smelting of ores in kilns which will be disabled
 * Fireclay crucible will be able to catch pig iron under a blast furnace (pending TFC API interface)
