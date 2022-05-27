@@ -55,6 +55,16 @@ Molten metals inside the crucible are heated or kept hot from the heat source. A
 
 Solid input materials are heated up from the heat source, as well as from any molten metals inside the crucible that have higher temperature. This means that smelting additional ores in a crucible that already contains molten metals will progress faster. How much faster depends on the properties of the materials. For example smelting Copper ore into a tiny amount of molten Tin will help only marginally.
 
+Bellow is some rough estimation of alloying Bronze depending on amount and additional air flow:
+|Amount|No interaction|Blowpipe|Manual bellows|
+|---|---|---|---|
+|700|10h|7h|5h|
+|1400|14h|10h|7h|
+
+When alloying Bronze, it is recommended to increase the air flow after the temperature reaches Orange in order to speed up the last stage of melting.
+A blowpipe is suitable for a few ingots worth of Bronze, however for a larger amount bellows are recommended.
+For alloys of higher tier than Bronze, automatic bellows are necessary to reach the melting temperature.
+
 ### Notes
 * Fireclay crucible has a blueish/gray color as to be distinguished from classic TFC crucible
 
