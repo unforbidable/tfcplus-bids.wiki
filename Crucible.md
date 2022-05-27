@@ -69,5 +69,6 @@ For alloys of higher tier than Bronze, automatic bellows are necessary to reach 
 * Fireclay crucible has a blueish/gray color as to be distinguished from classic TFC crucible
 
 ### Planned features
+* Native metal ore chunks will smelt faster, as well as ready ingots of metal
 * Clay crucible will replace the smelting of ores in kilns which will be disabled
 * Fireclay crucible will be able to catch pig iron under a blast furnace (pending TFC API interface)
