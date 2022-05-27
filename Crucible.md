@@ -1,6 +1,6 @@
 ### Description
 
-Clay crucible and Fireclay crucible offer an alternative mechanics for smelting ores and alloying compared to a classic TFC crucible. While the clay crucible is available in the Stone Age as well, it has limited capabilities.
+Clay crucible and Fireclay crucible offer an alternative mechanics for smelting ores and alloying compared to a classic TFC crucible. The clay crucible is available in the Stone Age and is designed to replace the pottery kiln smelting, it has limited capabilities.
 
 ### Recipes
 
@@ -42,22 +42,21 @@ Capabilities of all crucibles:
 |Crucible|Input|Size|Max Volume|Max Temp|Notes|
 |---|---|---|---|---|---|
 |Classic|1 item|Any|3000|?|Can catch pig iron|
-|Clay|4 stacks|Small only|1500|1100|Cannot smelt larger items (anvil)|
+|Clay|4 stacks|Small only|1500|1100|Cannot smelt larger items (such as anvil)|
 |Fireclay|12 stacks|Any|3000|1800||
 
 ### More on the temperature
 
-A crucible keeps track for two separate temperatures - solid input temperature and molten metal temperature. 
-The temperature displayed to the player is the combined temperature, which takes into account the volume and the heat capacity of the respective metals.
+A crucible keeps track for two separate temperatures - solid input temperature and molten metal temperature. The temperature of the crucible itself, as a container, is not considered, pre-heating the crucible has no benefit. The temperature displayed to the player is the combined temperature, which takes into account the volume and the heat capacity of all the respective metals.
 
-Neither temperature can exceed the maximum allowed temperature of the crucible, but raising the temperature of the forge can still be useful, as higher temperature of the heat source helps reaching the maximum allowed temperature faster. This means the coal, blowpipe and bellows may all help with the speed of the smelting.
+Neither temperature can exceed the maximum allowed temperature of the crucible, however raising the temperature of the forge can still be useful, as higher temperature of the heat source helps reaching the maximum allowed temperature faster. This means that coal, blowpipe and bellows (and especially the automation of bellows) may all help with the speed of the smelting.
 
 Molten metals inside the crucible are heated or kept hot from the heat source. Adding solid input materials will not lower their temperature, because the temperature of the solid materials is tracked separately, however the combined temperature will be lowered. Removing the solid input materials will also not affect the temperature of the molten metals. Removing all input materials will render the combined temperature equal to that of the molten metals temperature.
 
-Solid input materials are heated up from the heat source, as well as from any molten metals inside the crucible that have higher temperature. This means that smelting additional ores in a crucible that already contains molten metals will happen faster. How much faster depends on the properties of the materials. For example smelting Copper ore into a tiny amount of molten Tin will help only marginally.
+Solid input materials are heated up from the heat source, as well as from any molten metals inside the crucible that have higher temperature. This means that smelting additional ores in a crucible that already contains molten metals will progress faster. How much faster depends on the properties of the materials. For example smelting Copper ore into a tiny amount of molten Tin will help only marginally.
 
 ### Notes
-* Fireclay crucible has a gray color as to be distinguished from classic TFC crucible
+* Fireclay crucible has a blueish/gray color as to be distinguished from classic TFC crucible
 
 ### Planned features
 * Clay crucible will replace the smelting of ores in kilns which will be disabled
