@@ -37,6 +37,7 @@ The following are the differences from the classic TFC crucible:
 * Items inside are dropped when the crucible block is broken
 * Crucible block tooltip displays the content and temperature in the inventory
 * Cannot be used to catch pig iron under a blast furnace (conversion recipe is available)
+* Optionally, displays the expected output in the GUI (see Config section below)
 
 Capabilities of all crucibles:
 |Crucible|Input|Size|Max Volume|Max Temp|Notes|
@@ -64,6 +65,9 @@ Bellow is some rough estimation of alloying Bronze depending on amount and addit
 When alloying Bronze, it is recommended to increase the air flow after the temperature reaches Orange in order to speed up the last stage of melting.
 A blowpipe is suitable for a few ingots worth of Bronze, however for a larger amount bellows are recommended.
 For alloys of higher tier than Bronze, automatic bellows are necessary to reach the melting temperature.
+
+### Config
+* `enableCrucibleOutputDisplay` - Set to `true` if you wish to see the expected crucible output in the GUI
 
 ### Notes
 * Fireclay crucible has a blueish/gray color as to be distinguished from classic TFC crucible
