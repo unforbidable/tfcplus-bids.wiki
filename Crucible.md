@@ -53,7 +53,7 @@ A crucible keeps track for two separate temperatures - solid input temperature a
 
 Neither temperature can exceed the maximum allowed temperature of the crucible, however raising the temperature of the forge can still be useful, as higher temperature of the heat source helps reaching the maximum allowed temperature faster. This means that coal, blowpipe and bellows (and especially the automation of bellows) may all help with the speed of the smelting.
 
-In addition, a Clay Crucible has reduced heat efficiency and the heat it receives from the forge is slightly reduced. This means that the materials will heat up at a slower rate in a Clay Crucible compared to a Fireclay Crucible. And more interestingly, it means that a blowpipe (or bellows) is necessary to melt Copper in a Clay Crucible when charcoal is used as the fuel.
+In addition, a Clay Crucible has reduced heat efficiency and the heat it receives from the forge is slightly reduced. This means that the materials will heat up at a slower rate in a Clay Crucible compared to a Fireclay Crucible. **And more interestingly, it means that a blowpipe (or bellows) is necessary to melt Copper in a Clay Crucible when charcoal is used as the fuel.**
 
 Molten metals inside the crucible are heated or kept hot from the heat source. Adding solid input materials will not lower their temperature, because the temperature of the solid materials is tracked separately, however the combined temperature will be lowered. Removing the solid input materials will also not affect the temperature of the molten metals. Removing all input materials will render the combined temperature equal to that of the molten metals temperature.
 
