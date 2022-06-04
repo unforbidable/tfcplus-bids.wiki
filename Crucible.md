@@ -60,10 +60,21 @@ Molten metals inside the crucible are heated or kept hot from the heat source. A
 Solid input materials are heated up from the heat source, as well as from any molten metals inside the crucible that have higher temperature. This means that smelting additional ores in a crucible that already contains molten metals will progress faster. How much faster depends on the properties of the materials. For example smelting Copper ore into a tiny amount of molten Tin will help only marginally.
 
 ### Config
-* `enableCrucibleOutputDisplay` - Set to `true` if you wish to see the expected crucible output in the GUI
+
+|Name|Description|Default|
+|---|---|---|
+|enableOutputDisplay|Set this to true if you wish to see the crucible output in the GUI|false|
+|enableExactTemperatureDisplay|Set this to true if you wish to see the exact temperature in the GUI (hover text)|false|
+|enableClayHandBreakable|Set this to true if you wish to be able to break a Clay Crucible by hand easily|true|
+|enableFireClayHandBreakable|Set this to true if you wish to be able to break a Fireclay Crucible by hand easily|false|
+|enableClassicHandBreakable|Set this to true if you wish to be able to break a classic TFC crucible by hand easily|false|
+|solidHeatingMultiplier|Higher values increase the heat transfer to solid input materials from the heat source|3|
+|solidHeatingFromLiquidBonusMultiplier|Higher values increase the heat transfer to solid input materials from molten metal that is already in the crucible|3|
+|liquidHeatingMultiplier|Higher values increase the heat transfer to molten metal that is already in the crucible from the heat source|6|
+|coolingMultiplier|Higher values increase the heat transfer rate when cooling down|1|
 
 ### Notes
-* Fireclay crucible has a blueish/gray color as to be distinguished from classic TFC crucible
+* Fireclay crucible has a blueish/gray color as to be distinguished from a classic TFC crucible
 
 ### Planned features
 * Native metal ore chunks will smelt faster, as well as ready ingots of metal
