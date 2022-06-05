@@ -14,7 +14,7 @@ Clay and Fireclay crucible are crafted from clay and fireclay respectively, usin
 #####
 ```
 
-Additionally, a Fireclay crucible can be converted to and from a classic TFC crucible, as long as there are no items inside (molds), retaining the melted metal content and temperature.
+Additionally, a Fireclay crucible can be converted to and from a classic TFC crucible, as long as there are no items inside (molds), retaining the molten metal content and temperature.
 
 ### Usage
 
@@ -58,6 +58,15 @@ In addition, a Clay Crucible has reduced heat efficiency and the heat it receive
 Molten metals inside the crucible are heated or kept hot from the heat source. Adding solid input materials will not lower their temperature, because the temperature of the solid materials is tracked separately, however the combined temperature will be lowered. Removing the solid input materials will also not affect the temperature of the molten metals. Removing all input materials will render the combined temperature equal to that of the molten metals temperature.
 
 Solid input materials are heated up from the heat source, as well as from any molten metals inside the crucible that have higher temperature. This means that smelting additional ores in a crucible that already contains molten metals will progress faster. How much faster depends on the properties of the materials. For example smelting Copper ore into a tiny amount of molten Tin will help only marginally.
+
+### Automatic alloy mixing
+Molten metal gets automatically mixed and becomes the respective alloy metal after a countdown when the crucible is inactive and the temperature is such that all the components are liquid. 
+
+It is not necessary to allow the molten metal to mix together. You can ignore this, and start adding more components, or start pouring the molten metal into molds. You can entirely prevent this by placing an empty mold into the liquid input slot, if you wish.
+
+Please note that the molten metal becomes the respective alloy when poured into a mold, mixed or not. Also, mixed alloy will still merge with more components as long as the ratio of the components is appropriate.
+
+Allowing alloys to mix does have some advantages. For example because Bronze melts at a lower temperature than its main component, Copper, the molten Bronze alloy requires less temperature to keep liquid once mixed together.
 
 ### Config
 
