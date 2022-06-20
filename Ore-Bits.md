@@ -15,13 +15,12 @@ Ore bits are crafted by combining an ore chunk with a hammer in the crafting gri
 
 Ore bits can be smelted into metal in a crucible, or in a small vessel & kiln, very much like ore chunks can.
 
+Ore bits smelt faster than bigger ore chunks in a crucible.
+
 ### Notes
 
-* Ore bits take exactly the same space per metal unit yield as Small ore chunks and ore nuggets.
-* Ore bits take more space per metal unit yield than Poor, Normal and Rich ore chunk.
-* Ore bits can help with alloying math, but they might take up more space in a crucible or a small vessel when smelting.
+* Ore bits might take up more space in a crucible or a small vessel when smelting.
 
 ### Planned features
-* Ore bits will smelt faster than bigger ore chunks in a crucible.
 * Ore chunks need to be broken into ore bits before grinding them in a quern into grains.
 * Ability to combine 9 ore bits in an ore pile. Such an ore pile will yield 45 units of metal.
