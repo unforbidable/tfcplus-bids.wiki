@@ -74,7 +74,7 @@ The speed of heating input material varies. This is to reflect the ability of th
 
 Poor Ore chunks smelt slower than Normal Ore chunks, and Rich Ore chunks smelt faster. Native Ore chunks smelt faster than non-native ore chunks. Metal items such as ingots, sheets and others heat up much faster than raw ore chunks.
 
-Ore chunks can be broken into [Ore Bits](../Ore-Bits) to improve the smelting speed, with poor quality, non-native ore chunks benefiting the most.
+Ore chunks can be broken into [Ore Bits](Ore-Bits) to improve the smelting speed, with poor quality, non-native ore chunks benefiting the most.
 
 ### Config
 
