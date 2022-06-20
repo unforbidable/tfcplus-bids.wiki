@@ -68,6 +68,14 @@ Please note that the molten metal becomes the respective alloy when poured into 
 
 Allowing alloys to mix does have some advantages. For example because Bronze melts at a lower temperature than its main component, Copper, the molten Bronze alloy requires less temperature to keep liquid once mixed together.
 
+### Variable heating speed of input material
+
+The speed of heating input material varies. This is to reflect the ability of the material to transfer heat, the purity of the material, and whether we are smelting ore or heating up previously smelted metal.
+
+Poor Ore chunks smelt slower than Normal Ore chunks, and Rich Ore chunks smelt faster. Native Ore chunks smelt faster than non-native ore chunks. Metal items such as ingots, sheets and others heat up much faster than raw ore chunks.
+
+Ore chunks can be broken into Ore Bits to improve the smelting speed, with poor quality, non-native ore chunks benefiting the most.
+
 ### Config
 
 |Name|Description|Default|
