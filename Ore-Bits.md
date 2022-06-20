@@ -15,7 +15,7 @@ Ore bits are crafted by combining an ore chunk with a hammer in the crafting gri
 
 Ore bits can be smelted into metal in a crucible, or in a small vessel & kiln, very much like ore chunks can.
 
-Ore bits smelt faster than bigger ore chunks in a Clay and Fire Clay crucible.
+Ore bits smelt faster than bigger ore chunks in a [Clay and Fire Clay Crucible](../Crucible).
 
 ### Notes
 
