@@ -11,6 +11,8 @@ Ore bits are crafted by combining an ore chunk with a hammer in the crafting gri
 * Normal ore chunk + Hammer => 5 ore bits
 * Rich ore chunk + Hammer => 7 ore bits
 
+A steel hammer or higher tier is required to break iron bearing ore chunks into ore bits. Breaking iron bearing ore chunks causes more damage to the hammer compared to other ore chunks.
+
 ### Usage
 
 Ore bits can be smelted into metal in a crucible, or in a small vessel & kiln, very much like ore chunks can.
