@@ -19,7 +19,7 @@ Ore bits can be smelted into metal in a crucible, or in a small vessel & kiln, v
 
 Ore bits smelt faster than bigger ore chunks in a [Clay and Fire Clay Crucible](Crucible).
 
-Ore bits can be combined into [Ore Piles](Ore Pile).
+Ore bits can be combined into [Ore Piles](Ore-Pile).
 
 ### Notes
 
