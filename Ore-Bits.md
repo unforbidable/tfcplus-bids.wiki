@@ -19,11 +19,11 @@ Ore bits can be smelted into metal in a crucible, or in a small vessel & kiln, v
 
 Ore bits smelt faster than bigger ore chunks in a [Clay and Fire Clay Crucible](Crucible).
 
+Ore bits can be combined into [Ore Piles](Ore Pile).
+
 ### Notes
 
 * Ore bits might take up more space in a crucible or a small vessel when smelting.
 
 ### Planned features
 * Ore chunks need to be broken into ore bits before grinding them in a quern into grains.
-* Ability to combine 9 ore bits in an ore pile. Such an ore pile will yield 45 units of metal.
-* Iron ores will require a steel hammer to break into ore bits and the hammer will take a lot of damage.
