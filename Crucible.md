@@ -92,6 +92,8 @@ The time it takes to make the glass depends on how much glass is being made.
 
 The process can be paused with no penalty when the bellows aren't being worked, or when the furnace-like structure is broken, however keep in mind that the forge will continue to consume fuel.
 
+Molten glass can be retrieved from the crucible into a sheet mold to create glass pane, or with a ceramic blowpipe for crafting bottles, or with a [metal blowpipe](Metal-Blowpipe) for crafting various other glassware that might be available.
+
 ### Config
 
 |Name|Description|Default|
