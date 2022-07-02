@@ -116,3 +116,4 @@ Molten glass can be retrieved from the crucible into a sheet mold to create glas
 * Clay crucible will replace the smelting of ores in kilns which will be disabled
 * Fireclay crucible will be able to catch pig iron under a blast furnace (pending TFC API interface)
 * Glass blocks will be created in the crucible when glass solidifies
+* Clay crucible will be ruined after glass has been made in it due to the intense heat
