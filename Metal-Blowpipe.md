@@ -25,7 +25,7 @@ The following glassware recipes are available.
 #...#
 .###.
 ```
-* Drinking glass (250mb)
+* Drinking glass x 2 (250mb)
 ```
 .....
 .....
@@ -34,7 +34,7 @@ The following glassware recipes are available.
 #####
 ```
 
-* Shot glass (50mb)
+* Shot glass x 4 (50mb)
 ```
 .....
 .....
