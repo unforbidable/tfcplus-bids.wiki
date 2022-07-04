@@ -1,12 +1,12 @@
 ### Description
 
-A number of drinking containers made from glass is available, namely Drinking Glass, Shot Glass, and Glass Jug.
+A number of drinking containers made from glass is available, namely Drinking Glass (250mb), Shot Glass (50mb), and Glass Jug (2000mb).
 
 ### Recipes
 
 These drinking containers can be crafted with a [Metal Blowpipe](Metal-Blowpipe) and molten glass using the following knapping patterns.
 
-* Drinking glass x 2 (250mb)
+* Drinking glass x 2
 ```
 .....
 .....
@@ -15,7 +15,7 @@ These drinking containers can be crafted with a [Metal Blowpipe](Metal-Blowpipe)
 #####
 ```
 
-* Shot glass x 4 (50mb)
+* Shot glass x 4
 ```
 .....
 .....
@@ -24,7 +24,7 @@ These drinking containers can be crafted with a [Metal Blowpipe](Metal-Blowpipe)
 .###.
 ```
 
-* Glass jug (2000mb)
+* Glass jug
 ```
 .#...
 #.##.
