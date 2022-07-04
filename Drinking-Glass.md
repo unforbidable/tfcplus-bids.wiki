@@ -4,7 +4,7 @@ A number of drinking containers made from glass is available, namely Drinking Gl
 
 ### Recipes
 
-These drinking containers can be crafted with a [Metal Blowpipe](Metal Blowpipe) and molten glass using the following knapping patterns.
+These drinking containers can be crafted with a [Metal Blowpipe](Metal-Blowpipe) and molten glass using the following knapping patterns.
 
 * Drinking glass x 2 (250mb)
 ```
