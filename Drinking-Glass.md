@@ -35,7 +35,9 @@ These drinking containers can be crafted with a [Metal Blowpipe](Metal-Blowpipe)
 
 ### Usage
 
-Glass containers can be filled up with any drink or alcohol from a barrel and its content can be consumed, much like a regular glass bottle.
+Glass containers can be filled up with any drink or alcohol from a barrel, and its content can be consumed, much like a regular glass bottle. 
+
+Glass containers can be filled up with fresh water directly from the world.
 
 ### Notes
 
