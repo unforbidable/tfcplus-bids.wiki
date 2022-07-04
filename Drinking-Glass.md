@@ -39,4 +39,4 @@ Glass containers can be filled up with any drink or alcohol from a barrel and it
 
 ### Notes
 
-* Molten glass is consumed only if and when a valid recipe pattern has been drawn.
+* Glass containers can be recycled into glass at a loss.
