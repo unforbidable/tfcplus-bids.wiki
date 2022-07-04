@@ -12,45 +12,9 @@ To use a metal blowpipe place it into the output slot of a crucible containing s
 
 Draw the desired pattern by left clicking on the 5x5 molten glass grid. When the pattern matches a valid recipe, the resulting item will appear in the output slot and molten glass will be consumed from the metal blowpipe.
 
-Metal crucible can also accept molten glass from a small vessel.
+Metal blowpipe can also accept molten glass from a small vessel.
 
-### Glassware
-
-The following glassware recipes are available.
-* Glass bottle
-```
-.#.#.
-.#.#.
-#...#
-#...#
-.###.
-```
-* Drinking glass x 2 (250mb)
-```
-.....
-.....
-#...#
-#...#
-#####
-```
-
-* Shot glass x 4 (50mb)
-```
-.....
-.....
-.#.#.
-.#.#.
-.###.
-```
-
-* Glass jug (2000mb)
-```
-.#...
-#.##.
-#.#.#
-#.##.
-###..
-```
+Metal blowpipe can be used to craft various [Drinking Containers](Drinking-Glass) made out of glass.
 
 ### Notes
 
