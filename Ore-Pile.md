@@ -1,6 +1,6 @@
 ### Description
 
-**Please note that this is a potential future feature**
+**_Please note that this is a potential future feature._**
 
 Ore pile represents a bunch of tiny pieces of ore piled up together. One ore pile yields 45 units of respective metal. Ore piles can stack up to up to 16.
 
