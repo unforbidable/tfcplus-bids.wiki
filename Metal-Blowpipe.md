@@ -14,9 +14,10 @@ Draw the desired pattern by left clicking on the 5x5 molten glass grid. When the
 
 Metal blowpipe can also accept molten glass from a small vessel.
 
-Metal blowpipe can be used to craft Glass Bottles and various [Drinking Containers](Drinking-Glass) made out of glass.
+Metal blowpipe can be used to craft TFC Glass Bottles and various [Drinking Containers](Drinking-Glass) made out of glass.
 
-* Glass bottle
+TFC glass bottle can be crafted using the following knapping pattern.
+
 ```
 .#.#.
 .#.#.
