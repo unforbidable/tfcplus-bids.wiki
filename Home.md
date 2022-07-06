@@ -1,7 +1,10 @@
-### Blocks
-* Clay and Fireclay [Crucible](Crucible)
-
-### Items
+### Features
+* [Clay and Fireclay Crucible](Crucible)
 * [Ore Bits](Ore-Bits)
 * [Metal Blowpipe](Metal-Blowpipe)
-* [Drinking Glass](Drinking-Glass), Shot Glass and Glass Jug
+* [Drinking Glass, Shot Glass and Glass Jug](Drinking-Glass)
+
+### Planned features
+* [Ore Pile](Ore-Pile)
+* [Seedling Tray](Seedling-Tray)
+* [Oil Fueled Lantern](Lantern)
