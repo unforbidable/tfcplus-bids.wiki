@@ -20,7 +20,19 @@ It cannot be used to smelt platinum and other ores, however.
 
 ### Glassmaking
 
+Glass can be created inside a crucible when it is enclosed within a furnace.
 
+First add regular glass ingredients into the crucible input slot. The commonly used ratio is 1 x Silica Sand + 1 x Lime + 1 x Soda Ash. 2 x regular Ash can be used instead of 1 x Soda Ash. Then heat the crucible at least to yellow temperature. Bellows maybe be used at this point to speed the heating up, but it is not a requirement.
+
+When the temperature reaches the color yellow, it is time to enclose the crucible inside a valid furnace structure. Before doing so, make sure the forge is full of fuel.
+ 
+Making glass will take 12 in game hours. Time can be skipped by sleeping. 
+
+Smoke will rise from the chimney if the furnace structure is correct, indicating progress. When the process is complete, the smoke will stop rising and all fuel in the forge is consumed.
+
+If the structure is broken before the process has finished, the smoke will stop raising and any progress is lost. The forge might need to be refuelled before the furnace is completed again to restart the process.
+
+Molten glass can be retrieved from the crucible into a sheet mold to create glass pane, or with a ceramic blowpipe for making bottles, or with a [Metal blowpipe](Metal-Blowpipe) for crafting various other glassware that might be available.
 
 ### Notes
 
