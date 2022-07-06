@@ -10,3 +10,6 @@ Then enclose the crucible on three sides and the top with a non-flamable solid b
 
 At last, completely close-off the remaining side with a chimeny block. A [Stone-age chimney] block is allowed. The chimney block must not be blocked from the sky.
 
+### Notes
+
+* In earlier versions a bellows was required in this structure which was too expensive and made it impossible to build in the stone age.
