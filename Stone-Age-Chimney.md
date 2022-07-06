@@ -10,9 +10,9 @@ To build a wattle and daub chimney block, first place down wattle as you would w
 
 ### Usage
 
-Other than easthetical use, a mud brick chimney and a wattle and daub chimney allow you to build the [Furnace](Furnace) structure and thus make glass in a crucilbe before aquiring metal tools.
+Other than easthetical use, a mud brick chimney and a wattle and daub chimney allow you to build the [Furnace](Furnace) structure, and thus make glass in a crucible, before aquiring metal tools.
 
-For progression balance reasons, these blocks are not considered valid chimney blocks in a TFC+ beehive kiln structure.
+For progression balance reasons, these chimney blocks are not considered valid chimney blocks in a TFC+ beehive kiln structure.
 
 ### Notes
 
