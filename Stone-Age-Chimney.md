@@ -13,3 +13,7 @@ To build a wattle and daub chimney block, first place down wattle as you would w
 Other than easthetical use, a mud brick chimney and a wattle and daub chimney allow you to build the [Furnace](Furnace) structure and thus make glass in a crucilbe before aquiring metal tools.
 
 For progression balance reasons, these blocks are not considered valid chimney blocks in a TFC+ beehive kiln structure.
+
+### Notes
+
+* Mud brick chimney and wattle and daub chimney are considered tier 0, stone brick chimney is considered tier 1, and fire brick chimney, currently not implemented, tier 2.
