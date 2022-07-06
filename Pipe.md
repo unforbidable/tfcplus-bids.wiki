@@ -1,0 +1,15 @@
+### Description
+
+A simple pipe for transfering gas and liquid. Currently, only a ceramic pipe is available.
+
+### Recipe
+
+To craft a ceramic pipe, first create an unfired ceramic pipe by combining two unfired ceramic roof tiles. Then fire an unfired ceramic pipe in a kiln.
+
+### Usage
+
+A ceramic pipe can be used to build a [Stone-age Chimney](Stone-Age-chimney) block.
+
+### Planned Features
+
+* Use ceramic pipe to lead water from the gutter into a barel.
