@@ -4,9 +4,12 @@ Mud chimney and wattle and daub chimney are stone age alternatives to a brick ch
 
 ### Recipe
 
-To make a chimney block, first you need a (Ceramic Pipe)[Pipe]. Craft an unfired ceramic pipe by combining two unfired ceramic roof tiles, and fire it in a kiln.
+To craft a mud brick chimney block, combine a mud brick block with a [Ceramic Pipe](Pipe) in your crafting grid.
 
-To craft a mud brick chimney block, combine a mud brick block with a (Ceramic Pipe)[Pipe] in your crafting grid.
+To build a wattle and daub chimney block, first place down wattle as you would when building a regular wattle and daub wall, but before adding mud, right click the wattle while holding a [Ceramic Pipe](Pipe), then add mud to complete the structure.
 
-To build a wattle and daub chimney block, first place down wattle as you would when building a regular wattle and daub wall, but before adding mud, right click the wattle while holding a (Ceramic Pipe)[Pipe], then add mud to complete the structure.
+### Usage
 
+Other than easthetical use, a mud brick chimney and a wattle and daub chimney allow you to build the [Furnace](Furnace) structure and thus make glass in a crucilbe before aquiring metal tools.
+
+For progression balance reasons, these blocks are not considered valid chimney blocks in a TFC+ beehive kiln structure.
