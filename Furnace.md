@@ -24,13 +24,7 @@ At last, completely close-off the remaining side with a chimney block. A [Stone-
 
 A furnace structure allows a crucible to be heated to higher temperatures without requiring bellows and mechanization.
 
-This allows production of glass in a crucible.
-
-It cannot be used to smelt platinum and other ores, however.
-
-### Glassmaking
-
-Glass can be created inside a crucible when it is enclosed within a furnace.
+This allows production of glass in a crucible. It cannot be used to smelt platinum and other ores, however.
 
 First add regular glass ingredients into the crucible input slot. The commonly used ratio is `1 x Silica Sand` + `1 x Lime` + `1 x Soda Ash`. `2 x regular Ash` can be used instead of `1 x Soda Ash`. Then heat the crucible to high orange temperature. Bellows maybe be used at this point to speed the heating up, but it is not a requirement.
 
