@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-A simple pipe for transfering gas and liquid. Currently, only a ceramic pipe is available.
+A simple pipe, typically used for transferring gas or liquids. Currently, only a ceramic pipe is available.
 
 ### Recipe
 
@@ -14,4 +14,4 @@ A ceramic pipe can be used to build a [Stone-age Chimney](Stone-Age-chimney) blo
 
 ### Planned Features
 
-* Use ceramic pipe to lead water from the gutter into a barel.
+* Use ceramic pipe to drain water from the gutter into a barrel.
