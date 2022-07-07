@@ -1,5 +1,7 @@
 ### Description
 
+**_Please note that this is a potential future feature._**
+
 A simple pipe for transfering gas and liquid. Currently, only a ceramic pipe is available.
 
 ### Recipe
