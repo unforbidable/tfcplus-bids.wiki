@@ -78,19 +78,7 @@ Ore chunks can be broken into [Ore Bits](Ore-Bits) to improve the smelting speed
 
 ### Making glass
 
-Glass can be created inside a crucible when it is enclosed within a special furnace-like structure, and the bellows that are part of this structure have been worked for a sufficient amount of time.
-
-First add regular glass ingredients into the crucible input slot. The commonly used ratio is 1 x Silica Sand + 1 x Lime + 1 x Soda Ash. 2 x regular Ash can be used instead of 1 x Soda Ash. Then heat the crucible at least to yellow temperature. Bellows maybe be used at this point to speed the heating up, but it is not a requirement.
-
-When the temperature reaches the color yellow, it is time to enclose the crucible inside the special furnace-like structure. Before doing so, make sure the forge is full of fuel.
-
-The furnace-like structure consists of a solid and non-flammable block above the crucible, and a solid and non-flammable block on three of it's four sides. A bellows must be attached to the fourth side, facing towards the crucible. Lastly, a chimney block must be placed on top of the bellows, and it must not be blocked from the sky.
-
-Making glass can take several real-life minutes and the bellows must be worked the whole time. Smoke will rise from the chimney if the special furnace-like structure is correct, and while the bellows are being worked. When the process is complete, or when it is interrupted for some reason, the smoke will stop rising.
-
-The time it takes to make the glass depends on how much glass is being made.
-
-The process can be paused with no penalty when the bellows aren't being worked, or when the furnace-like structure is broken, however keep in mind that the forge will continue to consume fuel.
+A crucible can be enclosed within a [Furnace](Furnace), which allows the crucible to reach temperatures that are high enough to make glass.
 
 Molten glass can be retrieved from the crucible into a sheet mold to create glass pane, or with a ceramic blowpipe for making bottles, or with a [Metal blowpipe](Metal-Blowpipe) for crafting various other glassware that might be available.
 
