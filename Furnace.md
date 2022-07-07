@@ -22,7 +22,7 @@ It cannot be used to smelt platinum and other ores, however.
 
 Glass can be created inside a crucible when it is enclosed within a furnace.
 
-First add regular glass ingredients into the crucible input slot. The commonly used ratio is 1 x Silica Sand + 1 x Lime + 1 x Soda Ash. 2 x regular Ash can be used instead of 1 x Soda Ash. Then heat the crucible to high orange temperature. Bellows maybe be used at this point to speed the heating up, but it is not a requirement.
+First add regular glass ingredients into the crucible input slot. The commonly used ratio is `1 x Silica Sand` + `1 x Lime` + `1 x Soda Ash`. `2 x regular Ash` can be used instead of `1 x Soda Ash`. Then heat the crucible to high orange temperature. Bellows maybe be used at this point to speed the heating up, but it is not a requirement.
 
 When the temperature reaches high orange, it is time to enclose the crucible inside a valid furnace structure. Before doing so, make sure the forge is full of fuel.
  
