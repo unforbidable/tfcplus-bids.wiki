@@ -1,5 +1,7 @@
 ### Description
 
+**_Please note that this is a potential future feature._**
+
 Mud chimney and wattle and daub chimney are stone age alternatives to a brick chimney, as they don't require a chisel and expanded crafting grid to be crafted.
 
 ### Recipe
