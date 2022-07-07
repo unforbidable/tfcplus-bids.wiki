@@ -1,3 +1,4 @@
+
 ### Description
 
 A furnace is a multiblock structure that encloses a [Crucible](Crucible) enhancing its function.
@@ -9,6 +10,15 @@ First build a forge and then place a [Clay or Fireclay Crucible](Crucible) on to
 Then enclose the crucible on three sides (the walls) and the top (the roof) with a non-flammable solid block, such as brick block or smooth stone.
 
 At last, completely close-off the remaining side with a chimney block. A [Stone-age chimney](Stone-age-chimney) block is allowed. The chimney block must not be blocked from the sky.
+
+* Incomplete furnace
+
+![FurnaceOff](https://user-images.githubusercontent.com/14938119/177809999-33d6b7df-facc-4dd1-a9a9-f38e3cf9a235.png)
+
+* Closed furnace - a sticky piston is used to push the last wall and complete the structure
+
+![FrunaceOn](https://user-images.githubusercontent.com/14938119/177810079-0fa450b0-301a-4989-9ce2-898d4ac20566.png)
+
 
 ### Usage
 
