@@ -9,4 +9,4 @@
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Oil Fueled Lantern](Lantern)
-* [Wattle and Daub / Mud Chimney](Stone-Age-Chimney)
+* [Mud Brick Chimney](Mud-Brick-Chimney)
