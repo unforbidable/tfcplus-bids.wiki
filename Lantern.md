@@ -10,7 +10,7 @@ A lantern can be crafted by combining a glass lamp cylinder, a string, and a bra
 
 ### Usage
 
-A lantern can be set to one of three levels of light intensity. The higher the intensity, the higher the fuel consumption.  Right click a lantern with an empty hand while sneaking to change it's intensity.
+A lantern can be set to one of three levels of light intensity. The higher the intensity, the higher the fuel consumption.  Right click a lantern with an empty hand while sneaking to change the intensity.
 
 Right click a lantern with an empty hand while not sneaking to turn it off.
 
