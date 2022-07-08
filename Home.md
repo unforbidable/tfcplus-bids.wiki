@@ -8,5 +8,5 @@
 ### Planned features
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
-* [Oil Fueled Lantern](Lantern)
+* [Oil Lantern](Oil-Lantern)
 * [Mud Brick Chimney](Mud-Brick-Chimney)
