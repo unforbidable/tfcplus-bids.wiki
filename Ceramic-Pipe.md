@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 A simple pipe, typically used for transferring gas or liquids, made out of clay.
 
 ### Recipe
