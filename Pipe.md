@@ -10,7 +10,7 @@ To craft a ceramic pipe, first create a clay pipe by combining two clay roof til
 
 ### Usage
 
-A ceramic pipe can be used to build a [Stone-age Chimney](Stone-Age-chimney) block.
+A ceramic pipe can be used to build a [Mud Brick Chimney](Mid-Brick-Chimney) block.
 
 ### Planned Features
 
