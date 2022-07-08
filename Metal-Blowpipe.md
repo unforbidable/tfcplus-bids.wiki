@@ -4,13 +4,13 @@ A metal blowpipe is an alternative to the TFC+ ceramic blowpipe, which can be us
 
 ### Recipes
 
-Metal blow pipe can be crafted from a wrought iron sheet on an appropriate anvil.
+Brass blowpipe and Wrought iron blowpipe can be crafted from a brass sheet and wrought iron sheet respectively on an appropriate anvil. Both metal blowpipes are functionally identical.
 
 ### Usage
 
 To use a metal blowpipe place it into the output slot of a crucible containing sufficient amount of molten glass and allow it to fully fill up, draining 100 units of molten glass from the crucible. Remove the metal blowpipe from the crucible when ready. 
 
-Alternatively, you can right click a crucible containing molten glass while holding a empty metal blowpipe to fill it up instantly. If you right click the crucible again, the glass will be returned from the metal blowpipe into the crucible. Be aware that the returned glass will have cooled down and it might need some time to heat up and become liquid before it can be taken out again. A TFC+ ceramic blowpipe will interact with a crucible in the same way.
+Alternatively, you can right click a crucible containing molten glass while holding a empty metal blowpipe to fill it up instantly. If you right click the crucible again, the glass will be returned from the metal blowpipe into the crucible. Be aware that the returned glass will have cooled down and it might need some time to heat up and become liquid before it can be taken out again. A TFC+ ceramic blowpipe can interact with a crucible in the same way.
 
 Right click while holding a metal blowpipe with glass to open the glass knapping GUI.
 
