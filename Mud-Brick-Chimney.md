@@ -10,7 +10,7 @@ To craft a mud brick chimney block, combine three dried mud bricks and a [Cerami
 
 ### Usage
 
-Other than esthetical use, a mud brick chimney allow the construction of the [Furnace](Furnace) structure, and thus making glass in a crucible, without first acquiring metal tools.
+Other than esthetical use, a mud brick chimney allows the construction of the [Furnace](Furnace) structure, and thus making glass in a crucible, without first acquiring metal tools.
 
 For progression and balance reasons, mud brick chimney blocks are not considered valid chimney blocks in a TFC+ beehive kiln structure.
 
