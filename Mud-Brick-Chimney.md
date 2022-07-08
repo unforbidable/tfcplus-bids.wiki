@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 Mud brick chimney represents a Stone-age alternatives to a chiseled brick chimney, as they don't require a chisel and expanded crafting grid to be crafted.
 
 ### Recipe
