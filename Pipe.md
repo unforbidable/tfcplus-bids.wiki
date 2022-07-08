@@ -6,7 +6,7 @@ A simple pipe, typically used for transferring gas or liquids. Currently, only a
 
 ### Recipe
 
-To craft a ceramic pipe, first create an unfired ceramic pipe by combining two unfired ceramic roof tiles. Then fire an unfired ceramic pipe in a kiln.
+To craft a ceramic pipe, first create a clay pipe by combining two clay roof tiles. Then fire the clay pipe in a kiln.
 
 ### Usage
 
