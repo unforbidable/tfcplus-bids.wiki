@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-A clay mug is a drinking container made out of flay that can contain up to 200 mb of any drink or alcohol.
+A clay mug is a fluid container made out of clay with capacity of 200 mb mainly used for drinking.
 
 ### Recipe
 
