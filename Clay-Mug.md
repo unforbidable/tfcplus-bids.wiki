@@ -6,7 +6,7 @@ A clay mug is a drinking container made out of flay that can contain up to 200 m
 
 ### Recipe
 
-First ceaft a clay mug from 5 clay balls with the following pattern.
+First craft a clay mug from 5 clay balls usong the following knapping pattern.
 
 ```
 .....
@@ -18,4 +18,8 @@ First ceaft a clay mug from 5 clay balls with the following pattern.
 
 Then fire the clay mug in a kiln.
 
-### 
+### Usage
+
+A clay mug can be filled up with any drink or alcohol from a barrel, and its content can be consumed, much like a regular glass bottle.
+
+A clay mug can be filled up with fresh water directly from the world.
