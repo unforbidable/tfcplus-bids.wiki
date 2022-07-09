@@ -36,7 +36,7 @@ Smoke will rise from the chimney if the furnace structure is correct, indicating
 
 If the structure is broken before the process has finished, the smoke will stop raising and any progress is lost. The forge might need to be refueled before the furnace is reconstructed to restart the process.
 
-Molten glass can be retrieved from the crucible into a sheet mold to create glass pane, or with a ceramic blowpipe to make bottles, or with a [Metal blowpipe](Metal-Blowpipe) to craft various other glassware that might be available.
+Molten glass can be retrieved from the crucible into a sheet mold to create glass pane, or with a ceramic blowpipe to make bottles, or with a [Metal blowpipe](Metal-Blowpipe) to craft various other glassware such as [Drinking Glass](Drinking-Glass).
 
 ### Notes
 
