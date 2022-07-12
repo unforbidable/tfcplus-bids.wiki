@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 A clay mug is a fluid container made out of clay with capacity of 200 mb mainly used for drinking.
 
 ### Recipe
