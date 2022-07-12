@@ -6,7 +6,11 @@ Mud brick chimney represents a Stone-age alternatives to a chiseled brick chimne
 
 To craft a mud brick chimney block, combine three dried mud bricks and a [Ceramic Pipe](Ceramic-Pipe) in your crafting grid.
 
-A bamboo log can be used in place of a [Ceramic Pipe](Ceramic-Pipe).
+![MudbrickChimney1](https://user-images.githubusercontent.com/14938119/178533735-57b54b4b-45bb-42ac-ae8c-d4e9be279693.png)
+
+A bamboo log can be used in place of a [Ceramic Pipe](Ceramic-Pipe) if available.
+
+![MudbrickChimney2](https://user-images.githubusercontent.com/14938119/178533775-c105af21-a732-4e8c-a8df-348ce6a3a478.png)
 
 ### Usage
 
