@@ -82,7 +82,7 @@ A crucible can be enclosed within a [Furnace](Furnace), which allows the crucibl
 
 Molten glass can be retrieved from the crucible into a sheet mold to create glass pane, or with a ceramic blowpipe for making bottles, or with a [Metal blowpipe](Metal-Blowpipe) for crafting various other glassware that might be available.
 
-There is a chance that a clay crucible will get ruined due to the very high temperature. When this happens, break the crucible with your hand or pickaxe to retrieve a [Lump of Glass](Glass-Lump) and the heat it up in a new crucible to get molten glass. The change of a crucible getting ruined is configurable and the default setting is that it happens every time.
+There is a chance that a clay crucible will get ruined due to the very high temperature. When this happens, break the crucible with your hand or pickaxe to retrieve a [Lump of Glass](Glass-Lump) and the heat it up in a new crucible to get molten glass. The chance of a crucible getting ruined is configurable and the default setting is that it happens every time.
 
 ### Config
 
