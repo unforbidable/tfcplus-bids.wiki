@@ -38,11 +38,8 @@ If the structure is broken before the process has finished, the smoke will stop 
 
 Molten glass can be retrieved from the crucible into a sheet mold to create glass pane, or with a ceramic blowpipe to make bottles, or with a [Metal blowpipe](Metal-Blowpipe) to craft various other glassware such as [Drinking Glass](Drinking-Glass).
 
+There is a chance that a clay crucible will get ruined due to the very high temperature. When this happens, break the crucible with your hand or pickaxe to retrieve a [Lump of Glass][Glass-Lump] and the heat it up in a new crucible to get molten glass. The change of a crucible getting ruined is configurable, by default it happens every time.
+
 ### Notes
 
 * In earlier versions a bellows was required in this structure which was too expensive and made it impossible to build in the stone age.
-
-### Planned Features
-
-* There will be a chance of clay crucible breaking when it is used in a furnace for making glass.
-* There will be a chance of the furnace roof block braking when Mud Bricks or Wattle and Daub is used as the material.
