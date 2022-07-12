@@ -1,18 +1,12 @@
 ### Description
 
-A clay mug is a fluid container made out of clay with capacity of 200 mb mainly used for drinking.
+A clay mug is a fluid container made out of clay with capacity of 200mb mainly used for drinking.
 
 ### Recipe
 
-First craft a clay mug from 5 clay balls using the following knapping pattern.
+First craft a clay mug from 5 balls of clay using the following knapping pattern.
 
-```
-.....
-.....
-####.
-###.#
-####.
-```
+![ClayMug](https://user-images.githubusercontent.com/14938119/178533370-b208cc73-f7a4-4083-ae50-51c54e017435.png)
 
 Then fire the clay mug in a kiln.
 
