@@ -30,9 +30,9 @@ First add regular glass ingredients into the crucible input slot. The commonly u
 
 When the temperature reaches high orange, it is time to enclose the crucible inside a valid furnace structure. Before doing so, make sure the forge is full of fuel.
  
-Making glass will take 8 in game hours. This period of time can be skipped by sleeping. However, there furnace will begin to cool down and you may find the glass solidified if you take too long.
+Making glass will take 8 in game hours. Smoke will rise from the chimney if the furnace structure is correct, indicating progress. When the process is complete, the smoke will stop rising and all fuel in the forge will be consumed. Add more fuel to the forge as soon as possible to keep the glass liquid if you wish to work with the glass.
 
-Smoke will rise from the chimney if the furnace structure is correct, indicating progress. When the process is complete, the smoke will stop rising and all fuel in the forge will be consumed. Add more fuel to the forge as soon as possible to keep the glass liquid if you wish to work with the glass.
+The glass making period can be skipped by sleeping, and the process will continue even if you leave the area. However, having consumed all the fuel, the forge will begin to cool down and you may find the glass solidified if you take too long.
 
 If the structure is broken before the process has finished, the smoke will stop raising and any progress is lost. The forge might need to be refueled before the furnace is reconstructed to restart the process.
 
