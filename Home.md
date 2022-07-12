@@ -5,9 +5,9 @@
 * [Drinking Glass, Shot Glass and Glass Jug](Drinking-Glass)
 * [Furnace](Furnace)
 * [Mud Brick Chimney](Mud-Brick-Chimney)
+* [Clay Mug](Clay-Mug)
 
 ### Planned features
-* [Clay Mug](Clay-Mug)
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
