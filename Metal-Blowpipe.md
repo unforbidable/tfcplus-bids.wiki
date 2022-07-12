@@ -22,13 +22,7 @@ Metal blowpipe can be used to craft TFC Glass Bottles and various [Drinking Cont
 
 TFC glass bottle can be crafted using the following knapping pattern.
 
-```
-.#.#.
-.#.#.
-#...#
-#...#
-.###.
-```
+![GlassBottle](https://user-images.githubusercontent.com/14938119/178536766-21f0baa1-683f-482d-ba45-61572bd7b43c.png)
 
 ### Notes
 
