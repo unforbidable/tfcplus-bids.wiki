@@ -6,13 +6,10 @@ Clay crucible and Fireclay crucible offer an alternative mechanics for smelting 
 
 Clay and Fireclay crucible are crafted from clay and fireclay respectively, using the following knapping pattern.
 
-```
-.....
-#...#
-#...#
-#...#
-#####
-```
+![ClayCrucible](https://user-images.githubusercontent.com/14938119/178534420-b3849d63-40b4-4cc3-b643-e7a567f3d2fe.png)
+![FireClayCrucible](https://user-images.githubusercontent.com/14938119/178534462-a22f27a4-21ba-4954-8b52-68d31b1c3de5.png)
+
+Clay crucible needs to be fired in a kiln before it can be used.
 
 Additionally, a Fireclay crucible can be converted to and from a classic TFC crucible, as long as there are no items inside (molds), retaining the molten metal content and temperature.
 
