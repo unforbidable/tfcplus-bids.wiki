@@ -82,6 +82,8 @@ A crucible can be enclosed within a [Furnace](Furnace), which allows the crucibl
 
 Molten glass can be retrieved from the crucible into a sheet mold to create glass pane, or with a ceramic blowpipe for making bottles, or with a [Metal blowpipe](Metal-Blowpipe) for crafting various other glassware that might be available.
 
+There is a chance that a clay crucible will get ruined due to the very high temperature. When this happens, break the crucible with your hand or pickaxe to retrieve a [Lump of Glass](Glass-Lump) and the heat it up in a new crucible to get molten glass. The change of a crucible getting ruined is configurable and the default setting is that it happens every time.
+
 ### Config
 
 |Name|Description|Default|
@@ -95,6 +97,7 @@ Molten glass can be retrieved from the crucible into a sheet mold to create glas
 |solidHeatingFromLiquidBonusMultiplier|Higher values increase the heat transfer to solid input materials from molten metal that is already in the crucible|3|
 |liquidHeatingMultiplier|Higher values increase the heat transfer to molten metal that is already in the crucible from the heat source|6|
 |coolingMultiplier|Higher values increase the heat transfer rate when cooling down|1|
+|furnaceOverheatingRuinChance|The chance of clay crucible to get ruined after making glass (0 = never, 1 = always)|1|
 
 ### Notes
 * Fireclay crucible has a blueish/gray color as to be distinguished from a classic TFC crucible
