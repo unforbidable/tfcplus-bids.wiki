@@ -22,4 +22,5 @@ The produced juice is low quality, having slightly less nutrients, and a lesser 
 
 ### Future Features
 
-* An advanced manual press will be available in later game operating with no loss of volume and quality, with the option to be mechanized.
+* An advanced manual press will be available in later game operating with no loss of volume and quality, with the option to be mechanized
+* Intended as a replacement to the classic TFC automatic stone press
