@@ -11,4 +11,4 @@
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
-* [Primitive Crusher](Primitive-Crusher)
+* [Primitive Quern](Primitive-Quern)
