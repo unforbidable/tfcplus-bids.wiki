@@ -17,3 +17,7 @@ First combine coarse flour with a bucket of water to make flat dough. Then cook 
 ### Notes
 
 * Flat bread cannot be used to make sandwiches.
+
+### Future Features
+
+* It will be possible to create coarse flour with the quern as well by using a rougher millstone. 
