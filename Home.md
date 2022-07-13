@@ -4,7 +4,7 @@ This addon is largely inspired by suggestions and in some case bare mentions of 
 
 Any addition is designed in a way that fits into the world of TFC, and especially of TFC+ as envisioned by Dunk, as close as possible, given my limited skill and my own biases, while adhering to the historical record of the world. 
 
-As such you won't find huge conceptual changes here, or anything that upsets the progression and balance.
+As such you won't find huge conceptual changes here, or anything that upsets the progression and balance... much.
 
 ### Features
 * [Clay and Fireclay Crucible](Crucible)
