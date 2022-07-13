@@ -19,5 +19,5 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
-* [Primitive Quern](Primitive-Quern)
+* [Crusher](Crusher)
 * [Manual Press](Manual-Press)
