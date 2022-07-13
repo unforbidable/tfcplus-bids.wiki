@@ -12,3 +12,4 @@
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
 * [Primitive Quern](Primitive-Quern)
+* [Primitive Press](Primitive-Press)
