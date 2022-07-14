@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-A stone drill is a tool used for making holes in the process of [Quarrying Stone][Quarried-Stone].
+A stone drill is a tool used for making holes in the process of [Quarrying Stone](Quarried-Stone).
 
 ### Recipe
 
@@ -20,7 +20,7 @@ Then combine the stone drill head with a stick and a finished bow in your crafti
 
 ### Usage
 
-A stone bow drill is used for quarrying stone and so it will only drill stones that can be quarried.
+A stone bow drill is used for [Quarrying Stone](Quarried-Stone) and so it will only drill blocks that can be quarried.
 
 Press down the right mouse button while looking a raw stone block and holding the stone bow drill in your hand. When successful, holes will appear on the face of the block that was drilled and the stone bow drill will take damage.
 
