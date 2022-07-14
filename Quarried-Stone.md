@@ -8,7 +8,7 @@ A quarried stone is a form of raw stone acquired by quarrying by the method of d
 
 To successfully quarry a raw stone block, the raw stone block needs to be exposed to air at least on 3 sides. First drill three holes near any edge that touches another raw stone block, then place sticks into the holes as wedges. Finally, mine the block with a hammer until it drops a quarried stone block.
 
-Drilling is a slow process and a drill made out of stone gets consumed in the process of drilling a single hole.
+Drilling is a slow process and requires a [Stone Drill](Stone-Drill). Depending on how many sides touch other raw stone blocks, several holes might be required.
 
 Only Sedimentary and Metamorphic stone can be quarried.
 
