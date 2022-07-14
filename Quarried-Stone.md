@@ -50,3 +50,7 @@ A quarried stone block can be carved into various other items and materials. Rig
 Quarried Stone blocks are subject to gravity and will fall down when not supported from bellow. They will not fall sideways like  dirt would. This means they can be used to construct walls, but not roofs and ceilings.
 
 Quarried Stone Arch blocks can be used to construct arches but no longer than three blocks across. To construct an arch first stack solid blocks below the structure to support it while it is being built. Once the arch construction is complete the supporting blocks can be removed.
+
+### Notes
+
+* Standard TFC wooden supports can be used to support a quarried stone arch construction.
