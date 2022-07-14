@@ -10,7 +10,7 @@ To successfully quarry a raw stone block, the raw stone block needs to be expose
 
 Drilling is a slow process and a drill made out of stone gets consumed in the process of drilling a single hole.
 
-Only Sedimentary stone can be quarried.
+Only Sedimentary and Metamorphic stone can be quarried.
 
 ### Usage
 
