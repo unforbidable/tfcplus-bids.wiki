@@ -8,7 +8,7 @@ A saddle quern is an early game alternative to a TFC quern for processing grains
 
 A saddle quern consists of a saddle quern bed that is placed on the ground, and a rolling stone, that is placed on top.
 
-You can acquire a saddle quern bed and a rolling stone by carving [Queried Stones](Quarried-Stone).
+You can acquire a saddle quern base and a rolling stone by carving [Queried Stones](Quarried-Stone).
 
 ### Usage
 
