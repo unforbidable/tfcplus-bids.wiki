@@ -14,7 +14,7 @@ Only Sedimentary and Metamorphic stone can be quarried.
 
 ### Usage
 
-A quarried stone block is very heavy and can only be transported on the players back. It cannot be placed inside chest and other containers. It can be placed on the ground.
+A quarried stone block is very heavy and can only be transported on the back. It cannot be placed inside chest and other containers. It can be placed on the ground.
 
 A quarried stone block can be used to build walls and carved into various other items and materials. Right click a quarried stone block placed on the ground while holding a drill and having a hammer in your toolbar to open the stone carving GUI. The quarried stone must be exposed to the air on all but the bottom side. Then complete the desired knapping pattern.
 
