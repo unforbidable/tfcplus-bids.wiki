@@ -10,6 +10,8 @@ To successfully quarry a raw stone block, the raw stone block needs to be expose
 
 Drilling is a slow process and a drill made out of stone gets consumed in the process of drilling a single hole.
 
+Only Sedimentary stone can be quarried.
+
 ### Usage
 
 A quarried stone block is very heavy and can only be transported on the players back. It cannot be placed inside chest and other containers. It can be placed on the ground.
