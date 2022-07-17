@@ -2,11 +2,11 @@
 
 **_Please note that this is a potential future feature._**
 
-A stone drill is a tool used for making holes in the process of [Quarrying Stone](Quarried-Stone).
+A drill is a tool used for making holes for the purpose of [Quarrying](Quarry).
 
 ### Recipe
 
-First knap a stone drill head using two or more loose rocks, following the pattern bellow.
+Only a drill made of stone is available currently. First knap a stone drill head using two or more loose rocks, following the pattern bellow.
 
 ```
 .....
@@ -20,8 +20,12 @@ Then combine the stone drill head with a stick and a finished bow in your crafti
 
 ### Usage
 
-A stone bow drill is used for [Quarrying Stone](Quarried-Stone) and so it will only drill blocks that can be quarried.
+A stone bow drill is used for [Quarrying](Quarry) and so it will only drill blocks that can be quarried. Also, make sure you have some sticks on your toolbar to use as wedges.
 
-Press down the right mouse button while looking a raw stone block and holding the stone bow drill in your hand. When successful, holes will appear on the face of the block that was drilled and the stone bow drill will take damage.
+To drill a block press down the right mouse button while holding the drill in your hand. When successful, a hole will appear with a wedge inside on the block being drilled and the drill will take damage.
 
-When stone bow drill breaks down most of the time a bow is be returned. Combine the this bow with a new stone drill head and a stick to make a new stone bow drill. There is a chance that an unfinished bow is returned instead. This means the the bow string has broken and needs to be replaced as well.
+When stone bow drill breaks down most of the time a bow is returned. Combine the this bow with a new stone drill head and a stick to make a new stone bow drill. There is a chance that an unfinished bow is returned instead. This means the the bow string broke and needs to be replaced as well.
+
+### Future Features
+
+* Drills and wedges made out of better materials will be available
