@@ -14,10 +14,8 @@ Then combine the stone drill head with a stick and a bow in your crafting grid t
 
 A stone bow drill is used for [Quarrying](Quarry) and so it will only drill blocks that can be quarried. Also, make sure you have some sticks on your toolbar to use as wedges.
 
-To drill a block press down the right mouse button while holding the drill in your hand. When successful, a hole will appear with a wedge inside on the block being drilled and the drill will take damage.
-
-When stone bow drill breaks down most of the time a bow is returned. Combine it with a new stone drill head and a stick to make a new stone bow drill. There is a chance that an unfinished bow is returned instead. This means the the bow string broke and needs to be replaced as well.
+When a stone bow drill breaks down most of the time a bow is returned. Combine it with a new stone drill head and a stick to make a new stone bow drill. There is a chance that an unfinished bow is returned instead. This means the the bow string broke and needs to be replaced as well. The chance of the bow string breaking can be configured.
 
 ### Future Features
 
-* Drills and wedges made out of better materials will be available
+* Drills made out of better materials will be available for faster drilling and longer durability
