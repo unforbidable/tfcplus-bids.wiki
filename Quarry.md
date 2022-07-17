@@ -20,4 +20,5 @@ Wedges can be removed from an unfinished quarry by breaking, preferably with an 
 
 ### Future Features
 
-* It will be possible to quarry ice using a similar process.
+* It will be possible to quarry ice using a similar process
+* Wedges made from other materials will be available with better durability
