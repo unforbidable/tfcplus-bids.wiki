@@ -15,7 +15,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Mud Brick Chimney](Mud-Brick-Chimney)
 * [Clay Mug](Clay-Mug)
 * [Stone Drill](Drill)
-* [Quarry](Quarry]
+* [Quarry](Quarry)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
