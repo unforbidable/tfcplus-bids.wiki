@@ -8,7 +8,7 @@ Only a drill made of stone is available currently. First knap a stone drill head
 
 ![DrillHead](https://user-images.githubusercontent.com/14938119/179405382-de09b421-553c-45a7-9279-f26a0dbffe25.png)
 
-Then combine the stone drill head with a stick and a finished bow in your crafting grid to acquire a stone drill.
+Then combine the stone drill head with a stick and a bow in your crafting grid to acquire a stone drill. The bow must not be damaged.
 
 ### Usage
 
