@@ -6,9 +6,15 @@ A quarry is a multiblock structure the allows quarrying of blocks by the method 
 
 The quarrying process requires a [Drill](Drill) and several **sticks to be used as wedges on your hot bar**.
 
-To successfully quarry a raw stone block, the block needs to be exposed to air at least on 3 sides that share one corner. Use the [Drill](Drill) to each of those three sides one after another after as many times as is necessary. Sticks get automatically consumed and inserted into the drilled holes.
+To successfully quarry a raw stone block, the block needs to be exposed to air at least on 3 sides that share one corner. The image bellow shows one block with three exposed sides with green numbers that can be quarried, and one block with only 2 sides exposed to air with red numbers that cannot.
 
-The number of wedges needed on one side of the block depends on the number of raw stone blocks that touch the edges of the given side times 4. This is usually 4 or 8. If a side needs more wedges than 8, it means that the block has less than 3 connected sides exposed to air. This means that other blocks need to be quarried away first to make way for this block. 
+![ExposedSides](https://user-images.githubusercontent.com/14938119/179403665-d4787471-b98c-48eb-b809-39363047b417.png)
+
+Use the [Drill](Drill) to each of those three sides one after another after as many times as is necessary. Sticks get automatically consumed and inserted into the drilled holes.
+
+The number of wedges needed on one side of the block depends on the number of raw stone blocks that touch the edges of the given side times 4. This is usually 4 or 8. If a side needs more wedges than 8, it means that the block has less than 3 connected sides exposed to air. This means that other blocks need to be quarried away first to make way for this block. The image bellow shows a complete quarry.
+
+![FinishedQuarry](https://user-images.githubusercontent.com/14938119/179404002-82ff62b4-d82d-4e09-8487-9f6f9f869eca.png)
 
 Edges of a side that touch a dirt block or another non-raw stone block, don't require wedges. If more than 3 sides of the quarried blocks are exposed to air, only 3 of those that meet require wedges. Drilling and adding wedges to more than 3 sides is possible, but not necessary.
 
