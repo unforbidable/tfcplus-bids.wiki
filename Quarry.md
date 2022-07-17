@@ -16,7 +16,7 @@ Finally, when all the wedges are in place, mine the block with a hammer until it
 
 Only Sedimentary and Metamorphic raw stone can be quarried currently.
 
-Wedges can be removed from an unfinished quarry by breaking, preferably with an axe, without loss of stick.
+Wedges can be removed from an unfinished quarry by breaking, preferably with an axe, and they may also drop voluntarily when other blocks are mined and they are no longer needed. 
 
 ### Future Features
 
