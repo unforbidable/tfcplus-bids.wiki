@@ -1,6 +1,6 @@
 ### Description
 
-A quarry is a multiblock structure the allows quarrying of blocks by the method of drilling and wedging.
+A quarry is a multiblock structure the allows harvesting of blocks by the method of drilling and wedging.
 
 ### Construction
 
