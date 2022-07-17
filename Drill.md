@@ -6,13 +6,7 @@ A drill is a tool used for making holes for the purpose of [Quarrying](Quarry).
 
 Only a drill made of stone is available currently. First knap a stone drill head using two or more loose rocks, following the pattern bellow.
 
-```
-.....
-.###.
-#####
-.###.
-..#..
-```
+![DrillHead](https://user-images.githubusercontent.com/14938119/179405382-de09b421-553c-45a7-9279-f26a0dbffe25.png)
 
 Then combine the stone drill head with a stick and a finished bow in your crafting grid to acquire a stone drill.
 
@@ -22,7 +16,7 @@ A stone bow drill is used for [Quarrying](Quarry) and so it will only drill bloc
 
 To drill a block press down the right mouse button while holding the drill in your hand. When successful, a hole will appear with a wedge inside on the block being drilled and the drill will take damage.
 
-When stone bow drill breaks down most of the time a bow is returned. Combine the this bow with a new stone drill head and a stick to make a new stone bow drill. There is a chance that an unfinished bow is returned instead. This means the the bow string broke and needs to be replaced as well.
+When stone bow drill breaks down most of the time a bow is returned. Combine it with a new stone drill head and a stick to make a new stone bow drill. There is a chance that an unfinished bow is returned instead. This means the the bow string broke and needs to be replaced as well.
 
 ### Future Features
 
