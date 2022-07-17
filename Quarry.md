@@ -14,7 +14,7 @@ Use the [Drill](Drill) to each of those three sides one after another after as m
 
 The number of wedges needed on one side of the block depends on the number of raw stone blocks that touch the edges of the given side and it is usually 4 or 8 per side. If a side needs more wedges than 8, it means that the block has less than 3 connected sides exposed to air. This means that other blocks need to be quarried away first to make way for this block. 
 
-The image bellow shows a complete quarry.
+The image bellow shows a complete quarry, ready to be mined with a hammer.
 
 ![FinishedQuarry](https://user-images.githubusercontent.com/14938119/179404002-82ff62b4-d82d-4e09-8487-9f6f9f869eca.png)
 
