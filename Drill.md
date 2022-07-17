@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 A drill is a tool used for making holes for the purpose of [Quarrying](Quarry).
 
 ### Recipe
