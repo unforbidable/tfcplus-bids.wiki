@@ -4,7 +4,9 @@ A quarry is a multiblock structure the allows harvesting blocks using the method
 
 ### Construction
 
-The quarrying process requires a [Drill](Drill) and several **sticks to be used as wedges on your hot bar**.
+The quarrying process requires a [Drill](Drill) and several **sticks to be used as wedges on your hot bar**. 
+
+Only **Sedimentary** and **Metamorphic** raw stone can be quarried currently, namely Chalk, Chert, Claystone, Sandstone, Dolomite, Limestone, Rock Salt, Shale, Gneiss, Marble, Phyllite, Quartzite, Schist and Slate.
 
 To successfully quarry a raw stone block, the block needs to be exposed to air at least on 3 sides that share one corner.
 
@@ -23,8 +25,6 @@ Finally, when all the wedges are in place, mine the block with a hammer until it
 The image bellow shows a complete quarry, ready to be mined with a hammer.
 
 ![FinishedQuarry](https://user-images.githubusercontent.com/14938119/179404002-82ff62b4-d82d-4e09-8487-9f6f9f869eca.png)
-
-Only Sedimentary and Metamorphic raw stone can be quarried currently.
 
 Wedges can be removed from an unfinished quarry by breaking, preferably with an axe, and they may also drop voluntarily when other blocks are mined and they are no longer needed. 
 
