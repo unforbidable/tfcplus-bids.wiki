@@ -14,7 +14,7 @@ Only a drill made of stone is available currently. First knap a stone drill head
 ..#..
 ```
 
-Then combine the stone drill head with a stick and a finished bow in your crafting grid to acquire a stone bow drill.
+Then combine the stone drill head with a stick and a finished bow in your crafting grid to acquire a stone drill.
 
 ### Usage
 
