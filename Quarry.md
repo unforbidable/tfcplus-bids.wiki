@@ -6,7 +6,9 @@ A quarry is a multiblock structure the allows quarrying of blocks by the method 
 
 The quarrying process requires a [Drill](Drill) and several **sticks to be used as wedges on your hot bar**.
 
-To successfully quarry a raw stone block, the block needs to be exposed to air at least on 3 sides that share one corner. The image bellow shows one block with three exposed sides with green numbers that can be quarried, and one block with only 2 sides exposed to air with red numbers that cannot.
+To successfully quarry a raw stone block, the block needs to be exposed to air at least on 3 sides that share one corner.
+
+The image bellow shows one block with three exposed sides with green numbers that can be quarried, and one block with only 2 sides exposed to air with red numbers that cannot.
 
 ![ExposedSides](https://user-images.githubusercontent.com/14938119/179403665-d4787471-b98c-48eb-b809-39363047b417.png)
 
