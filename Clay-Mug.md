@@ -15,3 +15,7 @@ Then fire the clay mug in a kiln, turning it into a ceramic mug.
 A ceramic mug can be filled up with any drink or alcohol from a barrel, and its content can be consumed, much like a regular glass bottle.
 
 A ceramic mug can be filled up with fresh water directly from the world.
+
+### Notes
+
+* Much like a ceramic jug, the player may randomly drop a ceramic mug while drinking
