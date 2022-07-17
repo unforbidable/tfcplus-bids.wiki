@@ -6,7 +6,7 @@ Coarse flour is an early game alternative to flour.
 
 ### Recipe
 
-Coarse flour is the product of crushing grains in a [Grain Crusher](Crusher).
+Coarse flour is the product of crushing grains in a [Saddle Quern](Saddle-Quern).
 
 ### Usage
 
