@@ -6,7 +6,7 @@ A ceramic mug is a fluid container made out of clay with capacity of 200mb mainl
 
 First craft a clay mug from 5 balls of clay using the following knapping pattern.
 
-![ClayMug](https://user-images.githubusercontent.com/14938119/178533370-b208cc73-f7a4-4083-ae50-51c54e017435.png)
+![ClayMugUpdated](https://user-images.githubusercontent.com/14938119/179428259-5c992958-0ad0-4436-87b4-ef8070513463.png)
 
 Then fire the clay mug in a kiln, turning it into a ceramic mug.
 
