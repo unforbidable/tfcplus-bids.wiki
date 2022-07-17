@@ -18,7 +18,7 @@ When a stone bow drill breaks down most of the time a bow is returned. Combine i
 
 ### Notes
 
-* The chance of the bow string breaking can be configured.
+* The chance of the bow string breaking can be configured
 
 ### Future Features
 
