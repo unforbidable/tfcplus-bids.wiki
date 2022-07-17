@@ -18,7 +18,7 @@ The image bellow shows a complete quarry, ready to be mined with a hammer.
 
 ![FinishedQuarry](https://user-images.githubusercontent.com/14938119/179404002-82ff62b4-d82d-4e09-8487-9f6f9f869eca.png)
 
-Edges of a side that touch a dirt block or another non-raw stone block, don't require wedges. If more than 3 sides of the quarried blocks are exposed to air, only 3 of those that meet require wedges. Drilling and adding wedges to more than 3 sides is possible, but not necessary.
+Edges of a side that touch a dirt block or another non-raw stone block, don't require wedges. If more than 3 sides of the quarried blocks are exposed to air, only any 3 of those that are connected require wedges. Drilling and adding wedges to more than 3 sides is allowed, but not necessary.
 
 Finally, when all the wedges are in place, mine the block with a hammer until it drops the quarried stone block. The wedges will be dropped as sticks as well, but some might break in the process. If case only the wedges break off and the quarried stone block stays in place, it means there wasn't the wasn't a sufficient amount of wedges in place.
 
