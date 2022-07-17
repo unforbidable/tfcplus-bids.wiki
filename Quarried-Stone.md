@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-A quarried stone is a form of raw stone acquired via [Quarrying](Quarry) by the method of drilling and wedging.
+A quarried stone is a form of raw stone acquired via [Quarrying](Quarry) using the method of drilling and wedging.
 
 ### Recipe
 
