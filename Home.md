@@ -14,12 +14,12 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Furnace](Furnace)
 * [Mud Brick Chimney](Mud-Brick-Chimney)
 * [Clay Mug](Clay-Mug)
+* [Stone Drill](Drill)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
-* [Stone Drill](Drill)
 * [Quarried Stone](Quarried-Stone)
 * [Saddle Quern](Saddle-Quern)
 * [Coarse Flour](Coarse-Flour)
