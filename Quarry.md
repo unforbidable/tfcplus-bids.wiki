@@ -35,6 +35,6 @@ Wedges can be removed from an unfinished quarry by breaking, preferably with an 
 
 ### Future Features
 
-* Instead of a raw stone bock, [Rough Stone](Rough-Stone) will be dropped
+* Instead of a raw stone bock, [Rough Stone](Rough-Stone) block will be dropped
 * It will be possible to quarry ice using a similar process
 * Wedges made from other materials will be available with better durability
