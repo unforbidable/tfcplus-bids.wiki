@@ -8,12 +8,12 @@ The quarrying process requires a [Drill](Drill) and several **sticks to be used 
 
 The material of the drill determines which kinds of stone can be quarried.
 
-|Stone group|Stone names|Drill material|
-|---|---|---|
-|Sedimentary|Chalk, Chert, Claystone, Sandstone, Dolomite, Limestone, Rock Salt, Shale|Stone or better|
-|Metamorphic|Gneiss, Marble, Phyllite, Quartzite, Schist and Slate|Bronze or better|
-|Igneous Intrusive|Diorite, Gabbro, Granite|Steel or better|
-|Igneous Extrusive|Andesite, Basalt, Dacite, Rhyolite|Steel or better|
+|Stone Group|Stone Types|Minimum Drill Material|
+|:---|:---|:---|
+|Sedimentary|Chalk, Chert, Claystone, Sandstone, Dolomite, Limestone, Rock Salt, Shale|Stone|
+|Metamorphic|Gneiss, Marble, Phyllite, Quartzite, Schist and Slate|Bronze|
+|Igneous Intrusive|Diorite, Gabbro, Granite|Steel|
+|Igneous Extrusive|Andesite, Basalt, Dacite, Rhyolite|Steel|
 
 To successfully quarry a raw stone block, the block needs to be exposed to air at least on 3 sides that share one corner.
 
