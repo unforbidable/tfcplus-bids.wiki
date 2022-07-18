@@ -39,6 +39,8 @@ A rough stone block can be used to build walls and carved into various other ite
 #####
 ```
 
+A rough stone block can also be transformed into a smooth stone block using a chisel and hammer.
+
 ### Building with rough stone
 
 Rough Stone blocks are subject to gravity and will fall down when not supported from bellow. They will not fall sideways like  dirt would. This means they can be used to construct walls, but not roofs and ceilings.
