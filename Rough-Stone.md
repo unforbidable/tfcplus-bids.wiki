@@ -2,11 +2,11 @@
 
 **_Please note that this is a potential future feature._**
 
-Rough stone is a form of raw stone that has been removed from the world by [Stone Quarrying](Quarry).
+Rough stone is a form of Raw Stone that has been removed from the world by [Stone Quarrying](Quarry).
 
 ### Recipe
 
-A rough stone block is harvested from a raw stone block by [Stone Quarrying](Quarry) using the method of drilling and wedging.
+A rough stone block is harvested from a Raw Stone block by [Stone Quarrying](Quarry) using the method of drilling and wedging.
 
 ### Usage
 
@@ -39,7 +39,7 @@ A rough stone block can be used to build walls and carved into various other ite
 #####
 ```
 
-A rough stone block can also be transformed into a smooth stone block using a chisel and hammer.
+A rough stone block can also be transformed into a Smooth Stone block using a chisel and hammer.
 
 ### Building with rough stone
 
@@ -53,4 +53,4 @@ Rough Stone Arch blocks can be used to construct arches but no longer than three
 
 ### Future Features
 
-* Rough stone blocks are intended to entirely replace raw stone blocks once mined out
+* Rough stone blocks are intended to entirely replace Raw Stone blocks once mined out
