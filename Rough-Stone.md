@@ -2,15 +2,13 @@
 
 **_Please note that this is a potential future feature._**
 
-A rough stone is a form of raw stone acquired via [Quarrying](Quarry) using the method of drilling and wedging.
+Rough stone is a form of raw stone that has been removed from the world by [Stone Quarrying](Quarry).
 
 ### Recipe
 
-A rough stone block is mined from a raw stone block via [Quarrying](Quarry).
+A rough stone block is harvested from a raw stone block by [Stone Quarrying](Quarry) using the method of drilling and wedging.
 
 ### Usage
-
-A rough stone block is very heavy and can only be transported on the back. It cannot be placed inside chest and other containers. It can be placed on the ground.
 
 A rough stone block can be used to build walls and carved into various other items and materials. Right click a rough stone while holding a [File](File) and having a hammer in your toolbar to open the stone carving GUI. The rough stone must be exposed to the air on all but the bottom side. Then complete the desired knapping pattern.
 
