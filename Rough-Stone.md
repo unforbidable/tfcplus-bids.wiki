@@ -6,11 +6,11 @@ Rough stone is a form of Raw Stone that has been removed from the world by [Ston
 
 ### Recipe
 
-A rough stone block is harvested from a Raw Stone block by [Stone Quarrying](Quarry) using the method of drilling and wedging.
+Harvest from a Raw Stone block by [Stone Quarrying](Quarry) using the method of drilling and wedging.
 
 ### Usage
 
-A rough stone block can be used to build walls and carved into various other items and materials. Right click a rough stone while holding a [File](File) and having a hammer in your toolbar to open the stone carving GUI. The rough stone must be exposed to the air on all but the bottom side. Then complete the desired knapping pattern.
+A rough stone block can be used to build walls and carved into various other items and materials. Right click a rough stone block while holding a [File](File) and having a hammer in your toolbar to open the stone carving GUI. The rough stone must be exposed to the air on all but the bottom side. Then complete the desired knapping pattern.
 
 * Saddle Quern Base
 ```
