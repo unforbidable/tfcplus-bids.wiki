@@ -21,7 +21,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
-* [Quarried Stone](Quarried-Stone)
+* [Rough Stone](Rough-Stone)
 * [Saddle Quern](Saddle-Quern)
 * [Coarse Flour](Coarse-Flour)
 * [Manual Press](Manual-Press)
