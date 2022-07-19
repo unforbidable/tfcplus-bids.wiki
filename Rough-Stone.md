@@ -10,6 +10,8 @@ Four Rough Stone Blocks can be combined in the crafting grid to make four Rough 
 
 ![RoughBrick](https://user-images.githubusercontent.com/14938119/179728319-d69ab8f1-1173-4b18-ad68-04b546215a05.png)
 
+Only Sedimentary Rough Stone and Rough Stone Bricks are available currently.
+
 ### Usage
 
 Rough stone blocks are subject to gravity and will fall down when not supported from bellow. They will not fall sideways like dirt would for example. This means they can be used to construct walls, but not roofs and ceilings.
@@ -29,3 +31,4 @@ Rough Stone Brick blocks will not fall as long as they are touching two other Ro
 * Stone carving of rough stone blocks will be possible using a [File](File) to produce various items and materials
 * Rough Stone Brick blocks will be made by stone carving instead
 * Rough Stone blocks are intended to entirely replace Raw Stone blocks once mined out
+* Rough Stone blocks of other times of rocks will be added when better drills that can mine harder rocks become available
