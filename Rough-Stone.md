@@ -10,6 +10,8 @@ A rough stone can be harvest block from a Raw Stone block by [Stone Quarrying](Q
 
 Four rough stone blocks can be combined in the crafting grid to make four rough stone brick blocks.
 
+![RoughBrick](https://user-images.githubusercontent.com/14938119/179728319-d69ab8f1-1173-4b18-ad68-04b546215a05.png)
+
 ### Usage
 
 Rough stone blocks are subject to gravity and will fall down when not supported from bellow. They will not fall sideways like dirt would for example. This means they can be used to construct walls, but not roofs and ceilings.
