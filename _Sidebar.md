@@ -15,7 +15,7 @@ Containers -
 [Drinking Glass, Shots and Jugs](Drinking-Glass),
 [Ceramic Mug](Clay-Mug)
 
-Building Blocks - 
+Building - 
 [Mud Brick Chimney](Mud-brick-Chimney),
 [Rough Stone and Bricks](Rough-Stone)
 
