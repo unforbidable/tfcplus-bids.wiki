@@ -12,7 +12,7 @@ Structures -
 [Quarry](Quarry)
 
 Containers - 
-[Drinking Glass](Drinking-Glass),
+[Drinking Glass, Shots and Jugs](Drinking-Glass),
 [Ceramic Mug](Clay-Mug)
 
 Building Blocks - 
