@@ -28,7 +28,7 @@ Rough Stone Brick blocks will not fall as long as they are touching two other Ro
 
 ### Future Features
 
-* Stone carving of rough stone blocks will be possible using a [File](File) to produce various items and materials
+* Carving of Rough Stone blocks will be possible using a [File](File) to produce various items and materials
 * Rough Stone Brick blocks will be made by stone carving instead
 * Rough Stone blocks are intended to entirely replace Raw Stone blocks once mined out
 * Rough Stone blocks of other times of rocks will be added when better drills that can mine harder rocks become available
