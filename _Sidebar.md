@@ -1,25 +1,20 @@
 [Home](Home)
 
-##### Tools
-
+Tools - 
 [Metal Blowpipe](Metal-Blowpipe), 
 [Drill](Drill)
 
-##### Devices
-
+Devices - 
 [Crucible](Crucible)
 
-##### Structures
-
+Structures - 
 [Furnace](Furnace), 
 [Quarry](Quarry)
 
-##### Containers
-
+Containers - 
 [Drinking Glass](Drinking-Glass),
 [Ceramic Mug](Clay-Mug)
 
-##### Building Blocks
-
+Building Blocks - 
 [Mudbrick Chimney](Mudbrick-Chimney),
 [Rough Stone](Rough-Stone)
