@@ -19,4 +19,6 @@ Building Blocks -
 [Mud Brick Chimney](Mud-brick-Chimney),
 [Rough Stone and Bricks](Rough-Stone)
 
-Misc - [Ore Bits](Ore-Bits)
+Misc - 
+[Ore Bits](Ore-Bits),
+[Ceramic Pipe](Ceramic-Pipe)
