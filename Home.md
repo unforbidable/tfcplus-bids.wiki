@@ -12,6 +12,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Metal Blowpipe](Metal-Blowpipe)
 * [Drinking Glass, Shot Glass and Glass Jug](Drinking-Glass)
 * [Furnace](Furnace)
+* [Ceramic Pipe](Pipe)
 * [Mud Brick Chimney](Mud-Brick-Chimney)
 * [Clay Mug](Clay-Mug)
 * [Drill](Drill)
