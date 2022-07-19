@@ -13,6 +13,8 @@ The quarrying process requires a [Drill](Drill) and several **sticks to be used 
 |Igneous Intrusive|Diorite, Gabbro, Granite|Steel|
 |Igneous Extrusive|Andesite, Basalt, Dacite, Rhyolite|Steel|
 
+Quarrying raw stone produces [Rough Stone](Rough-Stone) blocks.
+
 To successfully quarry a raw stone block, the block needs to be exposed to air at least on 3 sides that share one corner.
 
 The image bellow shows one block with three exposed sides with green numbers that can be quarried, and one block with only 2 sides exposed to air with red numbers that cannot.
@@ -35,6 +37,5 @@ Wedges can be removed from an unfinished quarry by breaking, preferably with an 
 
 ### Future Features
 
-* Instead of a raw stone bock, [Rough Stone](Rough-Stone) block will be dropped
 * It will be possible to quarry ice using a similar process
 * Wedges made from other materials will be available with better durability
