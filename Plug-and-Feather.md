@@ -10,7 +10,7 @@ A wooden Plug and Feather can be created by carving a Thick Log with an [Adze](A
 
 ### Usage
 
-Plug and Feathers are used as wedges when [Quarrying][Quarry] using the drill and wedge method. They get automatically consumed from the hot bar after a hole has been drilled with a [Drill](Drill).
+Plug and Feathers are used as wedges when [Quarrying](Quarry) using the drill and wedge method. They get automatically consumed from the hot bar after a hole has been drilled with a [Drill](Drill).
 
 ### Future Features
 
