@@ -16,5 +16,7 @@ Containers -
 [Ceramic Mug](Clay-Mug)
 
 Building Blocks - 
-[Mudbrick Chimney](Mudbrick-Chimney),
+[Mud Brick Chimney](Mud-brick-Chimney),
 [Rough Stone](Rough-Stone)
+
+Misc - [Ore Bits](Ore-Bits)
