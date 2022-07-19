@@ -11,7 +11,7 @@ Devices -
 
 Containers - 
 [Drinking Glass, Shots and Jugs](Drinking-Glass),
-[Ceramic Mug](Clay-Mug)
+[Clay Mug](Clay-Mug)
 
 Building - 
 [Mud Brick Chimney](Mud-brick-Chimney),
