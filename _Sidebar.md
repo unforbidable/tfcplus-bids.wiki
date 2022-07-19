@@ -5,9 +5,7 @@ Tools -
 [Drill](Drill)
 
 Devices - 
-[Crucible](Crucible)
-
-Structures - 
+[Crucible](Crucible),
 [Furnace](Furnace), 
 [Quarry](Quarry)
 
