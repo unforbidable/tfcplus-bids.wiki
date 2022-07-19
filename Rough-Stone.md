@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 Rough stone is a form of Raw Stone that has been removed from the world by [Stone Quarrying](Quarry).
 
 ### Recipe
@@ -28,4 +26,5 @@ Rough stone brick blocks will not fall as long as they are touching two other ro
 
 ### Future Features
 
+* Carving of rough stone blocks will be possible with a [File](File) to produce various items and materials
 * Rough stone blocks are intended to entirely replace Raw Stone blocks once mined out
