@@ -17,6 +17,6 @@ Containers -
 
 Building Blocks - 
 [Mud Brick Chimney](Mud-brick-Chimney),
-[Rough Stone](Rough-Stone)
+[Rough Stone and Bricks](Rough-Stone)
 
 Misc - [Ore Bits](Ore-Bits)
