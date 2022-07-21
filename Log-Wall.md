@@ -8,7 +8,7 @@ A log wall is a building block made from peeled logs.
 
 Combine a log with an [Adze](Adze) in your crafting grid to remove the bark and acquire a peeled log.
 
-Then combine 4 peeled logs in your crafting grid to create a Log Wall block.
+Then combine 2 peeled logs and an Axe in your crafting grid to create a Log Wall block.
 
 ### Construction
 
