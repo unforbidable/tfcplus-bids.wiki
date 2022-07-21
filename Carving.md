@@ -10,7 +10,7 @@ Right click a block that can be carved with an [Adze](Adze) to begin the process
 
 If the block can be carved a small bit will be carved away. Keep removing bits until the desired shape is realized.
 
-A carving cannot be moved or turned once started. It can be broken and destroyed, preferably with an [Adze](Adze).
+A carves block cannot be moved or turned once started. It can be broken and destroyed, preferably with an [Adze](Adze).
 
 Some blocks drop items when they are carved, and when the carving is destroyed. For example [Rough Stone](Rough-Stone) will drop some loose rocks. This presents a means of harvesing some measure of loose rocks by carving out the entire block.
 
