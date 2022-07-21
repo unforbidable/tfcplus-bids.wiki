@@ -6,7 +6,7 @@ A Plug and Feather is a three-piece tool set used to split stone.
 
 ### Recipe
 
-A wooden Plug and Feather can be created by carving a Thick Log with an [Adze](Adze).
+A wooden Plug and Feather can be created by carving a Log with an [Adze](Adze).
 
 ### Usage
 
