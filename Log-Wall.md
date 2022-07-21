@@ -12,7 +12,8 @@ Then combine 4 peeled logs in your crafting grid to create a Log Wall block.
 
 ### Construction
 
-Right click a surface while holding a Log Wall block to place it down. The logs will get oriented horizontally when placed.
+Right click a surface while holding a Log Wall block to place it down. The logs will get oriented horizontally when placed and interlock in the corners.
 
-When Log Wall blocks meet in a corner, the logs will 
+Placed Log Walls can be [Carved](Carving) with an [Adze](Adze).
+
 
