@@ -24,6 +24,8 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
 * [Adze](Adze)
+* [Stone and Wood Carving](Carving)
+* [Log Wall](Log Wall)
 * [Saddle Quern](Saddle-Quern)
 * [Coarse Flour](Coarse-Flour)
 * [Manual Press](Manual-Press)
