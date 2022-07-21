@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-An adze is a tool used for carving Thick Logs and [Rough Stone](Rough-Stone).
+An adze is a versatile tool used for shaping Thick Logs and [Rough Stone](Rough-Stone).
 
 ### Recipe
 
@@ -14,3 +14,12 @@ Then combine the Adze Head with a stick like so.
 
 ![Adze](https://user-images.githubusercontent.com/14938119/179862219-35ceadad-dac0-4365-8ee8-31a5828d7a04.png)
 
+### Usage
+
+The primary use of an Adze is [Carving](Carving) wood blocks and stone blocks, in a way similar to how TFC detailing is done using a chisel.
+
+It is used in some recipes such as [Rough Stone Bricks](Rough-Stone) and it can break same blocks faster compared to breaking by hand.
+
+### Future Feature
+
+* An adze will be used to peal bark from Logs and shaping them into [Log Walls](Log-Wall) along with an axe.
