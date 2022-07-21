@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-An adze is a versatile tool used for shaping Thick Logs and [Rough Stone](Rough-Stone).
+An adze is a versatile tool primarilly used for woking and shaping wood and soft sedimentary stone blocks.
 
 ### Recipe
 
@@ -16,7 +16,7 @@ Then combine the Adze Head with a stick like so.
 
 ### Usage
 
-The primary use of an Adze is [Carving](Carving) wood blocks and stone blocks, in a way similar to how TFC detailing is done using a chisel.
+The primary use of an Adze is [Carving](Carving) Thick Log and [Rough Stone](Rough-Stone) blocks, in a way similar to how TFC detailing is done using a chisel.
 
 It is used in some recipes such as [Rough Stone Bricks](Rough-Stone) and it can break same blocks faster compared to breaking by hand.
 
