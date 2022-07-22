@@ -4,7 +4,7 @@ Carving is a process of shaping blocks using an [Adze](Adze) similar to TFC deta
 
 ### Instructions
 
-Right click a block with an [Adze](Adze) while **sneaking** to begin the process. If the block can be carved, the cursor will now focus on a piece of the block. Right click while *not sneaking* to carve out the focused piece. Remove as many pieces as you please. Below is an capture of a Sandstone carving.
+Right click a block with an [Adze](Adze) while **sneaking** to begin the process. If the block can be carved, the cursor will now focus on a piece of the block. Right click while **not sneaking** to carve out the focused piece. Remove as many pieces as you please. Below is an capture of a Sandstone carving.
 
 ![Carving](https://user-images.githubusercontent.com/14938119/180498293-a3103434-0d45-4e0b-9141-5b9f09b9f1a8.png)
 
