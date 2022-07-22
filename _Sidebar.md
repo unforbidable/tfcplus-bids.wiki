@@ -2,12 +2,14 @@
 
 Tools - 
 [Metal Blowpipe](Metal-Blowpipe), 
-[Drill](Drill)
+[Drill](Drill),
+[Adze](Adze)
 
 Devices - 
 [Crucible](Crucible),
 [Furnace](Furnace), 
-[Quarry](Quarry)
+[Quarry](Quarry),
+[Carving](Carving)
 
 Containers - 
 [Drinking Glass, Shots and Jugs](Drinking-Glass),
