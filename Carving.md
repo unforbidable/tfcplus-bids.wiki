@@ -2,7 +2,7 @@
 
 Carving is a process of shaping blocks using an [Adze](Adze) similar to TFC detailing with a chisel.
 
-### Construction
+### Instructions
 
 Right click a block that can be carved with an [Adze](Adze) while sneaking to begin the process. If the block can be carved, the cursor will now focus on a piece of the block. Right click without sneaking to carve out the focused piece. Remove as many pieces as you please.
 
