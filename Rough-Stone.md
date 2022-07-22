@@ -25,10 +25,10 @@ Rough Stone Brick blocks will not fall as long as they are touching two other Ro
 ### Notes
 
 * TFC wooden supports can be used to keep Rough Stone blocks and Rough Stone Brick blocks from falling.
+* Rough Stone and Rough Stone Brick blocks can be [Carved](Carving) using an [Adze](Adze) into arbitrary shapes.
 
 ### Future Features
 
-* Carving of Rough Stone blocks will be possible using an [Adze](Adze) to produce various items and materials
-* Rough Stone Brick blocks will be made by stone carving instead
+* Rough Stone Brick blocks will be made with some use of an [Adze](Adze)
 * Rough Stone blocks are intended to entirely replace Raw Stone blocks once mined out
 * Rough Stone blocks for other types of rocks will be added when better drills that can mine harder rocks become available
