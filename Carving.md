@@ -14,6 +14,10 @@ Some blocks drop items when they are carved, and when the carved stone is destro
 
 In comparison to detailing with a chisel, the minimum sub block size removed when carving is 1/4, that is half the precision. Also, it is possible to carve only shallow, 1 piece deep, holes.
 
+### Notes
+
+* Only [Rough Stone and Bricks](Rough-Stone) can be carved currently.
+
 ### Future feature
 
 * Carving will be used to produce blocks and items matching a 4x4x4 recipe.
