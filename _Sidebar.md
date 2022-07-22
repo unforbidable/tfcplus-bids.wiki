@@ -8,14 +8,16 @@ Tools -
 Devices - 
 [Crucible](Crucible),
 [Furnace](Furnace), 
+
+Concepts - 
 [Quarry](Quarry),
 [Carving](Carving)
 
-Containers - 
+Liquid Containers - 
 [Drinking Glass, Shots and Jugs](Drinking-Glass),
 [Clay Mug](Clay-Mug)
 
-Building - 
+Building Blocks - 
 [Mud Brick Chimney](Mud-brick-Chimney),
 [Rough Stone and Bricks](Rough-Stone)
 
