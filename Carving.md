@@ -21,6 +21,7 @@ In comparison to detailing with a chisel, the minimum sub block size removed whe
 ### Notes
 
 * Only [Rough Stone and Rough Stone Brick](Rough-Stone) blocks can be carved currently.
+* Unlike chiseled blocks, a carved block displays the proper texture of the original block for each side. 
 
 ### Future feature
 
