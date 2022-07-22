@@ -26,6 +26,7 @@ Rough Stone Brick blocks will not fall as long as they are touching two other Ro
 
 * TFC wooden supports can be used to keep Rough Stone blocks and Rough Stone Brick blocks from falling.
 * Rough Stone and Rough Stone Brick blocks can be [Carved](Carving) using an [Adze](Adze) into arbitrary shapes.
+* Rough Stone and Rough Stone Brick blocks will not fall and break a [Carved](Carving) block that is under.
 
 ### Future Features
 
