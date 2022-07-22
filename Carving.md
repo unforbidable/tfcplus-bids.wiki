@@ -16,7 +16,7 @@ In comparison to detailing with a chisel, the minimum sub block size removed whe
 
 ### Notes
 
-* Only [Rough Stone and Brick](Rough-Stone) blocks can be carved currently.
+* Only [Rough Stone and Rough Stone Brick](Rough-Stone) blocks can be carved currently.
 
 ### Future feature
 
