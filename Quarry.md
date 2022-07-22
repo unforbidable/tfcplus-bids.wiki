@@ -2,7 +2,7 @@
 
 A quarry is a multiblock structure the allows harvesting blocks using the method of drilling and wedging.
 
-### Construction
+### Instructions
 
 The quarrying process requires a [Drill](Drill) and several **sticks to be used as wedges on your hot bar**. The material of the drill determines which types of stone can be quarried.
 
