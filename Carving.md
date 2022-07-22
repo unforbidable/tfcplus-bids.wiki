@@ -6,7 +6,7 @@ Carving is a process of shaping blocks using an [Adze](Adze) similar to TFC deta
 
 Right click a block that can be carved with an [Adze](Adze) while sneaking to begin the process. If the block can be carved, the cursor will now focus on a piece of the block. Right click without sneaking to carve out the focused piece. Remove as many pieces as you please.
 
-If you right click a carving with an [Adze](Adze) while sneaking the shape will get locked. Do this when you are finished with the carving, so the it cannot be altered by an accidental click. Right click a locked carving while sneaking again to unlock it.
+If you right click a carving with an [Adze](Adze) while sneaking the shape will get locked. You can do this when you are finished with the carving, so it cannot be altered by an accidental click. Right click a locked carving while sneaking again to unlock it.
 
 A carved block cannot be moved or turned once started. It can be broken and destroyed, preferably with an [Adze](Adze).
 
@@ -16,7 +16,7 @@ In comparison to detailing with a chisel, the minimum sub block size removed whe
 
 ### Notes
 
-* Only [Rough Stone and Bricks](Rough-Stone) can be carved currently.
+* Only [Rough Stone and Brick](Rough-Stone) blocks can be carved currently.
 
 ### Future feature
 
