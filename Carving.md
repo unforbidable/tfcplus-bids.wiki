@@ -4,9 +4,13 @@ Carving is a process of shaping blocks using an [Adze](Adze) similar to TFC deta
 
 ### Instructions
 
-Right click a block with an [Adze](Adze) while **sneaking** to begin the process. If the block can be carved, the cursor will now focus on a piece of the block. Right click without sneaking to carve out the focused piece. Remove as many pieces as you please.
+Right click a block with an [Adze](Adze) while **sneaking** to begin the process. If the block can be carved, the cursor will now focus on a piece of the block. Right click while *not sneaking* to carve out the focused piece. Remove as many pieces as you please. Below is an capture of a Sandstone carving.
 
-If you right click a carving with an [Adze](Adze) while **sneaking** the shape will get locked. You can do this when you are finished with the carving, so it cannot be altered by an accidental click. Right click a locked carving while **sneaking** again to unlock it.
+![Carving](https://user-images.githubusercontent.com/14938119/180498293-a3103434-0d45-4e0b-9141-5b9f09b9f1a8.png)
+
+If you right click a carving with an [Adze](Adze) while **sneaking** the shape will get locked. A locked carving cannot be worked on. You can do this when you are finished with the carving, so it cannot be altered by an accidental click. Right click a locked carving while **sneaking** to unlock it. The image below shows the same carving but it's locked and you can see that no single piece is focused - the entire carving is selected when you look at it.
+
+![CarvingLocked](https://user-images.githubusercontent.com/14938119/180498307-4b6f9d84-3a63-4d52-8fd9-4dcc3fc4fa96.png)
 
 A carved block cannot be moved or turned once started. It can be broken and destroyed, preferably with an [Adze](Adze).
 
