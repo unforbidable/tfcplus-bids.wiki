@@ -9,7 +9,7 @@ First build a forge and then place a [Clay or Fireclay Crucible](Crucible) on to
 
 Then enclose the crucible on three sides (the walls) and the top (the roof) with a non-flammable solid block, such as brick block or smooth stone.
 
-At last, completely close-off the remaining side with a chimney block. A [Stone-age chimney](Stone-age-chimney) block is allowed. The chimney block must not be blocked from the sky.
+At last, completely close-off the remaining side with a chimney block. A [Mud Brick Chimney](Mud-Brick-Chimney) block is allowed. The chimney block must not be blocked from the sky.
 
 * Incomplete furnace
 
