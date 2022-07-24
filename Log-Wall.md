@@ -18,4 +18,4 @@ Right click a surface while holding a Log Wall block to place it down. The logs 
 
 * Placed Log Wall blocks can be [Carved](Carving) with an [Adze](Adze).
 
-* Thick Logs or Split Logs cannot be used in the construction of Log Walls.
+* Thick Logs can be used for Log Walls but they need to be cut into Split Logs first.
