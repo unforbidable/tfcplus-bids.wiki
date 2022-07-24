@@ -10,8 +10,6 @@ Combine a Rough Stone block with an [Adze](Adze) in the crafting grid to make tw
 
 Combine two Loose Rough Stone Bricks and two pieces of Mud to make a Rough Stone Brick block.
 
-![RoughBrick](https://user-images.githubusercontent.com/14938119/179728319-d69ab8f1-1173-4b18-ad68-04b546215a05.png)
-
 Only Sedimentary Rough Stone blocks are available currently.
 
 ### Usage
