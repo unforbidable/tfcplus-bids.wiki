@@ -26,7 +26,7 @@ The table bellow shows blocks than can be carved, and the amount of material dro
 |Rough Stone|1-4 loose rocks||
 |Rough Stone Bricks|2 Rough Stone Loose Bricks||
 
-The smallest piece that can be carved is 1/4 of the block width, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes. There are no carving modes currently.
+The smallest piece that can be carved is 1/4 of the block's size, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes. There are no carving modes currently.
 
 ### Notes
 
