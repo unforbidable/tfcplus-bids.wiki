@@ -1,6 +1,6 @@
 ### Description
 
-An adze is a versatile tool primarilly used for woking and shaping wood and soft sedimentary stone blocks.
+An adze is a versatile tool primarilly used for shaping wood and stone blocks.
 
 ### Recipe
 
