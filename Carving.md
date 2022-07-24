@@ -16,11 +16,12 @@ A carved block cannot be moved or turned once started. It can be broken and dest
 
 Some blocks drop items when they are carved, and when the carved stone is destroyed. For example [Rough Stone](Rough-Stone) will drop some extra loose rocks. This presents a means of harvesting some measure of loose rocks by carving out the entire block.
 
+Carving raw stone is possible as long as the carved block is exposed enough. You won't be able to dig out tunnels and entire caves.
+
 The smallest piece that can be carved is 1/4 of the block width, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes. There are no carving modes currently.
 
 ### Notes
 
-* Only [Rough Stone and Rough Stone Brick](Rough-Stone) blocks can be carved currently.
 * Unlike chiseled blocks, a carved block displays the proper texture of the original block for each side. 
 
 ### Future feature
