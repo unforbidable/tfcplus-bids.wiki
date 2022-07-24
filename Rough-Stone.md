@@ -4,7 +4,7 @@ Rough Stone is a form of Raw Stone that has been removed from the world by [Ston
 
 ### Recipe
 
-Harvested a Rough Stone block from a Raw Stone block by [Stone Quarrying](Quarry) using the method of drilling and wedging.
+Harveste a Rough Stone block from a Raw Stone block by [Stone Quarrying](Quarry) using the method of drilling and wedging.
 
 Combine a Rough Stone block with an [Adze](Adze) in the crafting grid to make two Loose Rough Stone Bricks.
 
