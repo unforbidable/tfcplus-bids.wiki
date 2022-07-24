@@ -14,9 +14,9 @@ Then combine the Adze Head with a stick like so.
 
 ### Usage
 
-The primary use of an Adze is [Carving](Carving) Thick Log and [Rough Stone](Rough-Stone) blocks, in a way similar to how TFC detailing is done using a chisel.
+The primary use of an Adze is [Carving](Carving) blocks such as Thick Log and [Rough Stone](Rough-Stone) blocks, in a way similar to how TFC detailing is done using a chisel.
 
-It is used in some recipes such as [Rough Stone Bricks](Rough-Stone) and it can break same blocks faster compared to breaking by hand.
+It is used in some recipes such as making [Loose Rough Stone Bricks](Rough-Stone) and it can break same blocks faster compared to breaking by hand.
 
 ### Future Feature
 
