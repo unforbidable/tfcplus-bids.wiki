@@ -35,6 +35,10 @@ The image bellow shows a complete quarry, ready to be mined with a hammer.
 
 Wedges can be removed from an unfinished quarry by breaking, preferably with an axe, and they may also drop voluntarily when other blocks near by are mined and they are no longer needed. 
 
+### Notes
+
+* In some instances an [Adze](Adze) can be used to [Carve out](Carving) blocks that prevent another block from being quarried.
+
 ### Future Features
 
 * It will be possible to quarry ice using a similar process
