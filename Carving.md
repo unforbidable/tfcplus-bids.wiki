@@ -14,7 +14,7 @@ If you right click a carving with an [Adze](Adze) while **sneaking** the shape w
 
 A carved block cannot be moved or turned once started. It can be broken and destroyed, preferably with an [Adze](Adze).
 
-Some blocks drop items when they are carved, and when the carved stone is destroyed. For example [Rough Stone](Rough-Stone) will drop some extra loose rocks. This presents a means of harvesting some measure of loose rocks by carving out the entire block.
+Some blocks drop items when they are carved, and when the carved stone is destroyed. For example Raw Stone and [Rough Stone](Rough-Stone) will drop loose rocks. This presents a means of harvesting some measure of loose rocks by carving out the entire block.
 
 Carving raw stone is possible as long as the carved block is exposed enough. You won't be able to dig out tunnels and entire caves.
 
