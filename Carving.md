@@ -18,6 +18,14 @@ Some blocks drop items when they are carved, and when the carved stone is destro
 
 Carving raw stone is possible as long as the carved block is exposed enough. You won't be able to dig out tunnels and entire caves.
 
+The table bellow shows blocks than can be carved, and the amount of material dropped when the entire block has been carved out, or destroyed.
+
+|Block|Drops|Notes|
+|---|---|---|
+|Raw Stone|1-4 loose rocks|Must be sufficiently exposed|
+|Rough Stone|1-4 loose rocks||
+|Rough Stone Bricks|2 Rough Stone Loose Bricks||
+
 The smallest piece that can be carved is 1/4 of the block width, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes. There are no carving modes currently.
 
 ### Notes
