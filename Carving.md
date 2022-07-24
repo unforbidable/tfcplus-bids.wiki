@@ -30,7 +30,7 @@ The smallest piece that can be carved is 1/4 of the block's size, compared to 1/
 
 ### Notes
 
-* Unlike chiseled blocks, a carved block displays the proper texture of the original block for each side. 
+* Unlike chiseled blocks, a carved block displays the proper texture of the original block for each side, with the exception of sandstone dynamic layer colors.
 
 ### Future feature
 
