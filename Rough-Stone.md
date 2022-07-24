@@ -28,6 +28,7 @@ Rough Stone Brick blocks do not fall.
 
 ### Notes
 
+* When chiseling a Rough Stone Brick block up to 4 Loose Rough Stone Bricks can be harvested.
 * TFC wooden supports can be used to keep Rough Stone blocks from falling.
 * Rough Stone and Rough Stone Brick blocks can be [Carved](Carving) using an [Adze](Adze) into arbitrary shapes.
 * Rough Stone blocks will not fall and destroy a [Carved](Carving) block that is directly under them.
