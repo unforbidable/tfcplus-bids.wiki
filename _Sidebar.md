@@ -19,7 +19,7 @@ Liquid Containers -
 
 Building Blocks - 
 [Mud Brick Chimney](Mud-brick-Chimney),
-[Rough Stone and Bricks](Rough-Stone)
+[Rough Stone and Rough Stone Bricks](Rough-Stone)
 
 Misc - 
 [Ore Bits](Ore-Bits),
