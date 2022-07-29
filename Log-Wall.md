@@ -28,9 +28,11 @@ When attaching a log wall block to the side of another block while sneaking, a w
 
 ### Notes
 
+* Peeled logs can be used in various recipes instead of normal logs.
 * Placed Log Wall blocks can be [Carved](Carving) with an [Adze](Adze), 
 * [Carved](Carving) Log Walls drops up to 2 peeled logs.
 
 ### Future Features
 
 * Some logs will drop bark when peeled which will be used for crafting items such as bark baskets.
+* Peeled logs will need to be air dried before they can be used to build log walls, crafted with or burned.
