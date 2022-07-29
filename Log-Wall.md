@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 A log wall is a building block made from [Peeled Logs](Peeled-Log) allowing the construction of buildings using interlocked logs without a saw and advanced carpentry.
 
 ### Recipe
