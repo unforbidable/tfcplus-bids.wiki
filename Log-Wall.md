@@ -31,7 +31,7 @@ When attaching a log wall block to the side of another block while sneaking, a w
 ### Notes
 
 * Placed Log Wall blocks can be [Carved](Carving) with an [Adze](Adze), 
-* [Carved](Carving) of Log Wall blocks drops up to 2 [Peeled Logs](Peeled-Log).
+* A Log Wall block cab drop up to 2 [Peeled Logs](Peeled-Log) when [Carved](Carving).
 
 ### Future Features
 
