@@ -10,11 +10,11 @@ Combine a log with an [Adze](Adze) in your crafting grid to remove the bark and 
 
 Combine 2 peeled logs and an [Adze](Adze) in your crafting grid to create a Log Wall block.
 
-Thick Logs can be used for peeled logs but they need to be cut into Split Logs first and then peeled and shaped with an [Adze](Adze) and an Axe.
+Thick Logs can be used to create peeled logs but they need to be cut into Split Logs first and then peeled and shaped with an [Adze](Adze) and an Axe.
 
 ### Construction
 
-Right click a surface while holding a Log Wall block to place it down. Depending on which side the surface is, the corresponding type of log wall gets built.
+Right click a surface while holding a Log Wall block to place it down. Depending on which side the surface is, the corresponding type of log wall gets placed.
 
 Placing a log wall block on top of another creates a log wall corner. Then attaching a log wall block to either side of the corner block creates a horizontal log wall, either going East to West or North to South. 
 
