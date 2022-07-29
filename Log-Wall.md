@@ -8,7 +8,7 @@ Combine 2 [Peeled Logs](Peeled-Log) and an [Adze](Adze) in your crafting grid to
 
 ![LogWall](https://user-images.githubusercontent.com/14938119/181723206-6b4a6c63-02a3-4425-a778-b012f6f90952.png)
 
-Log Walls can be crafted for any wood type other than Palm and Bamboo.
+Log Walls can be crafted from any type of wood except Palm and Bamboo.
 
 ### Construction
 
