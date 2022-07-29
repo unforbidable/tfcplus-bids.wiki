@@ -1,0 +1,28 @@
+### Description
+
+**_Please note that this is a potential future feature._**
+
+Peeled logs are regular logs that had they bark removed.
+
+### Recipe
+
+Combine a log with an [Adze](Adze) in your crafting grid to remove the bark and acquire a peeled log.
+
+![PeeledLog](https://user-images.githubusercontent.com/14938119/181723147-37adfc19-a9e2-41a6-b66b-3e8b015a0e6a.png)
+
+Thick Logs can be used to create peeled logs but they need to be cut into Split Logs first and then peeled and shaped with an [Adze](Adze) and an Axe.
+
+![SplitPeeledLog](https://user-images.githubusercontent.com/14938119/181723171-0b36c8a1-2216-416e-a31e-6cfe1e67ce82.png)
+
+### Usage
+
+Peeled logs can be used to build [Log Walls](Log-Wall) and they can also be used in various recipes instead of normal logs.
+
+### Notes
+
+* [Carved](Carving) of Log Wall blocks drops up to 2 peeled logs.
+
+### Future Features
+
+* Some logs will drop bark when peeled which will be used for crafting items such as bark baskets.
+* Peeled logs will need to be air dried before they can be used to build log walls, crafted with or burned.
