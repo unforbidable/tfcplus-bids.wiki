@@ -12,6 +12,8 @@ Thick Logs can be used to create peeled logs but they need to be cut into Split 
 
 ![SplitPeeledLog](https://user-images.githubusercontent.com/14938119/181723171-0b36c8a1-2216-416e-a31e-6cfe1e67ce82.png)
 
+Peeled logs can be crafted from logs of any type of wood except Palm and Bamboo.
+
 ### Usage
 
 Peeled logs can be used to build [Log Walls](Log-Wall) and they can also be used in various recipes instead of normal logs.
