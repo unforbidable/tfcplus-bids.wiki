@@ -20,12 +20,13 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Rough Stone and Rough Stone Bricks](Rough-Stone)
 * [Adze](Adze)
 * [Stone and Wood Carving](Carving)
+* [Peeled Logs](Peeled-Log)
+* [Log Walls](Log-Wall)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
-* [Log Wall](Log-Wall)
 * [Saddle Quern](Saddle-Quern)
 * [Coarse Flour](Coarse-Flour)
 * [Manual Press](Manual-Press)
