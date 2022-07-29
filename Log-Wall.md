@@ -2,21 +2,13 @@
 
 **_Please note that this is a potential future feature._**
 
-A log wall is a building block made from peeled logs allowing the construction of buildings using interlocked logs without a saw and advanced carpentry.
+A log wall is a building block made from [Peeled Logs](Peeled-Log) allowing the construction of buildings using interlocked logs without a saw and advanced carpentry.
 
 ### Recipe
 
-Combine a log with an [Adze](Adze) in your crafting grid to remove the bark and acquire a peeled log.
-
-![PeeledLog](https://user-images.githubusercontent.com/14938119/181723147-37adfc19-a9e2-41a6-b66b-3e8b015a0e6a.png)
-
-Combine 2 peeled logs and an [Adze](Adze) in your crafting grid to create a Log Wall block.
+Combine 2 [Peeled Logs](Peeled-Log) and an [Adze](Adze) in your crafting grid to create a Log Wall block.
 
 ![LogWall](https://user-images.githubusercontent.com/14938119/181723206-6b4a6c63-02a3-4425-a778-b012f6f90952.png)
-
-Thick Logs can be used to create peeled logs but they need to be cut into Split Logs first and then peeled and shaped with an [Adze](Adze) and an Axe.
-
-![SplitPeeledLog](https://user-images.githubusercontent.com/14938119/181723171-0b36c8a1-2216-416e-a31e-6cfe1e67ce82.png)
 
 ### Construction
 
@@ -40,12 +32,9 @@ When attaching a log wall block to the side of another block while sneaking, a w
 
 ### Notes
 
-* Peeled logs can be used in various recipes instead of normal logs.
 * Placed Log Wall blocks can be [Carved](Carving) with an [Adze](Adze), 
-* [Carved](Carving) of Log Wall blocks drops up to 2 peeled logs.
+* [Carved](Carving) of Log Wall blocks drops up to 2 [Peeled Logs](Peeled-Log).
 
 ### Future Features
 
-* Some logs will drop bark when peeled which will be used for crafting items such as bark baskets.
-* Peeled logs will need to be air dried before they can be used to build log walls, crafted with or burned.
-* Log walls from Bamboo and Palm will be available made from normal logs.
+* Log Walls from Bamboo and Palm will be available made from normal logs.
