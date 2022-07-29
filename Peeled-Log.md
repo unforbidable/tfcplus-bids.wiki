@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 Peeled logs are regular logs that had they bark removed.
 
 ### Recipe
