@@ -2,13 +2,15 @@
 
 **_Please note that this is a potential future feature._**
 
-A log wall is a building block made from peeled logs allowing the construction of buildings using interlocked logs without a saw and sophisticated carpentry.
+A log wall is a building block made from peeled logs allowing the construction of buildings using interlocked logs without a saw and advanced carpentry.
 
 ### Recipe
 
 Combine a log with an [Adze](Adze) in your crafting grid to remove the bark and acquire a peeled log.
 
 Combine 2 peeled logs and an [Adze](Adze) in your crafting grid to create a Log Wall block.
+
+Thick Logs can be used for peeled logs but they need to be cut into Split Logs first and then peeled and shaped with an [Adze](Adze) and an Axe.
 
 ### Construction
 
@@ -20,12 +22,14 @@ Notice the horizontal wall block going North to South has logs shifted 1/4 of th
 
 There are three alternative log wall building blocks, better suitable for building structures other than log cabins walls. Hold the shift key (sneak) while placing the log wall block to place the alternative block. 
 
-When placing a log wall on top of another block while sneaking, a vertical log block gets placed instead of a log wall corner. 
+When placing a log wall on top of another block while sneaking, a log wall corner block is placed without the ends of logs showing. This can be useful if you want to attach corners logs sticking out manually and [Carving](Carving) them with an [Adze](Adze).
 
-When attaching a log wall block to the side of another block while sneaking, a wall going East to West now has logs shifted 1/4 of the block vertically, and log wall going North to South does not.
+When attaching a log wall block to the side of another block while sneaking, a wall going East to West now has logs shifted 1/4 of the block vertically, and log wall going North to South does not. This can be useful when building floors and ceilings and you want the logs going perpendicularly.
 
 ### Notes
 
-* Placed Log Wall blocks can be [Carved](Carving) with an [Adze](Adze).
+* Placed Log Wall blocks can be [Carved](Carving) with an [Adze](Adze), which may drop up to 2 peeled logs.
 
-* Thick Logs can be used for Log Walls but they need to be cut into Split Logs first.
+### Future Features
+
+* Some logs will drop bark when peeled which will be used for crafting items such as bark baskets.
