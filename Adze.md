@@ -18,6 +18,4 @@ The primary use of an Adze is [Carving](Carving) blocks such as Thick Log and [R
 
 It is used in some recipes such as making [Loose Rough Stone Bricks](Rough-Stone) and it can break same blocks faster compared to breaking by hand.
 
-### Future Feature
-
-* An adze will be used to peal bark from Logs and shaping them into [Log Walls](Log-Wall) along with an axe.
+An adze can be used to peal bark from Logs and shaping them into [Log Walls](Log-Wall).
