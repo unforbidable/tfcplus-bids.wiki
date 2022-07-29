@@ -48,3 +48,4 @@ When attaching a log wall block to the side of another block while sneaking, a w
 
 * Some logs will drop bark when peeled which will be used for crafting items such as bark baskets.
 * Peeled logs will need to be air dried before they can be used to build log walls, crafted with or burned.
+* Log walls from Bamboo and Palm will be available made from normal logs.
