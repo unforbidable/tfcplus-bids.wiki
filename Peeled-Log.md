@@ -20,7 +20,7 @@ Peeled logs can be used to build [Log Walls](Log-Wall) and they can also be used
 
 ### Notes
 
-* [Carved](Carving) of Log Wall blocks drops up to 2 peeled logs.
+* [Carving](Carving) Log Wall blocks drops up to 2 peeled logs.
 
 ### Future Features
 
