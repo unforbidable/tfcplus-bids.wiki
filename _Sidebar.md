@@ -19,8 +19,10 @@ Liquid Containers -
 
 Building Blocks - 
 [Mud Brick Chimney](Mud-brick-Chimney),
-[Rough Stone and Rough Stone Bricks](Rough-Stone)
+[Rough Stone and Rough Stone Bricks](Rough-Stone),
+[Log Walls](Log-Wall)
 
-Misc - 
+Materials - 
 [Ore Bits](Ore-Bits),
-[Ceramic Pipe](Ceramic-Pipe)
+[Ceramic Pipe](Ceramic-Pipe),
+[Peeled Logs](Peeled-Log)
