@@ -23,8 +23,10 @@ The table bellow shows blocks than can be carved, and the amount of material dro
 |Block|Drops|Notes|
 |---|---|---|
 |Raw Stone|1-4 loose rocks|Must be sufficiently exposed|
-|Rough Stone|1-4 loose rocks||
-|Rough Stone Bricks|4 Loose Rough Stone Bricks||
+|[Rough Stone](Rough-Stone)|1-4 loose rocks||
+|[Rough Stone Bricks](Rough-Stone)|4 [Loose Rough Stone Bricks](Rough-Stone)||
+|[Log Wall](Log-Wall)|2 [Peeled Logs](Peeled-Log)||
+|Stacked Logs|4 logs|| 
 
 The smallest piece that can be carved is 1/4 of the block's size, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes. There are no carving modes currently.
 
