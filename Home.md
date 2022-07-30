@@ -31,3 +31,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Coarse Flour](Coarse-Flour)
 * [Manual Press](Manual-Press)
 * [Plug and Feather](Plug-and-Feather)
+* [Wood Pile](Wood-Pile)
+* [Chopping Block](Chopping-Block)
+* [Firewood](Firewood)
