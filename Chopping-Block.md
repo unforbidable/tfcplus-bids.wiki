@@ -16,7 +16,7 @@ Hold an item that you want to split in your hand and right click the block while
 
 Right click the top of the chopping block with an empty hand to retrieve an item that has been placed on it.
 
-A chopping block can also serve as a storage for axes. Hold an axe in your hand and right click while **sneaking** to place in on the chopping block instead.
+A chopping block can also serve as a storage for axes. Hold an axe in your hand and right click while **sneaking** to place in on the chopping block.
 
 ### Notes
 
