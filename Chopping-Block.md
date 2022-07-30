@@ -6,7 +6,7 @@ A chopping block is a block on which material can be split into smaller pieces w
 
 ### Recipe
 
-A chopping block is crafted by [Carving](Carving) a large log. First place the large log down on the ground so that the sides that have been cut point up and down. Then using and [Adze](Adze) carve out the very top layer of the block (reducing its size to 4x3x4). Lastly, mine the block to complete the recipe.
+A chopping block is crafted by [Carving](Carving) a large log. First place the large log down on the ground so that the sides that have been cut point up and down. Then using an [Adze](Adze) carve out the very top layer of the block (reducing its size to 4x3x4). Lastly, mine the block to complete the recipe.
 
 ### Usage
 
