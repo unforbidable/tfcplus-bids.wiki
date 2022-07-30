@@ -20,4 +20,4 @@ A chopping block can also serve as a storage for axes. Hold an axe in your hand 
 
 ### Notes
 
-* Chopping block supports recipes involving various materials and tools other than an axe.
+* Chopping block supports recipes employing various materials and tools other than an axe.
