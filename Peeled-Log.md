@@ -21,6 +21,7 @@ Peeled logs can be used to build [Log Walls](Log-Wall) and they can also be used
 ### Notes
 
 * [Carving](Carving) Log Wall blocks drops up to 2 peeled logs.
+* Bamboo and Palm logs cannot be peeled.
 
 ### Future Features
 
