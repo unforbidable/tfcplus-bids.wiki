@@ -26,4 +26,4 @@ Peeled logs can be used to build [Log Walls](Log-Wall) and they can also be used
 ### Future Features
 
 * Some logs will drop bark when peeled which will be used for crafting items such as bark baskets.
-* Peeled logs will need to be air dried before they can be used to build log walls, crafted with or burned.
+* Peeled logs will need to be seasoned in a [Wood Pile](Wood-Pile) before they can be used to build log walls, crafted with or burned.
