@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-A wood pile serves for storing and drying wood such as peeled logs and firewood.
+A wood pile serves for storing and drying wood such as [Peeled Logs](Peeled-Log) and [Firewood](Firewood).
 
 ### Construction
 
