@@ -10,14 +10,26 @@ A chopping block is crafted by [Carving](Carving) a large log. First place the l
 
 ### Usage
 
-A chopping block is mainly used to split logs into [Firewood](Firewood).
+A chopping block can be used to chop up large logs and logs with an axe.
 
-Hold an item that you want to split in your hand and right click the block while **sneaking** to place it on the chopping block. Up to four items can be placed. Then right click the top of the block while holding an axe to chop it up. The resulting material is dropped around the chopping block.
+Hold an item that you want to split in your hand and right click the block while **sneaking** to place it on the chopping block. Then right click the top of the block while holding an axe to chop it up. The resulting material is dropped around the chopping block.
+
+Up to four small items can be placed on the chopping block, or one that is large.
 
 Right click the top of the chopping block with an empty hand to retrieve an item that has been placed on it.
 
 A chopping block can also serve as a storage for axes. Hold an axe in your hand and right click while **sneaking** to place in on the chopping block.
 
+|Source|Product|Note|
+|---|---|---|
+|Log|[Firewood](Firewood)|---|
+|Seasoned Log|[Seasoned Firewood](Firewood)|---|
+|Split Log|[Firewood](Firewood)|---|
+|Seasoned Split Log|[Seasoned Firewood](Firewood)|---|
+|[Peeled Log](Peeled-Log)|[Firewood](Firewood)|---|
+|[Seasoned Peeled Log](Peeled-Log)|[Seasoned Firewood](Firewood)|---|
+|Large Log|4 Split Logs|One at a time|
+
 ### Notes
 
-* Chopping block supports recipes employing various materials and tools other than an axe.
+* Chopping block supports recipes involving the splitting of various materials.
