@@ -16,7 +16,7 @@ Hold an item that you want to split in your hand and right click the block while
 
 Up to four small items can be placed on the chopping block, or one that is large.
 
-Right click the top of the chopping block with an empty hand to retrieve an item that has been placed on it.
+Right click the top of the chopping block with an empty hand while **sneaking** to retrieve an item that has been placed on it.
 
 |Source|Product|Note|
 |---|---|---|
@@ -32,4 +32,4 @@ A chopping block can also serve as a storage for axes. Hold an axe in your hand 
 
 ### Notes
 
-* Chopping block supports recipes involving the splitting of various materials.
+* Chopping block supports generic recipes involving various materials and employing various tools.
