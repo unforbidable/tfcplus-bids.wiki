@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-A wood pile serves for storing and seasoning wood such as fresh [Peeled Logs](Peeled-Log) and [Firewood](Firewood).
+A wood pile serves for storing and seasoning wood material such as fresh [Peeled Logs](Peeled-Log) and [Firewood](Firewood).
 
 ### Construction
 
