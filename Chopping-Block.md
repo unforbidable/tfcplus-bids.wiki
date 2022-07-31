@@ -18,8 +18,6 @@ Up to four small items can be placed on the chopping block, or one that is large
 
 Right click the top of the chopping block with an empty hand to retrieve an item that has been placed on it.
 
-A chopping block can also serve as a storage for axes. Hold an axe in your hand and right click while **sneaking** to place in on the chopping block.
-
 |Source|Product|Note|
 |---|---|---|
 |Log|[Firewood](Firewood)|---|
@@ -29,6 +27,8 @@ A chopping block can also serve as a storage for axes. Hold an axe in your hand 
 |[Peeled Log](Peeled-Log)|[Firewood](Firewood)|---|
 |[Seasoned Peeled Log](Peeled-Log)|[Seasoned Firewood](Firewood)|---|
 |Large Log|4 Split Logs|One at a time|
+
+A chopping block can also serve as a storage for axes. Hold an axe in your hand and right click while **sneaking** to place in on the chopping block.
 
 ### Notes
 
