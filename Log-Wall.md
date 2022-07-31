@@ -16,7 +16,7 @@ Right click a surface while holding a Log Wall block to place it down. Depending
 
 Placing a log wall block on top of another creates a log wall corner. Then attaching a log wall block to either side of the corner block creates a horizontal log wall, either going East to West or North to South. 
 
-Notice the horizontal wall block going North to South has logs shifted 1/4 of the block vertically. This is so that the logs can interlock in the corners. It also means that the top and bottom log is cut in half, creating a visually flat surface, when used as floor or ceiling blocks. In contrast, log wall blocks going East to West create a visually round surface when used as floor or ceiling blocks.
+Notice the horizontal wall block going North to South has logs shifted 1/4 of the block vertically. This is so that the logs visually interlock in the corners. It also means that the top and bottom log is cut in half, creating a visually flat surface, when used as floor or ceiling blocks. In contrast, log wall blocks going East to West create a visually round surface when used as floor or ceiling blocks.
 
 ![Corner](https://user-images.githubusercontent.com/14938119/181723990-3553f814-da7a-40c8-ac5d-7c9fa30b3deb.png)
 
