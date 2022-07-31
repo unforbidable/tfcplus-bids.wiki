@@ -6,7 +6,7 @@ A wood pile serves for storing and seasoning wood such as fresh [Peeled Logs](Pe
 
 ### Construction
 
-Right click the ground while holding a wood item in your hand to start a wood pile.
+Right click the ground while **sneaking** and holding a wood item in your hand to start a wood pile.
 
 ### Seasoning
 
