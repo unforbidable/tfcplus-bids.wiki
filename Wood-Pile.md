@@ -24,6 +24,10 @@ Wood that is freshly cut will automatically dry out in a wood pile over time.
 
 The wood seasoning duration depends on the type of wood, and the type of wood item. Wood will also dry faster when protected from the rain and snow, under a roof, or inside a cave.
 
+### Notes
+
+* A wood pile can accept items by other mods and can also season them if desired, via the API.
+
 ### Future Features
 
 * It will be possible to make charcoal by setting wood piles on fire and covering them up with dirt.
