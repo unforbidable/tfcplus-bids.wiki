@@ -2,11 +2,11 @@
 
 **_Please note that this is a potential future feature._**
 
-A wood pile serves for storing and seasoning wood material such as fresh [Peeled Logs](Peeled-Log) and [Firewood](Firewood).
+Wood Pile serves for storing and seasoning wood material such as fresh [Peeled Logs](Peeled-Log) and [Firewood](Firewood).
 
 ### Construction
 
-Right click while **sneaking** and holding a wood item in your hand to start a Wood Pile. A solid top surface is required to place a wood pile.
+Right click while **sneaking** and holding a wood item in your hand to start a Wood Pile. A solid top surface is required to place a Wood Pile.
 
 Right click without sneaking while holding more wood items in your hand to add them to an existing wood pile.
 
