@@ -6,11 +6,15 @@ A wood pile serves for storing and seasoning wood material such as fresh [Peeled
 
 ### Construction
 
-Right click while **sneaking** and holding a wood item in your hand to start a wood pile. A solid top surface is required to place a wood pile.
+Right click while **sneaking** and holding a wood item in your hand to start a Wood Pile. A solid top surface is required to place a wood pile.
 
-Right click without sneaking while holding more wood items in your hand to add them to an existing log pile.
+Right click without sneaking while holding more wood items in your hand to add them to an existing wood pile.
 
-Right click without holding a wood item in your hand to open the wood pile GUI that allows you to add or remove wood items.
+Right click without holding a wood item in your hand to open the Wood Pile GUI that allows you to add or remove wood items.
+
+Right click with an empty hand while **sneaking** the log you are pointing at from the wood pile. If you use WAILA, it will show you the name of the item and also the total count in the Wood Pile.
+
+A wood pile will also accept TFC logs and chopped logs. TFC logs and chopped logs cannot be used to create a Wood Pile, since they are used to create a TFC log pile instead.
 
 ### Seasoning
 
