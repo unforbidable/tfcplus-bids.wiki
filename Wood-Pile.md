@@ -36,6 +36,7 @@ The default seasoning duration is 5 days, but depending on the type of wood, and
 * By default odd rows are rotated similar to TFC log pile but this can be disabled in the options.
 * Chopped logs take advantage of Log Wall textures and render differently than that do in a TFC log pile.
 * Wood Pile can be oriented in all 4 horizontal directions.
+* Neither peeled logs or seasoned peeled logs can be used as fuel in a fire pit.
 
 ### Future Features
 
