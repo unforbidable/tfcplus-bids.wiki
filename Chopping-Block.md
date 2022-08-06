@@ -21,9 +21,11 @@ Right click the top of the chopping block with an empty hand while **sneaking** 
 |Source|Product|Note|
 |---|---|---|
 |Log|[Firewood](Firewood)||
+|Seasoned Log|[Seasoned Firewood](Firewood)||
 |Split Log|[Firewood](Firewood)||
+|Seasoned Split Log|[Seasoned Firewood](Firewood)||
 |[Peeled Log](Peeled-Log)|[Firewood](Firewood)||
-|[Seasoned Log](Peeled-Log)|[Seasoned Firewood](Firewood)||
+|[Seasoned Peeled Log](Peeled-Log)|[Seasoned Firewood](Firewood)||
 |Large Log|4 Split Logs|One at a time|
 
 A chopping block can also serve as a storage for axes. Hold an axe in your hand and right click while **sneaking** to place it on the chopping block.
