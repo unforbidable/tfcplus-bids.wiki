@@ -8,7 +8,11 @@ Right click while **sneaking** and holding a wood item in your hand to start a W
 
 Right click without sneaking while holding more wood items in your hand to add them to an existing wood pile.
 
-Right click without holding a wood item in your hand to open the Wood Pile GUI that allows you to add or remove wood items.
+![WoodPile](https://user-images.githubusercontent.com/14938119/183241947-64d683c9-ac40-4d6b-ae05-ef3f337c8b78.png)
+
+Right click without holding a wood item in your hand to open the Wood Pile GUI that allows you to add or remove wood items. Attempting to add wood to a wood pile that is full will also open the GUI.
+
+![WoodPileGUI](https://user-images.githubusercontent.com/14938119/183241833-5da44d0b-ec6d-4260-8d84-f3429721a094.png)
 
 Right click with an empty hand while **sneaking** the log you are pointing at from the wood pile. If you use WAILA, it will show you the name of the item and also the total count in the Wood Pile.
 
