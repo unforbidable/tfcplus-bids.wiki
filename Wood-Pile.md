@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 Wood Pile serves for storing and seasoning wood material such as fresh [Peeled Logs](Peeled-Log).
 
 ### Construction
