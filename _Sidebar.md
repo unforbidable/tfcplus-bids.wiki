@@ -8,6 +8,7 @@ Tools -
 Devices - 
 [Crucible](Crucible),
 [Furnace](Furnace), 
+[Wood Pile](Wood-Pile)
 
 Concepts - 
 [Quarry](Quarry),
