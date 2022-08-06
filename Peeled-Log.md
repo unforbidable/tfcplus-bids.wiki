@@ -20,6 +20,7 @@ Peeled logs need to be seasoned in a [Wood Pile](Wood-Pile) before they can be u
 
 ### Notes
 
+* Neither Peeled Logs or Seasoned Peeled Logs can be used as fuel in a fire pit.
 * [Carving](Carving) Log Wall blocks drops up to 2 seasoned peeled logs.
 * Bamboo, Palm and Joshua logs cannot be peeled.
 
