@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-Wood Pile serves for storing and seasoning wood material such as fresh [Peeled Logs](Peeled-Log) and [Firewood](Firewood).
+Wood Pile serves for storing and seasoning wood material such as fresh [Peeled Logs](Peeled-Log).
 
 ### Construction
 
@@ -22,12 +22,19 @@ The purpose of seasoning wood is to allow its moisture to slowly evaporate, and 
 
 Wood that is freshly cut will automatically dry out in a wood pile over time. 
 
-The wood seasoning duration depends on the type of wood, and the type of wood item. Wood will also dry faster when protected from the rain and snow, under a roof, or inside a cave.
+The default seasoning duration is 5 days, but depending on the type of wood, and the type of wood item, it can take less time. Hardwood will take longer to season than softwood. Wood will also dry faster when protected from the rain and snow, under a roof, or inside a cave.
+
+|Input material|Seasoned material|
+|---|---|
+|[Peeled Logs](Peeled-Log)|[Seasoned Peeled Logs](Peeled-Log)|
 
 ### Notes
 
 * A wood pile can accept items by other mods and can also season them if desired, via the API.
+* By default odd rows are rotated similar to TFC log pile but this can be disabled in the options.
+* Chopped logs take advantage of Log Wall textures and render differently than that do in a TFC log pile.
 
 ### Future Features
 
 * It will be possible to make charcoal by setting wood piles on fire and covering them up with dirt.
+* It will be possible to season [Firewood](Firewood) and TFC logs pending making fire pit accept other than hard coded fuels.
