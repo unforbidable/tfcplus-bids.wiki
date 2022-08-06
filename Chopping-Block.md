@@ -18,7 +18,7 @@ Up to four small items can be placed on the chopping block, or one that is large
 
 Right click the top of the chopping block with an empty hand while **sneaking** to retrieve an item that has been placed on it.
 
-|Source|Product|Note|
+|Input Material|Output Material|Note|
 |---|---|---|
 |Log|[Firewood](Firewood)||
 |Seasoned Log|[Seasoned Firewood](Firewood)||
