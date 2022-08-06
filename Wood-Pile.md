@@ -14,7 +14,7 @@ Right click without holding a wood item in your hand to open the Wood Pile GUI t
 
 ![WoodPileGUI](https://user-images.githubusercontent.com/14938119/183241833-5da44d0b-ec6d-4260-8d84-f3429721a094.png)
 
-Right click with an empty hand while **sneaking** the log you are pointing at from the wood pile. If you use WAILA, it will show you the name of the item and also the total count in the Wood Pile.
+Right click with an empty hand while **sneaking** to retrieve the log you are pointing at from the wood pile. If you use WAILA, it will show you the name of the item and also the total count in the Wood Pile.
 
 A wood pile will also accept TFC logs, chopped logs and large logs. TFC logs, chopped logs and large logs cannot be used to create a Wood Pile, but they can still be added by right clicking or via the GUI.
 
