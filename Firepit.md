@@ -36,9 +36,9 @@ By default, the new Firepit offers only limited use. It will provide cold protec
 
 ### TFC Compatibility
 
-If you enjoy the new Firepit, and want to used it in place of the classic TFC firepit, there is an option that allows TFC to recognize it as a valid firepit. However, this will in turn cause existing TFC firepits to stop working. This mod will not replace existing TFC firepits already placed in the world. You can change your mind and revert the setting anytime without consequences.
+If you enjoy the new Firepit and you want to use it in place of the classic TFC firepit, there is an option that allows TFC to recognize it as a valid firepit. However, this will in turn cause existing TFC firepits to stop working. This mod will not replace existing TFC firepits already placed in the world. You can change your mind and revert the setting anytime without consequences.
 
-When enabled, creating a firepit by using a fire starter and sticks dropped on the ground creates the new firepit as well, and it will be lit.
+When enabled, creating a firepit the classic way, by using a fire starter and sticks dropped on the ground, creates the new firepit as well, and it will be lit.
 
 |Name|Group|Description|Default|
 |:--|---|---|---|
