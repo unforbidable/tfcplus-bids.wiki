@@ -26,7 +26,7 @@ Firepit accepts additional material as fuel compared to a classic TFC firepit.
 
 * [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
 * Charcoal, which burns at a lower temperature than it does in a forge, but it also lasts longer than it does in a forge (optional)
-* Your used up fire starter
+* The damaged fire starter that you have no use for at the moment
 
 ![FirepitCharcoal](https://user-images.githubusercontent.com/14938119/183417363-20b5c1e0-ead5-4a0e-83a9-356008f7d903.png)
 
