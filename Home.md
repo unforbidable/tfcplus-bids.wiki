@@ -23,6 +23,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Peeled Logs](Peeled-Log)
 * [Log Walls](Log-Wall)
 * [Wood Pile](Wood-Pile)
+* [Firepit](Firepit)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
