@@ -25,7 +25,7 @@ Right click the firepit while holding a fire started to start the fire. The rate
 Firepit accepts additional material as fuel compared to a classic TFC firepit. 
 
 * [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
-* Charcoal, which burns at a lower temperature than in a forge, but it lasts longer, slightly longer than peat (optional)
+* Charcoal, which burns at a lower temperature than it does in a forge, but it also lasts longer than it does in a forge (optional)
 * Your used up fire starter
 
 ![FirepitCharcoal](https://user-images.githubusercontent.com/14938119/183417363-20b5c1e0-ead5-4a0e-83a9-356008f7d903.png)
