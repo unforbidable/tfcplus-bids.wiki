@@ -26,7 +26,7 @@ A small bundle of sticks can be used to craft [Kindling with Tinder](Kindling) t
 
 ### Notes
 
-* A Tied Bundle of Sticks burns slightly hotter and slightly longer in a [Firepit](Firepit) than TFC Bundle of Sticks.
+* A Tied Bundle of Sticks burns slightly hotter and slightly longer in a [Firepit](Firepit) than TFC Bundle of Sticks does.
 
 ### Future Features
 
