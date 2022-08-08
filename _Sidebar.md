@@ -8,7 +8,8 @@ Tools -
 Devices - 
 [Crucible](Crucible),
 [Furnace](Furnace), 
-[Wood Pile](Wood-Pile)
+[Wood Pile](Wood-Pile),
+[Firepit](Firepit)
 
 Concepts - 
 [Quarry](Quarry),
@@ -26,4 +27,6 @@ Building Blocks -
 Materials - 
 [Ore Bits](Ore-Bits),
 [Ceramic Pipe](Ceramic-Pipe),
-[Peeled Logs](Peeled-Log)
+[Peeled Logs](Peeled-Log),
+[Kindling](Kindling),
+[Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
