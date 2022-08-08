@@ -4,7 +4,7 @@ Firepit is a replacement block for the classic TFC firepit with extended functio
 
 ### Construction
 
-Firepit construction requires kindling and tinder, and two loose rocks. You can craft a basic straw kindling from sticks and straw.
+Firepit construction requires [Kindling with Tinder](Kindling), and two loose rocks. You can craft a basic [Straw Kindling](Kindling) from sticks and straw.
 
 Drop two loose rocks on the ground where you want your firepit to be and then right click the top of the block while holding kindling in your hand.
 
