@@ -24,6 +24,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Log Walls](Log-Wall)
 * [Wood Pile](Wood-Pile)
 * [Firepit](Firepit)
+* [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
