@@ -16,7 +16,7 @@ Or a [Small Bundle of Sticks](Stick-Bundle) and a straw.
 
 Straw kindling can be used to construct a [Firepit](Firepit). 
 
-Straw kindling can also be used as kindling in firepit when starting or restarting the fire, that is more efficient than sticks or [Bundles of Sticks](Stick-Bundle).
+Straw kindling can also be used as kindling in firepit when lighting it, that is more efficient than sticks or [Bundles of Sticks](Stick-Bundle).
 
 ### Future Features
 
