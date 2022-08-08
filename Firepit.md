@@ -8,7 +8,7 @@ Firepit construction requires kindling and tinder, and two loose rocks. You can 
 
 Drop two loose rocks on the ground where you want your firepit to be and then right click the top of the block while holding kindling in your hand.
 
-A fire is unlit when placed.
+A firepit is unlit when placed.
 
 ### Starting fire
 
