@@ -9,12 +9,10 @@ Devices -
 [Clay Crucible](Crucible),
 [Fireclay Crucible](Crucible),
 [Furnace](Furnace), 
+[Quarry](Quarry),
+[Carving](Carving),
 [Wood Pile](Wood-Pile),
 [Firepit](Firepit)
-
-Concepts - 
-[Quarry](Quarry),
-[Carving](Carving)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
