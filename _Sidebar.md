@@ -17,7 +17,9 @@ Concepts -
 [Carving](Carving)
 
 Liquid Containers - 
-[Drinking Glass, Shots and Jugs](Drinking-Glass),
+[Drinking Glass](Drinking-Glass),
+[Shot Glass](Drinking-Glass),
+[Glass Jug](Drinking-Glass),
 [Clay Mug](Clay-Mug)
 
 Building Blocks - 
