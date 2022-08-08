@@ -24,6 +24,10 @@ Bundles of Sticks can be used as fuel or kindling in a [Firepit](Firepit).
 
 A small bundle of sticks can be used to craft [Kindling with Tinder](Kindling) that is more efficient than a kindling from sticks only.
 
+### Notes
+
+* A Tied Bundle of Sticks burns slightly hotter and slightly longer in a [Firepit](Firepit) than TFC Bundle of Sticks.
+
 ### Future Features
 
 * Tying equipment will be returned when a Tied Bundle of Sticks is disassembled.
