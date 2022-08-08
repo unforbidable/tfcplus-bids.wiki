@@ -16,7 +16,7 @@ To start a fire you need a fire starter and some kind of kindling in the very bo
 
 ![FirepitKindling](https://user-images.githubusercontent.com/14938119/183415819-30e114ff-d39d-4c42-bf6d-0df673a544f7.png)
 
-Loose sticks, TFC bundles of sticks, [Small Bundle of Sticks or Tied Bundle of Sticks](Stick-Bundle) can be used as kindling, but it will be less effective than a kindling with tinder.
+Loose sticks, TFC bundles of sticks, [Small Bundle of Sticks or Tied Bundle of Sticks](Stick-Bundle) can be used as kindling, but it will be less effective than a [Kindling with tinder](Kindling).
 
 Right click the firepit while holding a fire started to start the fire. The rate of success depends on the kindling material and the kind of fire starter used.
 
