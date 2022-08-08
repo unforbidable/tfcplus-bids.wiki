@@ -4,9 +4,9 @@ Firepit is a replacement block for the classic TFC firepit with extended functio
 
 ### Construction
 
-Firepit construction requires [Kindling with Tinder](Kindling), and two loose rocks. You can craft a basic [Straw Kindling](Kindling) from sticks and straw.
+Firepit construction requires [Kindling](Kindling), and two loose rocks. You can craft a basic [Straw Kindling](Kindling) from sticks and straw.
 
-Drop two loose rocks on the ground where you want your firepit to be and then right click the top of the block while holding kindling in your hand.
+Drop two loose rocks on the ground where you want your firepit to be and then right click the top of the block while holding [Kindling](Kindling) in your hand.
 
 A firepit is unlit when placed.
 
@@ -37,6 +37,8 @@ By default, the new Firepit offers only limited use. It will provide cold protec
 ### TFC Compatibility
 
 If you enjoy the new Firepit, and want to used it in place of the classic TFC firepit, there is an option that allows TFC to recognize it as a valid firepit. However, this will in turn cause existing TFC firepits to stop working. This mod will not replace existing TFC firepits already placed in the world. You can change your mind and revert the setting anytime without consequences.
+
+When enabled, creating a firepit by using a fire starter and sticks dropped on the ground creates the new firepit as well, and it will be lit.
 
 |Name|Group|Description|Default|
 |:--|---|---|---|
