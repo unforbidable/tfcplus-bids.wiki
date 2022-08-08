@@ -12,11 +12,11 @@ A fire is unlit when placed.
 
 ### Starting fire
 
-To start a fire you need a firestarter and some kind of kindling in the very bottom fuel slot. When you have just created a firepit, the kindling you used to create the firepit is now in this slot. When restarting a fire, more kindling will be needed.
+To start a fire you need a fire starter and some kind of kindling in the very bottom fuel slot. When you have just created a firepit, the kindling you used to create the firepit is now in this slot. When restarting a fire, more kindling will be needed.
 
 Loose sticks, TFC bundles of sticks, [Small Bundle of Sticks or Tied Bundle of Sticks](Stick-Bundles) can be used as kindling, but it will be less effective than a kindling with tinder.
 
-Right click the firepit while holding a firestarted to start the fire. The rate of success depends on the kindling materials and kind of firestarted used.
+Right click the firepit while holding a fire started to start the fire. The rate of success depends on the kindling materials and kind of fire started used.
 
 ### Usage
 
@@ -24,9 +24,7 @@ By default, the new Firepit will offer a very limited use. It will provide cold 
 
 ### TFC Compatibility
 
-If you enjoy the new Firepit, there is an option that allows TFC to recognise it as a valid firepit.
-
-Keep in mind that when you do this, existing TFC firepits will cease to work. This mod will not replace existing TFC firepits in the world.
+If you enjoy the new Firepit, and want to used it in place of the classic TFC firepit, there is an option that allows TFC to recognize it as a valid firepit. However, this will in turn make existing TFC firepits cease to work. This mod will not replace existing TFC firepits already placed in the world.
 
 ### Notes
 
@@ -34,3 +32,5 @@ Keep in mind that when you do this, existing TFC firepits will cease to work. Th
 
 ### Future Features
 
+* When [Firewood](Firewood) is added, logs and chopped logs will not be accepted as fuel.
+* Firepit will be used as part of [Wood Stove](Wood-Stove) multi block, extending the fuel capacity and allowing fuel automation.
