@@ -46,7 +46,7 @@ When enabled, creating a firepit the classic way, by using a fire starter and st
 
 ### Notes
 
-* Firepit can accept fuel and kindling from other mods, however one of the predefined taste profiles need to be used.
+* Firepit can accept fuel and kindling from other mods, however one of the predefined taste profiles needs to be used.
 
 ### Future Features
 
