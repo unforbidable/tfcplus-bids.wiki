@@ -14,7 +14,7 @@ A firepit is unlit when placed.
 
 To start a fire you need a fire starter and some kind of kindling in the very bottom fuel slot. When you have just created a firepit, the kindling you used to create the firepit is now in this slot. When restarting a fire, more kindling will be needed.
 
-Loose sticks, TFC bundles of sticks, [Small Bundle of Sticks or Tied Bundle of Sticks](Stick-Bundles) can be used as kindling, but it will be less effective than a kindling with tinder.
+Loose sticks, TFC bundles of sticks, [Small Bundle of Sticks or Tied Bundle of Sticks](Stick-Bundle) can be used as kindling, but it will be less effective than a kindling with tinder.
 
 Right click the firepit while holding a fire started to start the fire. The rate of success depends on the kindling materials and kind of fire started used.
 
@@ -22,7 +22,7 @@ Right click the firepit while holding a fire started to start the fire. The rate
 
 Firepit accepts additional material as fuel compared to a classic TFC firepit. 
 
-* [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundles)
+* [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
 * Charcoal, which burns at a lower temperature than in a forge, but longer (slightly longer than peat) 
 * Your used up fire starter
 
