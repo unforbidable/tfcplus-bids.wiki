@@ -1,6 +1,6 @@
 ### Description
 
-Firepit is a replacement block for the classic TFC firepit with extended functionality.
+Firepit is a replacement block for the classic TFC firepit with additional functionality.
 
 ### Construction
 
