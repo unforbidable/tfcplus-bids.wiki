@@ -12,7 +12,7 @@ A firepit is unlit when placed.
 
 ### Starting fire
 
-To start a fire you need a fire starter and some kind of kindling in the very bottom fuel slot. When you have just created a firepit, the kindling you used to create the firepit is now in this slot. When restarting a fire, more kindling will be needed.
+To start a fire you need a fire starter and some kind of kindling in the very bottom fuel slot. When you have just created a firepit, the kindling you used to create the firepit is now in this slot. When relighting a firepit that has gone off, more kindling will be needed.
 
 ![FirepitKindling](https://user-images.githubusercontent.com/14938119/183415819-30e114ff-d39d-4c42-bf6d-0df673a544f7.png)
 
