@@ -26,5 +26,5 @@ A small bundle of sticks can be used to craft [Kindling with Tinder](Kindling) t
 
 ### Future Features
 
+* Tying equipment will be returned when a Tied Bundle of Sticks is disassembled.
 * It will be possible to store Tied Bundles of Sticks in a [Wood Pile](Wood-Pile).
-
