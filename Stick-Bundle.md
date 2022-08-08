@@ -16,6 +16,8 @@ TFC Bundle of Sticks can also be tied onto a Tied Bundle of Sticks.
 
 ![TiedStickBundle2](https://user-images.githubusercontent.com/14938119/183419842-9c2ff6dc-0e5d-491d-a26a-fdd472f90366.png)
 
+Tied Bundle of Sticks can be disassembled back into sticks however the tying equipment is lost.
+
 ### Usage
 
 Bundles of Sticks can be used as fuel or kindling in a [Firepit](Firepit).
