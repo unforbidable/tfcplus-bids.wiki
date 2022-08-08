@@ -14,25 +14,33 @@ A firepit is unlit when placed.
 
 To start a fire you need a fire starter and some kind of kindling in the very bottom fuel slot. When you have just created a firepit, the kindling you used to create the firepit is now in this slot. When restarting a fire, more kindling will be needed.
 
+![FirepitKindling](https://user-images.githubusercontent.com/14938119/183415819-30e114ff-d39d-4c42-bf6d-0df673a544f7.png)
+
 Loose sticks, TFC bundles of sticks, [Small Bundle of Sticks or Tied Bundle of Sticks](Stick-Bundle) can be used as kindling, but it will be less effective than a kindling with tinder.
 
-Right click the firepit while holding a fire started to start the fire. The rate of success depends on the kindling materials and kind of fire started used.
+Right click the firepit while holding a fire started to start the fire. The rate of success depends on the kindling material and the kind of fire starter used.
 
 ### Fuel
 
 Firepit accepts additional material as fuel compared to a classic TFC firepit. 
 
 * [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
-* Charcoal, which burns at a lower temperature than in a forge, but longer (slightly longer than peat) 
+* Charcoal, which burns at a lower temperature than in a forge, but it lasts longer, slightly longer than peat (optional)
 * Your used up fire starter
+
+![FirepitCharcoal](https://user-images.githubusercontent.com/14938119/183417363-20b5c1e0-ead5-4a0e-83a9-356008f7d903.png)
 
 ### Usage
 
-By default, the new Firepit will offer a very limited use. It will provide cold protection, allow you to cook food directly in it, smoke food, and probably few other things.
+By default, the new Firepit offers only limited use. It will provide cold protection, allow you to cook food directly in it, smoke food and bees, and probably few other things.
 
 ### TFC Compatibility
 
-If you enjoy the new Firepit, and want to used it in place of the classic TFC firepit, there is an option that allows TFC to recognize it as a valid firepit. However, this will in turn make existing TFC firepits cease to work. This mod will not replace existing TFC firepits already placed in the world.
+If you enjoy the new Firepit, and want to used it in place of the classic TFC firepit, there is an option that allows TFC to recognize it as a valid firepit. However, this will in turn cause existing TFC firepits to stop working. This mod will not replace existing TFC firepits already placed in the world. You can change your mind and revert the setting anytime without consequences.
+
+|Name|Group|Description|Default|
+|:--|---|---|---|
+|`replaceFirepitTFC`|`firepit`|Set this to true if you want to replace TFC firepit|`false`|
 
 ### Notes
 
