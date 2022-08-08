@@ -6,7 +6,8 @@ Tools -
 [Adze](Adze)
 
 Devices - 
-[Crucible](Crucible),
+[Clay Crucible](Crucible),
+[Fireclay Crucible](Crucible),
 [Furnace](Furnace), 
 [Wood Pile](Wood-Pile),
 [Firepit](Firepit)
@@ -21,12 +22,15 @@ Liquid Containers -
 
 Building Blocks - 
 [Mud Brick Chimney](Mud-brick-Chimney),
-[Rough Stone and Rough Stone Bricks](Rough-Stone),
+[Rough Stone](Rough-Stone),
+[Rough Stone Bricks](Rough-Stone),
 [Log Walls](Log-Wall)
 
 Materials - 
 [Ore Bits](Ore-Bits),
 [Ceramic Pipe](Ceramic-Pipe),
+[Loose Rough Stone Bricks](Rough-Stone),
 [Peeled Logs](Peeled-Log),
 [Kindling](Kindling),
-[Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
+[Small Bundle of Sticks](Stick-Bundle)
+[Tied Bundle of Sticks](Stick-Bundle)
