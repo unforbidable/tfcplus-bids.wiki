@@ -34,5 +34,5 @@ Materials -
 [Loose Rough Stone Bricks](Rough-Stone),
 [Peeled Logs](Peeled-Log),
 [Kindling](Kindling),
-[Small Bundle of Sticks](Stick-Bundle)
+[Small Bundle of Sticks](Stick-Bundle),
 [Tied Bundle of Sticks](Stick-Bundle)
