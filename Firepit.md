@@ -1,6 +1,6 @@
 ### Description
 
-Firepit is a replacement block for the classic TFC firepit with enhanced functionality.
+Firepit is a replacement block for the classic TFC firepit with extended functionality.
 
 ### Construction
 
@@ -17,6 +17,14 @@ To start a fire you need a fire starter and some kind of kindling in the very bo
 Loose sticks, TFC bundles of sticks, [Small Bundle of Sticks or Tied Bundle of Sticks](Stick-Bundles) can be used as kindling, but it will be less effective than a kindling with tinder.
 
 Right click the firepit while holding a fire started to start the fire. The rate of success depends on the kindling materials and kind of fire started used.
+
+### Fuel
+
+Firepit accepts additional material as fuel compared to a classic TFC firepit. 
+
+* [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundles)
+* Charcoal, which burns at a lower temperature than in a forge, but longer (slightly longer than peat) 
+* Your used up fire starter
 
 ### Usage
 
