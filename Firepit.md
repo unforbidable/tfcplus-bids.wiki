@@ -17,3 +17,20 @@ To start a fire you need a firestarter and some kind of kindling in the very bot
 Loose sticks, TFC bundles of sticks, [Small Bundle of Sticks or Tied Bundle of Sticks](Stick-Bundles) can be used as kindling, but it will be less effective than a kindling with tinder.
 
 Right click the firepit while holding a firestarted to start the fire. The rate of success depends on the kindling materials and kind of firestarted used.
+
+### Usage
+
+By default, the new Firepit will offer a very limited use. It will provide cold protection, allow you to cook food directly in it, smoke food, and probably few other things.
+
+### TFC Compatibility
+
+If you enjoy the new Firepit, there is an option that allows TFC to recognise it as a valid firepit.
+
+Keep in mind that when you do this, existing TFC firepits will cease to work. This mod will not replace existing TFC firepits in the world.
+
+### Notes
+
+* Firepit can accept fuel and kindling from other mods.
+
+### Future Features
+
