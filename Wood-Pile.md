@@ -18,6 +18,8 @@ Right click with an empty hand while **sneaking** to retrieve the log you are po
 
 A wood pile will also accept TFC logs, chopped logs and large logs. TFC logs, chopped logs and large logs cannot be used to create a Wood Pile, but they can still be added by right clicking or via the GUI.
 
+A [Small Bundle of Sticks](Stick-Bundle) can be used to create a wood pile. Right click while **sneaking** and holding a [Small Bundle of Sticks](Stick-Bundle) in your hand to start a Wood Pile. A [Small Bundle of Sticks](Stick-Bundle) cannot be added to a wood pile however, so instead the GUI opens. This allows you to place any accepted items that cannot themselves create a wood pile, such as normal logs. If you do not place any times in the wood pile, it will simply disappear when the GUI is closed.
+
 ### Seasoning
 
 The purpose of seasoning wood is to allow its moisture to slowly evaporate, and thus rendering the wood suitable for construction or as fuel.
