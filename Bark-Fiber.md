@@ -4,7 +4,7 @@ Bark fiber is fibrous material that comes from the inner bark of some trees.
 
 ### Recipe
 
-Bark fiber is acquired by soaking the [Bark](Bark) of White Cedar, White Elm or Willow in a sealed barrel or large vessel for 48 hours. 
+Bark fiber is acquired by soaking the [Bark](Bark) of White Cedar, White Elm, or Willow in a sealed barrel or large vessel for 48 hours. 
 
 ### Usage
 
