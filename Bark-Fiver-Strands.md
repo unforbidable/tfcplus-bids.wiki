@@ -26,11 +26,15 @@ Dried Bark Fiber Strands can be used to craft a piece of cordage, or to make [Ba
 
 ### Making cordage
 
-Right click the ground while holding at least 5 Dried Bark Fiber Strands in your hand to open the Bark Fiber knapping GUI. Follow the pattern that is used for making bandages and straw cordage to create on piece of Bark Cordage.
+Right click the ground while holding at least 5 Dried Bark Fiber Strands in your hand to open the Bark Fiber knapping GUI. Follow the pattern that is used for making bandages and straw cordage to create one piece of Bark Cordage.
 
 ### Making rope
 
 Combine 4 pieces of Bark Cordage in your crafting grid to make a Rope.
+
+### Notes
+
+* It takes 5 pieces of Bark Fiber to create a piece rope, the same amount it takes to make rope from other fibers, except the process is more involved.
 
 ### Future Enhancements
 
