@@ -1,10 +1,12 @@
 ### Description
 
-Bark fiber strands are separated strings of [Bark Fiber](Bark-Fiber).
+Bark Fiber is extracted from the inner bark of some trees.
 
 ### Recipe
 
-Craft [Bark Fiber](Bark-Fiber) with a knife to create 4 Bark Fiber Strands.
+Soak the [Bark](Bark) of White Cedar, White Elm or Willow in a sealed barrel or large vessel to acquire Bark Fiber.
+
+Craft Bark Fiber with a knife to create 4 Bark Fiber Strands.
 
 ### Usage
 
