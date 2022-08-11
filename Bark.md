@@ -14,7 +14,7 @@ Any bark type can be simply burned in a [Firepit](Firepit), but some types of ba
 
 The bark of some types of trees contains tannin which can be extracted much like it can be extracted from logs in a barrel, although the recipe is not identical. In fact, you will need two pieces of bark to create one bucket of tannin. The list of trees is identical.
 
-### Extracting Bark Fiber
+### Extracting Fibers
 
 The inner bark of some trees is made of fibrous material that is suitable for making cordage. Soak the bark in a barrel to acquire [Bark Fiber](Bark-Fiber).
 
