@@ -16,7 +16,7 @@ The bark of some types of trees contains tannin which can be extracted much like
 
 ### Extracting Bark Fiber
 
-The inner bark of some trees is made of fibrous material that is suitable for making cordage. Soak the bark in a barrel to acquire [Bark Fiber](Bark Fiber).
+The inner bark of some trees is made of fibrous material that is suitable for making cordage. Soak the bark in a barrel to acquire [Bark Fiber](Bark-Fiber).
 
 ### Future Enhancements
 
