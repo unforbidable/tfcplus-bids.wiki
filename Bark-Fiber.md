@@ -36,7 +36,7 @@ Combine 4 pieces of Bark Cordage in your crafting grid to make a Rope.
 
 ### Notes
 
-* It takes 5 pieces of Bark Fiber to create a piece rope, the same amount it takes to make rope from other fibers, except the process is more involved.
+* It takes the grand total of 5 pieces of Bark Fiber to create one piece rope, the same amount it takes to make rope from other fibers, except the process is more involved.
 
 ### Future Enhancements
 
