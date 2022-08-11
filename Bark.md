@@ -1,6 +1,6 @@
 ### Description
 
-Bark comes from peeling logs..
+Bark comes from peeling logs, duh.
 
 ### Recipe
 
