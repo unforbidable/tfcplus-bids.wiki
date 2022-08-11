@@ -16,13 +16,7 @@ Before Bark Fiber Strands can be used to make cordage and rope, they need to be 
 
 ### Drying
 
-The easiest way to dry Bark Fiber Strands is to simply hang them somewhere, ideally somewhere dry, such as inside a cave or a cabin.
-
-Right click a side of a block while **sneaking** while holding a Bark Fiber Strand to attach it to the surface. Any flat, solid surface will do.
-
-The Bark Fiber Strand will dry out in 24 hours.
-
-Right click the Dried Bark Fiber Strand with an empty hand to retrieve it.
+Use the [Drying Rack](Drying-Rack) to dry the Bark Fiber Strands. The drying process takes 24 hours.
 
 Dried Bark Fiber Strands can be used to craft a piece of cordage, or to make [Bark Fiber Kindling](Kindling).
 
@@ -40,4 +34,4 @@ Combine 4 pieces of Bark Cordage in your crafting grid to make a Rope.
 
 ### Future Enhancements
 
-* It will be possible to dry Bark Fiber Strands more efficiently by drying them in bundles on a drying rack, however making a drying rack will require cordage.
+* It will be possible to dry Bark Fiber Strands more efficiently by drying them in bundles on a drying rack.
