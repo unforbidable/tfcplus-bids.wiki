@@ -10,7 +10,7 @@ Craft Bark Fiber with a knife to create 4 Bark Fiber Strands.
 
 ### Usage
 
-Separated Bark Fiber Strands can already be used as tying equipment, such as tying [Bundles of Sticks][Stick-Bundle].
+Separated Bark Fiber Strands can already be used as tying equipment, such as tying [Bundles of Sticks](Stick-Bundle).
 
 Before Bark Fiber Strands can be used to make cordage and rope, they need to be dried first.
 
