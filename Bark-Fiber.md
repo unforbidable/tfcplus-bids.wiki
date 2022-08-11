@@ -8,4 +8,4 @@ Bark fiber is acquired by soaking the [Bark](Bark) of White Cedar, White Elm or 
 
 ### Usage
 
-Bark fiber can be separated into [Bark Fiber Strands](Bark-Fiver-Strands) for crafting or further processing.
+Bark fiber can be separated into [Bark Fiber Strands](Bark-Fiver-Strands) for immediate usage or further processing.
