@@ -12,7 +12,7 @@ Separated Bark Fiber Strands can already be used as tying equipment, such as tyi
 
 Before Bark Fiber Strands can be used to make cordage and rope, they need to be dried first.
 
-### Drying Bark Fiber Strands
+### Drying
 
 The easiest way to dry Bark Fiber Strands is to simply hang them somewhere, ideally somewhere dry, such as inside a cave or a cabin.
 
