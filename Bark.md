@@ -18,6 +18,8 @@ The bark of some types of trees contains tannin which can be extracted much like
 
 The inner bark of some trees is made of fibrous material that is suitable for making cordage. Soak the bark in a barrel to acquire [Bark Fiber](Bark-Fiber).
 
+Trees with suitable bark are White Cedar, White Elm, and Willow. 
+
 ### Future Enhancements
 
 * Birch bark will be used to craft a multitude of equipment.
