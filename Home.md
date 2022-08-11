@@ -38,5 +38,4 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Chopping Block](Chopping-Block)
 * [Firewood](Firewood)
 * [Bark](Bark)
-* [Bark Fiber](Bark-Fiber)
 * [Bark Fiber Strand](Bark-Fiber-Strand)
