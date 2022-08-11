@@ -18,7 +18,7 @@ If one segment of the Drying Rack is broken, or either of the two blocks holding
 
 Right click a section of the Drying Rack while holding an item that can be dried in your hand to place it. Up to 4 items can be placed on one section of the Drying Rack.
 
-Depending on the item being placed, a piece of tying equipment might be needed. Any string or [Bark Cordage](Bark-Fiber) can be used and it will be automatically consumed from your inventory.
+Depending on the item being placed, a piece of tying equipment might be needed. Any string or [Bark Cordage](Bark-Fiber) is allowed and will be automatically consumed from your inventory.
 
 Right click a section of the Drying Rack with an empty hand to retrieve an item being dried.
 
