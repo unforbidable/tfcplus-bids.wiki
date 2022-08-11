@@ -12,11 +12,13 @@ Drying Rack needs to be placed between two solid block, which are no more than 3
 
 Place a Drying Rack against the side of a block, having enough of them in your inventory, the Drying Rack will extend automatically to close the gap all the way to the opposite block.
 
-If one segment of the Drying Rack is broken, or either of the blocks holding it, the whole Drying Rack will collapse.
+If one segment of the Drying Rack is broken, or either of the two blocks holding it, the whole Drying Rack will collapse.
 
 ### Usage
 
 Right click a section of the Drying Rack while holding an item that can be dried in your hand to place it. Up to 4 items can be placed on one section of the Drying Rack.
 
-Depending on the item being placed, a piece of trying equipment might be needed. Any string or [Bark Cordage](Bark-Fiber) can be used.
+Depending on the item being placed, a piece of tying equipment might be needed. Any string or [Bark Cordage](Bark-Fiber) can be used and it will be automatically consumed from your inventory.
+
+Right click a section of the Drying Rack with an empty hand to retrieve an item being dried.
 
