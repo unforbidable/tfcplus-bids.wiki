@@ -4,15 +4,15 @@ Bark Fiber is extracted from the inner bark of some trees.
 
 ### Recipe
 
-Combine a knife and the [Bark](Bark) of White Cedar, White Elm or Willow in your crafting grid to acquire Bark Fibers.
+Combine a knife and the [Bark](Bark) of White Cedar, White Elm or Willow in your crafting grid to acquire Bark Bast.
 
-Then soak the Bark Fibers in a sealed barrel or large vessel for 48 hours to acquire Retted Bark Fiber.
+Then soak the Bark Bast in a sealed barrel or large vessel for 48 hours to acquire Bark Fiber.
 
-At last, Retted Bark Fiber needs to he crafted to create 4 Bark Fiber Strips.
+At last, separate the Bark Fibers by crafting them to create 4 Bark Fiber Strips.
 
 ### Usage
 
-Bark Fiber Strips can already be used as tying equipment, such as tying [Bundles of Sticks](Stick-Bundle).
+Bark Fiber Strips can already be used as tying equipment, such as tying [Bundles of Sticks](Stick-Bundle) and making splints.
 
 Before Bark Fiber Strips can be used to make cordage and rope, they need to be cured first.
 
