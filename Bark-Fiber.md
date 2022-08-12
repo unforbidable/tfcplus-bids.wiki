@@ -24,7 +24,7 @@ Cured Bark Fiber Strips can be used to craft a piece of cordage, or to make [Bar
 
 ### Making cordage
 
-Right click the ground while holding at least 5 Cured Bark Fiber Strands in your hand to open the Bark Fiber knapping GUI. Follow the pattern that is used for making bandages and straw cordage to create one piece of Bark Cordage.
+Right click the ground while holding at least 5 Cured Bark Fiber Strips in your hand to open the Bark Fiber knapping GUI. Follow the pattern that is used for making bandages and straw cordage to create one piece of Bark Cordage.
 
 ### Making rope
 
