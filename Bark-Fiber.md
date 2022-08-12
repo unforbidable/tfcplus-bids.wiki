@@ -4,25 +4,27 @@ Bark Fiber is extracted from the inner bark of some trees.
 
 ### Recipe
 
-Soak the [Bark](Bark) of White Cedar, White Elm or Willow in a sealed barrel or large vessel for 48 hours to acquire Bark Fiber.
+Combine a knife and the [Bark](Bark) of White Cedar, White Elm or Willow in your crafting grid to acquire Bark Fibers.
 
-Craft Bark Fiber with a knife to create 4 Bark Fiber Strands.
+Then soak the Bark Fibers in a sealed barrel or large vessel for 48 hours to acquire Retted Bark Fiber.
+
+At last, Retted Bark Fiber needs to he crafted to create 4 Bark Fiber Strips.
 
 ### Usage
 
-Separated Bark Fiber Strands can already be used as tying equipment, such as tying [Bundles of Sticks](Stick-Bundle).
+Bark Fiber Strips can already be used as tying equipment, such as tying [Bundles of Sticks](Stick-Bundle).
 
-Before Bark Fiber Strands can be used to make cordage and rope, they need to be dried first.
+Before Bark Fiber Strips can be used to make cordage and rope, they need to be cured first.
 
-### Drying
+### Curing
 
-Use the [Drying Rack](Drying-Rack) to dry the Bark Fiber Strands. The drying process takes 24 hours.
+Use the [Drying Rack](Drying-Rack) to cure the Bark Fiber Strips. The curing process takes 24 hours.
 
-Dried Bark Fiber Strands can be used to craft a piece of cordage, or to make [Bark Fiber Kindling](Kindling).
+Cured Bark Fiber Strips can be used to craft a piece of cordage, or to make [Bark Fiber Kindling](Kindling).
 
 ### Making cordage
 
-Right click the ground while holding at least 5 Dried Bark Fiber Strands in your hand to open the Bark Fiber knapping GUI. Follow the pattern that is used for making bandages and straw cordage to create one piece of Bark Cordage.
+Right click the ground while holding at least 5 Cured Bark Fiber Strands in your hand to open the Bark Fiber knapping GUI. Follow the pattern that is used for making bandages and straw cordage to create one piece of Bark Cordage.
 
 ### Making rope
 
@@ -34,4 +36,4 @@ Combine 4 pieces of Bark Cordage in your crafting grid to make a Rope.
 
 ### Future Enhancements
 
-* It will be possible to dry Bark Fiber Strands more efficiently by drying them in bundles on a drying rack.
+* It will be possible to cure Bark Fiber Strands more efficiently by hanging them in bundles on a drying rack.
