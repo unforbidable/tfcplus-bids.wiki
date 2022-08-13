@@ -37,5 +37,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Plug and Feather](Plug-and-Feather)
 * [Chopping Block](Chopping-Block)
 * [Firewood](Firewood)
+* [Drying Rack](Drying-Rack)
 * [Bark](Bark)
 * [Bark Fiber](Bark-Fiber)
