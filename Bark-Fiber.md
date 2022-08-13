@@ -23,6 +23,8 @@ Before Bark Fiber Strips can be used to make cordage and rope, they need to be c
 
 Use the [Drying Rack](Drying-Rack) to cure the Bark Fiber Strips. The curing process takes 24 hours.
 
+![BarkFiberCuring](https://user-images.githubusercontent.com/14938119/184514478-c190cfde-ba48-4359-b35e-a783f500cf19.png)
+
 Cured Bark Fiber Strips can be used to craft a piece of cordage, or to make [Bark Fiber Kindling](Kindling).
 
 ### Making cordage
