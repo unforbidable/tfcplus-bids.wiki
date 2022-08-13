@@ -16,6 +16,8 @@ The bark of some types of trees contains tannin which can be extracted much like
 
 ![BarkTannin](https://user-images.githubusercontent.com/14938119/184515213-6c8b744b-1263-4fa7-91e8-518c30f68f6d.png)
 
+16 pieces of bark is needed to make tannin from a full barrel of fresh water.
+
 ### Extracting Fibers
 
 The inner bark of some trees is made of fibrous material that is suitable for making cordage. 
