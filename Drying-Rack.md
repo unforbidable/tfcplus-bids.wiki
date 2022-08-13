@@ -6,11 +6,13 @@ Drying rack is a rack for drying items.
 
 Combine two poles and two pieces of string, sinew, or [Bark Cordage](Bark-Fiber) to create a Drying Rack.
 
+![DryingRack](https://user-images.githubusercontent.com/14938119/184512145-d3dfa3f5-49ce-4f9e-bce1-cf821b47f494.png)
+
 ### Placement
 
 Drying Rack needs to be placed between two solid block, which are no more than 3 blocks apart. You will need one Drying Rack item for every block of air between those two block. 
 
-Place a Drying Rack against the side of a block, having enough of them in your inventory, the Drying Rack will extend automatically to close the gap all the way to the opposite block.
+Place a Drying Rack against the side of a block, holding a large enough stack in your hand, the Drying Rack will extend automatically to close the gap all the way to the opposite block.
 
 If one segment of the Drying Rack is broken, or either of the two blocks holding it, the whole Drying Rack will collapse.
 
@@ -22,3 +24,6 @@ Depending on the item being placed, a piece of tying equipment might be needed. 
 
 Right click a section of the Drying Rack with an empty hand to retrieve an item being dried.
 
+### Notes
+
+* The Drying Rack can currently be used only for curing [Bark Fiber Strips](Bark-Fiber).
