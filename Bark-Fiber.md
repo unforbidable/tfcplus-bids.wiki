@@ -6,7 +6,7 @@ Bark Fiber is extracted from the inner bark of some trees.
 
 Soak the [Bark](Bark) of White Cedar, White Elm or Willow in a sealed barrel or large vessel for 48 hours to acquire Bark Fiber.
 
-Then separate the Bark Fibers by crafting them to create 4 Bark Fiber Strips.
+Then separate the Bark Fibers by crafting them together with a knife to create 4 Bark Fiber Strips.
 
 ### Usage
 
