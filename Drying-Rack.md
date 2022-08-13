@@ -26,4 +26,5 @@ Right click a section of the Drying Rack with an empty hand to retrieve an item 
 
 ### Notes
 
-* The Drying Rack can currently be used only for curing [Bark Fiber Strips](Bark-Fiber).
+* Drying Rack can currently be used only for curing [Bark Fiber Strips](Bark-Fiber).
+* Drying Rack can support drying recipes from other mods.
