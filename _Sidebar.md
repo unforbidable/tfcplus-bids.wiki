@@ -12,7 +12,8 @@ Devices -
 [Quarry](Quarry),
 [Carving](Carving),
 [Wood Pile](Wood-Pile),
-[Firepit](Firepit)
+[Firepit](Firepit),
+[Drying Rack](Drying-Rack)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
@@ -33,4 +34,7 @@ Materials -
 [Peeled Logs](Peeled-Log),
 [Kindling](Kindling),
 [Small Bundle of Sticks](Stick-Bundle),
-[Tied Bundle of Sticks](Stick-Bundle)
+[Tied Bundle of Sticks](Stick-Bundle),
+[Bark](Bark),
+[Bark Fiber](Bark-Fiber),
+[Bark Cordage](Bark-Cordage)
