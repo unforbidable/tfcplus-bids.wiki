@@ -26,6 +26,9 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Firepit](Firepit)
 * [Kindling](Kindling)
 * [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
+* [Drying Rack](Drying-Rack)
+* [Bark](Bark)
+* [Bark Fiber](Bark-Fiber)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -37,6 +40,3 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Plug and Feather](Plug-and-Feather)
 * [Chopping Block](Chopping-Block)
 * [Firewood](Firewood)
-* [Drying Rack](Drying-Rack)
-* [Bark](Bark)
-* [Bark Fiber](Bark-Fiber)
