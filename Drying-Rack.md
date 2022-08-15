@@ -1,6 +1,6 @@
 ### Description
 
-Drying rack is a rack for drying items.
+Drying rack is a construct that can be used for drying various items.
 
 ### Recipe
 
