@@ -18,13 +18,15 @@ If one segment of the Drying Rack is broken, or either of the two blocks holding
 
 ### Usage
 
+Drying Rack can be used for curing [Bark Fiber Strips](Bark-Fiber) and drying meat, cheese and seaweed.
+
 Right click a section of the Drying Rack while holding an item that can be dried in your hand to place it. Up to 4 items can be placed on one section of the Drying Rack.
 
-Depending on the item being placed, a piece of tying equipment might be needed. Any string or [Bark Cordage](Bark-Fiber) is allowed and will be automatically consumed from your inventory.
+Depending on the item being placed, a piece of tying equipment might be needed. Any string or [Bark Cordage](Bark-Fiber) is allowed and will be automatically consumed from your inventory. Sinew cannot be used as tying equipment. The tying equipment is used up when the drying process is complete, and it turns visibly darker which can be used as indicator that an item has dried.
 
-Right click a section of the Drying Rack with an empty hand to retrieve an item being dried.
+Right click a section of the Drying Rack with an empty hand to retrieve an item being dried. 
 
 ### Notes
 
-* Drying Rack can currently be used only for curing [Bark Fiber Strips](Bark-Fiber).
 * Drying Rack can support drying recipes from other mods.
+* Drying Rack can support tying equipment from other mods.
