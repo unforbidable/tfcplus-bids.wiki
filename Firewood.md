@@ -1,0 +1,35 @@
+### Description
+
+Firewood is wooden material primarily used for fuel.
+
+### Recipe
+
+Firewood is created by combining logs, chopped logs or [Peeled Logs](Peeled-Logs) with an axe in your crafting grid.
+
+If the logs, chopped logs or [Peeled Logs](Peeled-Logs) have been seasoned in a [Wood Pile](Wood-Pile), the produced Firewood will be seasoned too.
+
+### Firepit Fuel
+
+Firewood needs to be seasoned in a [Wood Pile](Wood-Pile) before it can be used as fuel.
+
+Seasoned Firewood will burn at the same temperature as the log it came from would, and just as long. Cooked food will acquire the same taste profile as well.
+
+Seasoned Firewood can only be used the new [Firepit](Firepit) added by this mod.
+
+### Pit Kiln
+
+Seasoned Firewood can be used in the top layer of the pit kiln.
+
+Up to 8 pieces of Seasoned Firewood will be added at one time when a pit kiln is clicked, feom the held stack of firewood, or from the player's inventory.
+
+### Notes
+
+* Firewood cannot be stored in a chest and needs to be placed in a [Wood Pile](Wood-Pile) for storage.
+
+### Known Issues
+
+* Partial seasoning progress is transfered from logs to the Firewood only when the Firewood is crafted one at a time, by dragging the Firewood item from the output slot. Shift clicking the output slot will cause any seasoning progress on the original item to be lost.
+
+### Future Features
+
+* Seasoned Firewood will be used to make charcoal. The harder the wood type, the greater charcoal yield.
