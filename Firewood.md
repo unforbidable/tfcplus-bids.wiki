@@ -4,9 +4,9 @@ Firewood is wooden material primarily used for fuel.
 
 ### Recipe
 
-Firewood is created by combining logs, chopped logs or [Peeled Logs](Peeled-Logs) with an axe in your crafting grid.
+Firewood is created by combining logs, chopped logs or [Peeled Logs](Peeled-Log) with an axe in your crafting grid.
 
-If the logs, chopped logs or [Peeled Logs](Peeled-Logs) have been seasoned in a [Wood Pile](Wood-Pile), the produced Firewood will be seasoned too.
+If the logs, chopped logs or [Peeled Logs](Peeled-Log) have been seasoned in a [Wood Pile](Wood-Pile), the produced Firewood will be seasoned too.
 
 ### Firepit Fuel
 
