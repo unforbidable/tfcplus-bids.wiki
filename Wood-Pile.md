@@ -28,9 +28,11 @@ Wood that is freshly cut will automatically dry out in a wood pile over time.
 
 The default seasoning duration is 5 days, but depending on the type of wood, and the type of wood item, it can take less time. Hardwood will take longer to season than softwood. Wood will also dry faster when protected from the rain and snow, under a roof, or inside a cave.
 
-|Input material|Seasoned material|
+|Material|Duration|
 |---|---|
-|[Peeled Logs](Peeled-Log)|[Seasoned Peeled Logs](Peeled-Log)|
+|Logs and Chopped Logs|5 days|
+|[Peeled Logs](Peeled-Log)|4.5 days|
+|[Firewood](Firewood)|4 days|
 
 ### Notes
 
@@ -38,9 +40,7 @@ The default seasoning duration is 5 days, but depending on the type of wood, and
 * By default odd rows are rotated similar to TFC log pile but this can be disabled in the options.
 * Chopped logs take advantage of Log Wall textures and render differently than that do in a TFC log pile.
 * Wood Pile can be oriented in all 4 horizontal directions.
-* Neither [Peeled Logs](Peeled-Log) or [Seasoned Peeled Logs](Peeled-Log) can be used as fuel in a fire pit.
 
 ### Future Features
 
-* It will be possible to make charcoal by setting wood piles on fire and covering them up with dirt.
-* It will be possible to season [Firewood](Firewood) and TFC logs pending making fire pit accept other than hard coded fuels.
+* It will be possible to make charcoal from Wood Pile containing [Seasoned Firewood](Firewood).
