@@ -14,7 +14,7 @@ Firewood needs to be seasoned in a [Wood Pile](Wood-Pile) before it can be used 
 
 Seasoned Firewood will burn at the same temperature as the log it came from would, and just as long. Cooked food will acquire the same taste profile as well.
 
-Seasoned Firewood can only be used the new [Firepit](Firepit) added by this mod.
+Seasoned Firewood can only be used as fuel in the new [Firepit](Firepit) added by this mod.
 
 ### Pit Kiln
 
