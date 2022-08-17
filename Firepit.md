@@ -24,6 +24,7 @@ Right click the firepit while holding a fire started to start the fire. The rate
 
 Firepit accepts additional material as fuel compared to a classic TFC firepit. 
 
+* [Seasoned Firewood](Firewood)
 * [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
 * Charcoal, which burns at a lower temperature than it does in a forge, but it also lasts longer than it does in a forge (optional)
 * The damaged fire starter that you have no use for at the moment
@@ -47,8 +48,8 @@ When enabled, creating a firepit the classic way, by using a fire starter and st
 ### Notes
 
 * Firepit can accept fuel and kindling from other mods, however one of the predefined taste profiles needs to be used.
+* By default, TFC logs and chopped logs are not a valid fuel for the new Firepit, although this can be changed in the configuration.
 
 ### Future Features
 
-* When [Firewood](Firewood) is added, logs and chopped logs will not be accepted as fuel.
 * Firepit will be used as part of [Wood Stove](Wood-Stove) multi block, extending the fuel capacity and allowing fuel automation.
