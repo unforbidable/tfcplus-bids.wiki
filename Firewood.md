@@ -22,7 +22,7 @@ Seasoned Firewood can only be used as fuel in the new [Firepit](Firepit) added b
 
 Seasoned Firewood can be used in the top layer of the pit kiln.
 
-Up to 8 pieces of Seasoned Firewood will be added at one time when a pit kiln is clicked, feom the held stack of firewood, or from the player's inventory.
+Up to 8 pieces of Seasoned Firewood will be added at one time when a pit kiln is clicked, from the held stack of Seasoned Firewood, or from the player's inventory.
 
 ### Notes
 
