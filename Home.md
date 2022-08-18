@@ -29,6 +29,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Drying Rack](Drying-Rack)
 * [Bark](Bark)
 * [Bark Fiber](Bark-Fiber)
+* [Firewood](Firewood)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -39,4 +40,3 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Manual Press](Manual-Press)
 * [Plug and Feather](Plug-and-Feather)
 * [Chopping Block](Chopping-Block)
-* [Firewood](Firewood)
