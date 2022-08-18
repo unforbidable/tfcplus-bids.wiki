@@ -37,4 +37,5 @@ Materials -
 [Tied Bundle of Sticks](Stick-Bundle),
 [Bark](Bark),
 [Bark Fiber](Bark-Fiber),
-[Bark Cordage](Bark-Cordage)
+[Bark Cordage](Bark-Cordage),
+[Firewood](Firewood)
