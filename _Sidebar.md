@@ -13,7 +13,8 @@ Devices -
 [Carving](Carving),
 [Wood Pile](Wood-Pile),
 [Firepit](Firepit),
-[Drying Rack](Drying-Rack)
+[Drying Rack](Drying-Rack),
+[Chopping Block](Chopping-Block)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
