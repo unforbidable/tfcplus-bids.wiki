@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 A chopping block is a block that allows splitting and peeling logs as an alternative to crafting grid recipes.
 
 ### Recipe
@@ -18,14 +16,18 @@ Up to four small items can be placed on the chopping block, or one that is large
 
 Right click the top of the chopping block with an empty hand to retrieve an item that has been placed on it.
 
-|Input Material|Output Material|Note|
+|Input Material|Tool|Output Material|
 |---|---|---|
-|Log|[Firewood](Firewood)||
-|Seasoned Log|[Seasoned Firewood](Firewood)||
-|Split Log|[Firewood](Firewood)||
-|Seasoned Split Log|[Seasoned Firewood](Firewood)||
-|[Peeled Log](Peeled-Log)|[Firewood](Firewood)||
-|[Seasoned Peeled Log](Peeled-Log)|[Seasoned Firewood](Firewood)||
+|Log|Axe|[Firewood](Firewood)|
+|Seasoned Log|Axe|[Seasoned Firewood](Firewood)|
+|Split Log|Axe|[Firewood](Firewood)|
+|Seasoned Split Log|Axe|[Seasoned Firewood](Firewood)|
+|[Peeled Log](Peeled-Log)|Axe|[Firewood](Firewood)|
+|[Seasoned Peeled Log](Peeled-Log)|Axe|[Seasoned Firewood](Firewood)|
+|Log|Adze|[Peeled Log](Peeled-Log)|
+|Seasoned Log|Adze|[Seasoned Peeled Log](Peeled-Log)|
+|Split Log|Adze|[Peeled Log](Peeled-Log)|
+|Seasoned Split Log|Adze|[Seasoned Peeled Log](Peeled-Log)|
 
 A chopping block can also serve as a storage for axes. Hold an axe or an adze in your hand and right click to place it on the chopping block when there are no other items on it.
 
