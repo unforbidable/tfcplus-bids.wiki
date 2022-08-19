@@ -30,6 +30,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Bark](Bark)
 * [Bark Fiber](Bark-Fiber)
 * [Firewood](Firewood)
+* [Chopping Block](Chopping-Block)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -39,4 +40,3 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Coarse Flour](Coarse-Flour)
 * [Manual Press](Manual-Press)
 * [Plug and Feather](Plug-and-Feather)
-* [Chopping Block](Chopping-Block)
