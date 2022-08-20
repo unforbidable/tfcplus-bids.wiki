@@ -20,20 +20,18 @@ Carving raw stone is possible as long as the carved block is exposed enough. You
 
 The table bellow shows blocks than can be carved, and the amount of material dropped when the entire block has been carved out, or destroyed.
 
-|Block|Drops|Notes|
-|---|---|---|
-|Raw Stone|1-4 loose rocks|Must be sufficiently exposed|
-|[Rough Stone](Rough-Stone)|1-4 loose rocks||
-|[Rough Stone Bricks](Rough-Stone)|4 [Loose Rough Stone Bricks](Rough-Stone)||
-|[Log Wall](Log-Wall)|2 [Peeled Logs](Peeled-Log)||
-|Stacked Logs|4 logs|| 
+|Block|Drops|Notes|Recipes|
+|---|---|---|---|
+|Raw Stone|1-4 loose rocks|Must be sufficiently exposed||
+|[Rough Stone](Rough-Stone)|1-4 loose rocks|||
+|[Rough Stone Bricks](Rough-Stone)|4 [Loose Rough Stone Bricks](Rough-Stone)|||
+|[Log Wall](Log-Wall)|2 [Peeled Logs](Peeled-Log)|||
+|Stacked Logs|4 logs|||
+|Vertical Thick Log||Top side must be exposed|[Chopping Block](Chopping-Block)|
 
 The smallest piece that can be carved is 1/4 of the block's size, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes. There are no carving modes currently.
 
 ### Notes
 
 * Unlike chiseled blocks, a carved block displays the proper texture of the original block for each side, with the exception of sandstone dynamic layer colors.
-
-### Future feature
-
-* Carving will be used to produce blocks and items matching a 4x4x4 recipe.
+* Carving can produce blocks and items matching a 4x4x4 recipe.
