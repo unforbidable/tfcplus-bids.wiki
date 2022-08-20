@@ -6,6 +6,8 @@ A chopping block is a block that allows splitting and peeling logs as an alterna
 
 A chopping block is crafted by [Carving](Carving) a large log. First place the large log down on the ground so that the sides that have been cut point up and down. Then using an [Adze](Adze) carve out the very top layer of the block (reducing its size to 4x3x4). Lastly, mine the block to complete the recipe.
 
+![CarvingChoppingBlock](https://user-images.githubusercontent.com/14938119/185758669-e5e4971e-f144-490a-89de-bff0b4a6f55f.png)
+
 ### Usage
 
 A chopping block can be used to split logs with an axe and peel logs with an adze.
