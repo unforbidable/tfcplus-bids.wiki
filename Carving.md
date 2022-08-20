@@ -35,3 +35,4 @@ The smallest piece that can be carved is 1/4 of the block's size, compared to 1/
 
 * Unlike chiseled blocks, a carved block displays the proper texture of the original block for each side, with the exception of sandstone dynamic layer colors.
 * Carving can produce blocks and items matching a 4x4x4 recipe.
+* Carving recipe including carving patterns can be viewed in game when **Not Enough Items (NEI)** mod is installed.
