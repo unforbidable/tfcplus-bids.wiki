@@ -14,6 +14,8 @@ If the logs, chopped logs or [Peeled Logs](Peeled-Log) have been seasoned in a [
 
 There is a small chance that splitting logs and chopped logs drops usable [Bark](Bark) that may be processed further. The chance is slightly higher if the log has been seasoned in a [Wood Pile](Wood-Pile).
 
+Alternatively, Firewood can be created by splitting logs on a [Chopping Block](Chopping-Block) with an axe.
+
 ### Firepit Fuel
 
 Firewood needs to be seasoned in a [Wood Pile](Wood-Pile) before it can be used as fuel.
