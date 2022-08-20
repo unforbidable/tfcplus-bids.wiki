@@ -16,10 +16,10 @@ To make a Bark Fiber Kindling combine 3 sticks or a [Small Bundle of Sticks](Sti
 
 ### Usage
 
-Straw kindling can be used to construct a [Firepit](Firepit). 
+Kindling can be used to construct a [Firepit](Firepit). 
 
-Straw kindling can also be used as kindling in firepit when lighting it, that is more efficient than sticks or [Bundles of Sticks](Stick-Bundle).
+Kindling can also be used in firepit when lighting it, that is more efficient than sticks or [Bundles of Sticks](Stick-Bundle).
 
 ### Future Features
 
-* More kindling types will be added, such as birch bark.
+* More kindling types will be added, such as birch bark strips.
