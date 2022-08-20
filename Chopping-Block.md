@@ -33,7 +33,7 @@ A chopping block can also serve as a storage for axes. Hold an axe or an adze in
 
 ### Notes
 
-* Chopping block supports generic recipes from other mods involving various materials and employing various tools.
+* Chopping block supports recipes from other mods involving various materials and employing various tools. For example, a Sawbuck block could be added that could be used to saw logs into planks.
 
 ### Future Features
 
