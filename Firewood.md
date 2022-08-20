@@ -34,7 +34,7 @@ Up to 8 pieces of Seasoned Firewood will be added at one time when a pit kiln is
 
 ### Known Issues
 
-* Partial seasoning progress is transferred from logs to the Firewood only when the Firewood is crafted one at a time, by dragging the Firewood item from the output slot. Shift clicking the output slot will cause any seasoning progress on the original item to be lost.
+* Partial seasoning progress is transferred from logs to the Firewood only when the Firewood is crafted one at a time, by dragging the Firewood item from the output slot. Shift clicking the output slot will cause any seasoning progress on the original item to be lost. Splitting and peeling logs on a [Chopping Block](Chopping-Block) does not suffer this issue.
 
 ### Future Features
 
