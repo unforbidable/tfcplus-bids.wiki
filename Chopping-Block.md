@@ -37,4 +37,4 @@ A chopping block can also serve as a storage for axes. Hold an axe or an adze in
 
 ### Future Features
 
-* It will probably be possible to split large logs on a chopping block
+* It will probably be possible to split large logs on a chopping block. For now, I can't get them to render properly placed on top of the Chopping Block, as they are using a custom item render.
