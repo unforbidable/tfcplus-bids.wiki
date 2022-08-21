@@ -45,3 +45,4 @@ The default seasoning duration is 5 days, but depending on the type of wood, and
 ### Future Features
 
 * It will be possible to make charcoal from Wood Pile containing [Seasoned Firewood](Firewood).
+* Felled trees will spawn in the world that would produce Seasoned Logs when harvested.
