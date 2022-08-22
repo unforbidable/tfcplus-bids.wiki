@@ -32,3 +32,8 @@ Five Birch Bark Box Pieces can be sewn together to make a Birch Bark Box.
 
 A Birch Bark Box has a capacity larger than a straw basket, but accepts only small and light items.
 
+### Birch Bark Cup
+
+Cut a Birch Bark Sheet into one Birch Bark Cup.
+
+A birch bark Cup has the capacity of 200mB and it can be filled up with any consumable liquid, including fresh water from the world.
