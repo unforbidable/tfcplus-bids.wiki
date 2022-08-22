@@ -20,9 +20,9 @@ A Birch Bark Strap can be used to make a very effective [Birch Bark Kindling](Ki
 
 Cut a Birch Bark Sheet into one Birch Bark Bag Piece.
 
-Two Birch Bark Bag Pieces can be sewn together to make a Birch Bark Bag. 
+Two Birch Bark Bag Pieces and one Birch Bark Strap can be sewn together to make a Birch Bark Bag. 
 
-A Birch Bark Bag is similar to a leather or hide bag, except is has half the durability of a hide bag.
+A Birch Bark Bag is functionally identical to a hide bag.
 
 ### Birch Bark Cup
 
