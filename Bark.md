@@ -12,11 +12,9 @@ Any bark type can be simply burned in a [Firepit](Firepit), but some types of ba
 
 ### Extracting Tannin
 
-The bark of some types of trees contains tannin which can be extracted much like it can be extracted from logs in a barrel or large vessel, although the recipe is not identical. In fact, you will need two pieces of bark to create one bucket of tannin. The list of trees is identical.
+The bark of some types of trees contains tannin which can be extracted much like it can be extracted from logs in a barrel or large vessel, although the recipe is not identical. In fact, you will need 16 pieces and a barrel full of fresh water or equivalent ratio. The list of trees is identical.
 
 ![BarkTannin](https://user-images.githubusercontent.com/14938119/184515213-6c8b744b-1263-4fa7-91e8-518c30f68f6d.png)
-
-16 pieces of bark is needed to make tannin from a full barrel of fresh water.
 
 ### Extracting Fibers
 
@@ -26,4 +24,4 @@ Soak suitable bark in a barrel or large vessel containing fresh water to acquire
 
 ### Future Enhancements
 
-* Birch bark will be used to craft a multitude of equipment.
+* [Birch bark](Birch-Bark) will be used to craft a multitude of equipment.
