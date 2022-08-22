@@ -24,14 +24,6 @@ Two Birch Bark Bag Pieces can be sewn together to make a Birch Bark Bag.
 
 A Birch Bark Bag is similar to a leather or hide bag, except is has half the durability of a hide bag.
 
-### Birch Bark Box
-
-Cut a Birch Bark Sheet into one Birch Bark Box Piece.
-
-Five Birch Bark Box Pieces can be sewn together to make a Birch Bark Box. 
-
-A Birch Bark Box has a capacity larger than a straw basket, but accepts only small and light items.
-
 ### Birch Bark Cup
 
 Cut a Birch Bark Sheet into one Birch Bark Cup.
