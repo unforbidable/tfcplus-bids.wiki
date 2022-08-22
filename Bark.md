@@ -24,4 +24,4 @@ Soak suitable bark in a barrel or large vessel containing fresh water to acquire
 
 ### Future Enhancements
 
-* [Birch bark](Birch-Bark) will be used to craft a multitude of equipment.
+* [Birch bark sheet](Birch-Bark-Sheet) will be used to craft a multitude of equipment.
