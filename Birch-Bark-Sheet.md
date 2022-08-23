@@ -38,4 +38,4 @@ Sew a Birch Bark Cup Piece with a Birch Bark Strap to make an Unfinished Birch B
 
 Combine Unfinished Birch Bark Cup with a Slime Ball to make an Birch Bark Cup.
 
-A Birch Bark Cup has the capacity of 200mB and it can be filled up with any consumable liquid, including fresh water from the world.
+A Birch Bark Cup has the capacity of 250mB and it can be filled up with any consumable liquid, including fresh water from the world.
