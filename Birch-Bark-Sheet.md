@@ -47,3 +47,12 @@ Cut a Birch Bark Sheet into a pair of Birch Bark Boot Soles.
 Sew Birch Bark Soles with two Birch Bark Straps to make Birch Bark Sandles.
 
 Birch Bark Sandles have double the durability of Grass Sandles and slightly higher surface walking speed bonuses.
+### Birch Bark Sandles
+
+### Birch Bark Boots
+
+Cut a Birch Bark Sheet into a pair of Birch Bark Boot Soles and another one into two pairs of Birch Bark Boot Tops.
+
+Sew one pair of Birch Bark Soles with two pairs of Birch Bark Tops to make Birch Bark Boots.
+
+Birch Bark Boots have double the durability of Grass Sandles and slightly lower surface walking speed bonuses compared to Leather Boots.
