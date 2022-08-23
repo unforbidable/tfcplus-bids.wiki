@@ -39,3 +39,11 @@ Sew a Birch Bark Cup Piece with a Birch Bark Strap to make an Unfinished Birch B
 Combine Unfinished Birch Bark Cup with a Slime Ball to make an Birch Bark Cup.
 
 A Birch Bark Cup has the capacity of 250mB and it can be filled up with any consumable liquid, including fresh water from the world.
+
+### Birch Bark Sandles
+
+Cut a Birch Bark Sheet into a pair of Birch Bark Boot Soles.
+
+Sew Birch Bark Soles with two Birch Bark Straps to make Birch Bark Sandles.
+
+Birch Bark Sandles have double the durability of Grass Sandles and slightly higher surface walking speed bonuses.
