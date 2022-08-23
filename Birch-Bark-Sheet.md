@@ -8,7 +8,7 @@ Birch Bark Sheet is a large piece of cleaned [Birch Bark](Bark).
 
 Craft a piece of [Birch Bark](Bark) together with a knife to extract a Birch Bark Sheet.
 
-A Birch Bark Sheet can be cut into various materials and parts that can be sewn together to make birch bark utilities. Right click with a stack of 1 or more Birch Bark Sheet to open the knapping GUI. A knife in the inventory is required.
+A Birch Bark Sheet can be cut into various materials and parts that can be sewn together to make birch bark utilities and equipment. Right click with a stack of 1 or more Birch Bark Sheet to open the knapping GUI. A knife in the inventory is required.
 
 ### Birch Bark Strap
 
