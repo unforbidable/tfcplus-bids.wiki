@@ -14,7 +14,7 @@ A Birch Bark Sheet can be cut into various materials and parts that can be sewn 
 
 Cut a Birch Bark Sheet into 3 Birch Bark Straps.
 
-A Birch Bark Strap can be used to make a very effective [Birch Bark Kindling](Kindling).
+A Birch Bark Strap can be used in various sewing recipes and to make a very effective [Birch Bark Kindling](Kindling).
 
 ### Birch Bark Patch
 
