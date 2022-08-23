@@ -16,6 +16,12 @@ Cut a Birch Bark Sheet into 3 Birch Bark Straps.
 
 A Birch Bark Strap can be used to make a very effective [Birch Bark Kindling](Kindling).
 
+### Birch Bark Path
+
+Cut a Birch Bark Sheet into 4 Birch Bark Patches.
+
+A Birch Bark Patch can be used to repair some Birch Bark equipment.
+
 ### Birch Bark Bag
 
 Cut a Birch Bark Sheet into one Birch Bark Bag Piece.
