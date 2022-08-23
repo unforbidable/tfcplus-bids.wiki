@@ -55,3 +55,7 @@ Cut a Birch Bark Sheet into a pair of Birch Bark Boot Soles and another one into
 Sew one pair of Birch Bark Soles with two pairs of Birch Bark Tops to make Birch Bark Boots.
 
 Birch Bark Boots have double the durability of Grass Sandles and slightly lower surface walking speed bonuses compared to Leather Boots.
+
+### Furure Features
+
+* It will be possible to craft a Birch Bark Box.
