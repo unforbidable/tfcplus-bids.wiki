@@ -26,7 +26,7 @@ A Birch Bark Patch can be used to repair some Birch Bark equipment.
 
 Cut a Birch Bark Sheet into one Birch Bark Bag Piece.
 
-Two Birch Bark Bag Pieces and one Birch Bark Strap can be sewn together to make a Birch Bark Bag. 
+Sew together two Birch Bark Bag Pieces and one Birch Bark Strap to make a Birch Bark Bag. 
 
 A Birch Bark Bag is functionally identical to a hide bag.
 
