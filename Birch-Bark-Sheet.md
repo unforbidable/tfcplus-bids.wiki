@@ -8,11 +8,15 @@ Birch Bark Sheet is a large piece of cleaned [Birch Bark](Bark).
 
 Craft a piece of [Birch Bark](Bark) together with a knife to extract a Birch Bark Sheet.
 
-A Birch Bark Sheet can be cut into various materials and parts that can be sewn together to make birch bark utilities and equipment. Right click with a stack of 1 or more Birch Bark Sheet to open the knapping GUI. A knife in the inventory is required.
+![BirchBarkSheet](https://user-images.githubusercontent.com/14938119/186514469-0c310413-83f9-4874-be46-f95e82b38374.png)
+
+A Birch Bark Sheet can be cut into various materials and parts that can be sewn together to make birch bark equipment. Right click with a stack of 1 or more Birch Bark Sheet to open the knapping GUI. A knife in the inventory is required.
 
 ### Birch Bark Strap
 
 Cut a Birch Bark Sheet into 3 Birch Bark Straps.
+
+![BirchBarkStraps](https://user-images.githubusercontent.com/14938119/186514554-253e3ac7-e9f6-493e-8181-82e8ac208a51.png)
 
 A Birch Bark Strap can be used in various sewing recipes and to make a very effective [Birch Bark Kindling](Kindling).
 
@@ -20,13 +24,19 @@ A Birch Bark Strap can be used in various sewing recipes and to make a very effe
 
 Cut a Birch Bark Sheet into 4 Birch Bark Patches.
 
+![BirchBarkPatch](https://user-images.githubusercontent.com/14938119/186514584-ffbdbc1c-79a9-4219-820a-dfae10f2b75a.png)
+
 A Birch Bark Patch can be used to repair some Birch Bark equipment.
 
 ### Birch Bark Bag
 
 Cut a Birch Bark Sheet into one Birch Bark Bag Piece.
 
+![BirchBarkBagPiece](https://user-images.githubusercontent.com/14938119/186514620-3aa45a1c-4be4-4e63-917c-dcc2ee08bb4a.png)
+
 Sew together two Birch Bark Bag Pieces and one Birch Bark Strap to make a Birch Bark Bag. 
+
+![BirchBarkBag](https://user-images.githubusercontent.com/14938119/186514635-80132a1c-e4e9-47c6-ae2d-41c703d5a2fc.png)
 
 A Birch Bark Bag is functionally identical to a hide bag.
 
@@ -34,12 +44,18 @@ A Birch Bark Bag is functionally identical to a hide bag.
 
 Cut a Birch Bark Sheet into one Birch Bark Cup Piece.
 
+![BirchBarkCupPiece](https://user-images.githubusercontent.com/14938119/186514678-684ef4f8-c038-4f4a-b529-83fa9fadba28.png)
+
 Sew a Birch Bark Cup Piece with a Birch Bark Strap to make an Unfinished Birch Bark Cup.
+
+![BirchBarkCupUnfinished](https://user-images.githubusercontent.com/14938119/186514701-4e55ee42-bef0-40ce-a767-602c31fd1dce.png)
 
 Combine Unfinished Birch Bark Cup with a Slime Ball to make an Birch Bark Cup.
 
+![BirchBarkCup](https://user-images.githubusercontent.com/14938119/186514723-a075d3b7-6d49-4fbe-84b8-f8f5e3dfb069.png)
+
 A Birch Bark Cup has the capacity of 250mB and it can be filled up with any consumable liquid, including fresh water from the world.
 
-### Furure Features
+### Future Features
 
 * It will be possible to craft a Birch Bark Box.
