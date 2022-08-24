@@ -22,4 +22,4 @@ Kindling can also be used in firepit when lighting it, that is more efficient th
 
 ### Future Features
 
-* More kindling types will be added, such as birch bark strips.
+* More kindling types will be added, such as birch bark.
