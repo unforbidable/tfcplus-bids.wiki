@@ -40,14 +40,6 @@ Combine Unfinished Birch Bark Cup with a Slime Ball to make an Birch Bark Cup.
 
 A Birch Bark Cup has the capacity of 250mB and it can be filled up with any consumable liquid, including fresh water from the world.
 
-### Birch Bark Boots
-
-Cut a Birch Bark Sheet into a pair of Birch Bark Boot Soles and another one into two pairs of Birch Bark Boot Tops.
-
-Sew one pair of Birch Bark Soles with two pairs of Birch Bark Tops to make Birch Bark Boots.
-
-Birch Bark Boots have double the durability of Grass Sandles and slightly lower surface walking speed bonuses compared to Leather Boots.
-
 ### Furure Features
 
 * It will be possible to craft a Birch Bark Box.
