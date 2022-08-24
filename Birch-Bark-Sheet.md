@@ -30,7 +30,7 @@ A Birch Bark Patch can be used to repair some Birch Bark equipment.
 
 ### Birch Bark Bag
 
-Cut a Birch Bark Sheet into one Birch Bark Bag Piece.
+Cut a Birch Bark Sheet into two Birch Bark Bag Pieces.
 
 ![BirchBarkBagPiece](https://user-images.githubusercontent.com/14938119/186514620-3aa45a1c-4be4-4e63-917c-dcc2ee08bb4a.png)
 
@@ -39,6 +39,8 @@ Sew together two Birch Bark Bag Pieces and one Birch Bark Strap to make a Birch 
 ![BirchBarkBag](https://user-images.githubusercontent.com/14938119/186514635-80132a1c-e4e9-47c6-ae2d-41c703d5a2fc.png)
 
 A Birch Bark Bag is functionally identical to a hide bag.
+
+A damaged Birch Bark Bag can be repaired with a Birch Bark Patch and a threaded needle.
 
 ### Birch Bark Cup
 
@@ -55,6 +57,20 @@ Combine Unfinished Birch Bark Cup with a Slime Ball to make an Birch Bark Cup.
 ![BirchBarkCup](https://user-images.githubusercontent.com/14938119/186514723-a075d3b7-6d49-4fbe-84b8-f8f5e3dfb069.png)
 
 A Birch Bark Cup has the capacity of 250mB and it can be filled up with any consumable liquid, including fresh water from the world.
+
+### Birch Bark Shoes
+
+Cut a Birch Bark Sheet into one pair Birch Bark Shoes.
+
+![BirchBarkShoes](https://user-images.githubusercontent.com/14938119/186515057-ce88d9ad-5912-4748-9dcd-4608a9fc26fc.png)
+
+Birch Bark Shoes have the same durability as grass equipment but the protection they provide is equivalent to that of linen equipment. They provide better surface walking speed bonuses than grass sandals, but not as good as leather boots and they do not grant walking speed bonus from worn linen or cotton socks.
+
+Damaged Birch Bark Shoes can be repaired with a Birch Bark Strap and a threaded needle.
+
+### Notes
+
+* Although the model used for Birch Bark Shoes is the same as that of Leather Boots, only feet coverage is provided.
 
 ### Future Features
 
