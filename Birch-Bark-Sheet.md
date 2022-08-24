@@ -70,7 +70,7 @@ Damaged Birch Bark Shoes can be repaired with a Birch Bark Strap and a threaded 
 
 ### Notes
 
-* Although the model used for Birch Bark Shoes is the same as that of Leather Boots, only feet coverage is provided.
+* Although the model used for Birch Bark Shoes is the same as that of Leather Boots, as expected from shoes, only feet coverage is provided.
 
 ### Future Features
 
