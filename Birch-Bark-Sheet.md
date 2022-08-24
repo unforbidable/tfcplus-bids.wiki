@@ -70,6 +70,7 @@ Damaged Birch Bark Shoes can be repaired with a Birch Bark Strap and a threaded 
 
 ### Notes
 
+* Unlike glass and ceramic containers, a Birch Bark Cup is fall resistant, hence the expensive Slime Ball that works as glue, which actually might required to keep the cup from leaking.
 * Birch Bark Shoes are typically woven from strips of Birch Bark, so the simulation of making them is rather simplified here.
 * Although the model used for Birch Bark Shoes is the same as that of Leather Boots, as expected from shoes, only feet coverage is provided.
 
