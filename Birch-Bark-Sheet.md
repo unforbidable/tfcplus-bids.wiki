@@ -62,7 +62,7 @@ A Birch Bark Cup has the capacity of 250mB and it can be filled up with any cons
 
 Cut a Birch Bark Sheet into one pair Birch Bark Shoes.
 
-![BirchBarkShoes](https://user-images.githubusercontent.com/14938119/186515057-ce88d9ad-5912-4748-9dcd-4608a9fc26fc.png)
+![BirchBarkShoes](https://user-images.githubusercontent.com/14938119/186518459-353ec3e1-5b12-43e6-95c3-9f4a6fd6c971.png)
 
 Birch Bark Shoes have the same durability as grass equipment but the protection they provide is equivalent to that of linen equipment. They provide better surface walking speed bonuses than grass sandals, but not as good as leather boots and they do not grant walking speed bonus from worn linen or cotton socks.
 
@@ -70,6 +70,7 @@ Damaged Birch Bark Shoes can be repaired with a Birch Bark Strap and a threaded 
 
 ### Notes
 
+* Birch Bark Shoes are typically woven from strips of Birch Bark, so the simulation of making them is rather simplified here.
 * Although the model used for Birch Bark Shoes is the same as that of Leather Boots, as expected from shoes, only feet coverage is provided.
 
 ### Future Features
