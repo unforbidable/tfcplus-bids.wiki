@@ -60,7 +60,7 @@ A Birch Bark Cup has the capacity of 250mB and it can be filled up with any cons
 
 ### Birch Bark Shoes
 
-Cut a Birch Bark Sheet into one pair Birch Bark Shoes.
+Cut a Birch Bark Sheet into one pair of Birch Bark Shoes.
 
 ![BirchBarkShoes](https://user-images.githubusercontent.com/14938119/186518459-353ec3e1-5b12-43e6-95c3-9f4a6fd6c971.png)
 
