@@ -14,6 +14,8 @@ To make a Bark Fiber Kindling combine 3 sticks or a [Small Bundle of Sticks](Sti
 ![BarkFiberKindling](https://user-images.githubusercontent.com/14938119/184515971-d29150ae-4c84-4f55-89af-2c4dd9b8bb30.png)
 ![BarkFiberKindlingBundle](https://user-images.githubusercontent.com/14938119/184515977-f89b9a25-4d68-4b2c-8fb4-409760864312.png)
 
+To make a Birch Bark Kindling combine 3 sticks or a [Small Bundle of Sticks](Stick-Bundle) with a [Birch Bark Strap](Birch-Bark-Sheet).
+
 ### Usage
 
 Kindling can be used to construct a [Firepit](Firepit). 
