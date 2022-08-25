@@ -64,7 +64,7 @@ Cut a Birch Bark Sheet into one pair Birch Bark Shoes.
 
 ![BirchBarkShoes](https://user-images.githubusercontent.com/14938119/186518459-353ec3e1-5b12-43e6-95c3-9f4a6fd6c971.png)
 
-Birch Bark Shoes have the same durability as grass equipment but the protection they provide is equivalent to that of linen equipment. They provide better surface walking speed bonuses than grass sandals, but not as good as leather boots and they do not grant walking speed bonus from worn linen or cotton socks.
+Birch Bark Shoes have the same durability as straw equipment but the protection they provide is equivalent to that of linen equipment. They provide better surface walking speed bonuses than straw sandals, but not as good as leather boots and they do not grant walking speed bonus from worn linen or cotton socks.
 
 Damaged Birch Bark Shoes can be repaired with a Birch Bark Strap and a threaded needle.
 
