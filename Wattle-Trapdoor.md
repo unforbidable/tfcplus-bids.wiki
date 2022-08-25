@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-Wattle Trapdoor is an early game alternative to trapdoor made from planks or metal made from woven sticks.
+Wattle Trapdoor is an early game alternative to trapdoor made from planks or metal, made from woven sticks.
 
 ### Recipe
 
