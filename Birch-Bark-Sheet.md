@@ -78,3 +78,4 @@ that actually might be required to keep the cup from leaking.
 ### Future Features
 
 * It will be possible to craft a Birch Bark Box.
+* It will be possible to craft an improved version of the Birch Bark Bag that is more durable. 
