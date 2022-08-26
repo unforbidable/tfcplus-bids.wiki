@@ -14,4 +14,5 @@ A Wattle Trapdoor is functionally identical to wooden trapdoor, except it cannot
 
 ### Future Features
 
-* Wattle Trapdoor will be used to construct pit fall traps.
+* Wattle Trapdoor will be used to construct 
+a trapping pit.
