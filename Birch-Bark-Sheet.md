@@ -75,7 +75,7 @@ that actually might be required to keep the cup from leaking.
 
 ### Known Issues
 
-* There is currently an error with TFC+ that causes the game crash, when an addon is uninstalled while any clothes added by this addon are still being worn. **Make sure you are not wearing Birch Bark Shoes if you decide to uninstall this addon.** If this happens, you might need to revert your save to the backup just created by Forge when missing items and blocks were detected.
+* There is currently an error with TFC+ that causes the game to crash, when an addon is uninstalled while any clothes, shoes or armor added by the addon are still being worn. **Make sure you are not wearing Birch Bark Shoes if you decide to uninstall this addon.** If this happens, you might need to revert your save to the backup just created by Forge when missing items and blocks were detected.
 
 ### Future Features
 
