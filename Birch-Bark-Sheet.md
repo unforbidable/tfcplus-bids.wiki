@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 Birch Bark Sheet is a large piece of cleaned [Birch Bark](Bark).
 
 ### Recipe
