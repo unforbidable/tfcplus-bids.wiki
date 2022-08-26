@@ -5,6 +5,10 @@ Tools -
 [Drill](Drill),
 [Adze](Adze)
 
+Equipment -
+[Birch Bark Bag](Birch-Bark-Sheet),
+[Birch Bark Shoes](Birch-Bark-Sheet)
+
 Devices - 
 [Clay Crucible](Crucible),
 [Fireclay Crucible](Crucible),
@@ -20,7 +24,8 @@ Liquid Containers -
 [Drinking Glass](Drinking-Glass),
 [Shot Glass](Drinking-Glass),
 [Glass Jug](Drinking-Glass),
-[Clay Mug](Clay-Mug)
+[Clay Mug](Clay-Mug),
+[Birch Bark Cup](Birch-Bark-Sheet)
 
 Building Blocks - 
 [Mud Brick Chimney](Mud-brick-Chimney),
@@ -33,10 +38,11 @@ Materials -
 [Ceramic Pipe](Ceramic-Pipe),
 [Loose Rough Stone Bricks](Rough-Stone),
 [Peeled Logs](Peeled-Log),
-[Kindling](Kindling),
 [Small Bundle of Sticks](Stick-Bundle),
 [Tied Bundle of Sticks](Stick-Bundle),
 [Bark](Bark),
 [Bark Fiber](Bark-Fiber),
 [Bark Cordage](Bark-Cordage),
-[Firewood](Firewood)
+[Birch Bark Sheet](Birch-Bark-Sheet),
+[Firewood](Firewood),
+[Kindling](Kindling)
