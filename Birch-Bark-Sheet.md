@@ -73,6 +73,10 @@ that actually might be required to keep the cup from leaking.
 * Birch Bark Shoes are typically plaited from strips of Birch Bark, so the simulation of making them is rather simplified here.
 * Although the model used for Birch Bark Shoes is the same as that of Leather Boots, as expected from shoes, only feet coverage is provided.
 
+### Known Issues
+
+* There is currently an error with TFC+ that causes the game crash, when an addon is uninstalled while any clothes added by this addon are still being worn. Make sure you are not wearing Birch Bark Shoes if you decide to uninstall this addon.
+
 ### Future Features
 
 * It will be possible to craft a Birch Bark Box that is functionally similar to a chest.
