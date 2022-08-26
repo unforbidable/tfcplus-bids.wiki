@@ -38,7 +38,7 @@ Sew together two Birch Bark Bag Pieces and one Birch Bark Strap to make a Birch 
 
 ![BirchBarkBag](https://user-images.githubusercontent.com/14938119/186514635-80132a1c-e4e9-47c6-ae2d-41c703d5a2fc.png)
 
-A Birch Bark Bag is functionally identical to a hide bag.
+A Birch Bark Bag is functionally identical to a hide and leather bag, but it is less durable than a hide bag even.
 
 A damaged Birch Bark Bag can be repaired with a Birch Bark Patch and a threaded needle.
 
