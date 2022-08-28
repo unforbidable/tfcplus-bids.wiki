@@ -16,16 +16,10 @@ A bunch of Wattle Trapdoor can be used to construct a trapping pit.
 
 ### Trapping Pit
 
-To construct a trapping pit first dig a hole. Because Wattle Trapdoor can only be attached to a solid block, the size of the hole cannot be larger be 2 times N blocks.
+To construct a trapping pit first dig a hole. Because Wattle Trapdoor can only be attached to a solid block, the size of the hole cannot be larger be 2 times N blocks. For optimal function the minimum of 2 x 2 size is recommended.
 
-Then attach Wattle Trapdoor to the edges of the hole, closing it off entirely.
+To build the cover of the trapping pit, attach Wattle Trapdoor to the edges of the hole, closing it off entirely and then right click each Wattle Trapdoor when it is closed and when holding a piece of straw.
 
-Lastly right click each Wattle Trapdoor when holding a piece of straw when it is closed to cover it up.
+A mob walking over a part of the trapping pit will cause the part to collapse, and the mob falls into the pit. A trapping pit can be used to capture mobs alive, by a player chasing them or luring them to the trapping pit, or when they randomly walk over it. A fence or similar construction can help guide the mobs into the trapping pit.
 
-A mob walking over a section of the trapping pit will cause the section to collapse, and the mob falls into the pit.
-
-A trapping pit can be used to capture mobs alive, by a player chasing them or luring them to the trapping pit, or them randomly walking over it. A fence or similar construction can help guide the mobs into the trapping pit.
-
-Multiple mobs can be captured at a time, if the trapping pit is long enough, until the entire trapping pit has collapsed.
-
-A block of trapping pit which consists of a  Wattle Trapdoor and straw cover drops as 4 sticks and a piece of straw when collapsed.
+Wattle Trapdoor drops as 4 sticks when the trapping pit cover collapses. The cover drops as a piece of straw.
