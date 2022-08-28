@@ -25,3 +25,5 @@ Lastly right click each Wattle Trapdoor when holding a piece of straw when it is
 A mob walking over a section of the trapping pit will cause the section to collapse, and the mob falls into the pit.
 
 A trapping pit can be used to capture mobs alive, by a player chasing them or luring them to the trapping pit, or them randomly walking over it. A fence or similar construction can help guide the mobs into the trapping pit.
+
+Multiple mobs can be captured at a time, if the trapping pit is large enough, until the entire trapping pit has collapsed.
