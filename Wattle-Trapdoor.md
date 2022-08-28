@@ -26,6 +26,6 @@ A mob walking over a section of the trapping pit will cause the section to colla
 
 A trapping pit can be used to capture mobs alive, by a player chasing them or luring them to the trapping pit, or them randomly walking over it. A fence or similar construction can help guide the mobs into the trapping pit.
 
-Multiple mobs can be captured at a time, if the trapping pit is long enough enough, until the entire trapping pit has collapsed.
+Multiple mobs can be captured at a time, if the trapping pit is long enough, until the entire trapping pit has collapsed.
 
 A block of trapping pit which consists of a  Wattle Trapdoor and straw cover drops as 4 sticks and a piece of straw when collapsed.
