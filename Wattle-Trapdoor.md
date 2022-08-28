@@ -16,7 +16,7 @@ A bunch of Wattle Trapdoor can be used to construct a trapping pit.
 
 ### Trapping Pit
 
-To construct a trapping pit first dig a hole. Because Wattle Trapdoor can only be attached to a solid block, the size of the hole cannot be larger be 2 times N blocks. For optimal function the minimum of 2 x 2 size is recommended.
+To construct a trapping pit first dig a hole. Because Wattle Trapdoor can only be attached to a solid block, the size of the hole cannot be larger be 2 times N blocks. For optimal function the minimum of 2 time 2 size is recommended.
 
 To build the cover of the trapping pit, attach Wattle Trapdoor to the edges of the hole, closing it off entirely and then right click each Wattle Trapdoor when it is closed and when holding a piece of straw.
 
