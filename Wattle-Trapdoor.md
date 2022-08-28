@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-Wattle Trapdoor is an early game alternative to trapdoor made from planks or metal, that is instead made from sticks woven together.
+Wattle Trapdoor is an early game alternative to trapdoor that is made from sticks woven together.
 
 ### Recipe
 
@@ -26,4 +26,4 @@ A mob walking over a section of the trapping pit will cause the section to colla
 
 A trapping pit can be used to capture mobs alive, by a player chasing them or luring them to the trapping pit, or them randomly walking over it. A fence or similar construction can help guide the mobs into the trapping pit.
 
-Multiple mobs can be captured at a time, if the trapping pit is large enough, until the entire trapping pit has collapsed.
+Multiple mobs can be captured at a time, if the trapping pit is long enough enough, until the entire trapping pit has collapsed.
