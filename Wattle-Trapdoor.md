@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 Wattle Trapdoor is an early game alternative to trapdoor that is made from sticks woven together.
 
 ### Recipe
