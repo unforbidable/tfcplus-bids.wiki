@@ -18,7 +18,8 @@ Devices -
 [Wood Pile](Wood-Pile),
 [Firepit](Firepit),
 [Drying Rack](Drying-Rack),
-[Chopping Block](Chopping-Block)
+[Chopping Block](Chopping-Block),
+[Trapping Pit](Trapping-Pit)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
@@ -31,7 +32,8 @@ Building Blocks -
 [Mud Brick Chimney](Mud-brick-Chimney),
 [Rough Stone](Rough-Stone),
 [Rough Stone Bricks](Rough-Stone),
-[Log Walls](Log-Wall)
+[Log Walls](Log-Wall),
+[Wattle Trapdoor](Wattle-Trapdoor)
 
 Materials - 
 [Ore Bits](Ore-Bits),
