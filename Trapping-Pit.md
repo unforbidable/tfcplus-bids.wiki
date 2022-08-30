@@ -17,4 +17,4 @@ A mob walking over a part of the Trapping Pit will cause this part to collapse, 
 ### Notes
 
 * There is a number of effective ways to "cheese" trapping mobs, however the Trapping Pit attempts to present a more fair and involved alternative that costs material and time.
-* No animals were killed during the testing of the Trapping Pit.
+* No animals were harmed during the testing of the Trapping Pit.
