@@ -6,7 +6,7 @@ A Trapping Pit is a hole covered with woven sticks and straw.
 
 To construct a Trapping Pit first dig a hole. Because [Wattle Trapdoor](Wattle-Trapdoor) can only be attached to a solid block, the size of the width of the hole cannot be greater than 2 blocks. For optimal function the minimum hole size of 2 by 2 blocks is recommended.
 
-To build the cover of the Trapping Pit, attach [Wattle Trapdoor](Wattle-Trapdoor) to the edges of the hole, closing it off entirely and then right click each [Wattle Trapdoor](Wattle-Trapdoor) while holding a piece of straw. The [Wattle Trapdoor](Wattle-Trapdoor) must be closed.
+To build the cover of the Trapping Pit, attach [Wattle Trapdoor](Wattle-Trapdoor) to the edges of the hole, closing it off entirely and then right click each [Wattle Trapdoor](Wattle-Trapdoor) while holding a piece of straw. The [Wattle Trapdoor](Wattle-Trapdoor) must be closed and attached to the top of the block.
 
 ### Usage
 
