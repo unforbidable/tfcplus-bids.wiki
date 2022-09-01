@@ -16,9 +16,9 @@ You can acquire a saddle quern base and a grinding stone by carving [Rough Stone
 
 ### Usage
 
-Right click the rear part of the top of the Saddle Quern when holding an item you want to grind to place it into the input slot. More then one item can be placed at a timex as long as the items are the same type, and can form a stack.
+Right click the rear part of the top of the Saddle Quern when holding an item you want to grind to place it into the input slot. More then one item can be placed at a time as long as the items are the same type, and can form a stack, up to a full stack.
 
-Right click the rear part again with en empty hand to retrieve the item.
+Right click the rear part again with en empty hand to retrieve the items.
 
 Input material is shown behind the grinding stone.
 
