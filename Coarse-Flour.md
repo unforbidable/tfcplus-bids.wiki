@@ -10,7 +10,7 @@ Coarse Flour is the product of crushing grains in a [Saddle Quern](Saddle-Quern)
 
 ### Usage
 
-Coarse Flour can be used to make porridge.
+Coarse Flour can be used to make [Porridge](Porridge).
 
 ### Future Features
 
