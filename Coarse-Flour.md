@@ -2,22 +2,16 @@
 
 **_Please note that this is a potential future feature._**
 
-Coarse flour is an early game alternative to flour.
+Coarse Flour is the product of processing grain in the early game before making the TFC Quern.
 
 ### Recipe
 
-Coarse flour is the product of crushing grains in a [Saddle Quern](Saddle-Quern).
+Coarse Flour is the product of crushing grains in a [Saddle Quern](Saddle-Quern).
 
 ### Usage
 
-Coarse flour can be used to make flat bread.
-
-First combine coarse flour with a bucket of water to make flat dough. Then cook the flat dough to make flat bread, much like regular bread is made from regular flour.
-
-### Notes
-
-* Flat bread cannot be used to make sandwiches.
+Coarse Flour can be used to make porridge.
 
 ### Future Features
 
-* It will be possible to create coarse flour with the quern as well by using a rougher millstone. 
+* It will be possible to create Coarse Flour with the TFC quern as well by using a rougher millstone. 
