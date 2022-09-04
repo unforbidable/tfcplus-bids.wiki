@@ -24,6 +24,16 @@ Output material is ejected from the front of the Saddle Quern and falls to the g
 
 Output material that is collected into a container will get automatically merged into stacks if possible.
 
+### Grinding
+
+Grains can be crushed and ground using the Saddle Quern.
+
+
+
 ### Notes
 
 * Grain processed with a saddle quern becomes [Coarse Flour](Coarse-Flour).
+
+### Future Features
+
+* It will be possible to crush olives to be later pressed to extract olive oil.
