@@ -16,4 +16,4 @@ Consume Porrige to restore hunger. Crushing and cooking grain allows the Porrige
 
 ### Future Features
 
-* It will be possible to make porridge with  milk and to mix it with some fruits, meat and root vegetagles to create more complete meals.
+* It will be possible to make porridge with  milk and to mix it with some fruits, meat and root vegetables to create more complete meals.
