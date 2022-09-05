@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 A saddle quern is an early game alternative to a TFC quern for grinding and crushing various materials.
 
 ### Construction
