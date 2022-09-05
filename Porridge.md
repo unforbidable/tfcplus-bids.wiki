@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 Porridge is simple food that enables consuming grain without the loss of nutrition in the early game.
 
 ### Recipe
