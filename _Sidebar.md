@@ -9,6 +9,9 @@ Equipment -
 [Birch Bark Bag](Birch-Bark-Sheet),
 [Birch Bark Shoes](Birch-Bark-Sheet)
 
+Food - 
+[Porridge](Porridge)
+
 Devices - 
 [Clay Crucible](Crucible),
 [Fireclay Crucible](Crucible),
@@ -19,7 +22,8 @@ Devices -
 [Firepit](Firepit),
 [Drying Rack](Drying-Rack),
 [Chopping Block](Chopping-Block),
-[Trapping Pit](Trapping-Pit)
+[Trapping Pit](Trapping-Pit),
+[Saddle Quern](Saddle-Quern)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
@@ -47,4 +51,5 @@ Materials -
 [Bark Cordage](Bark-Cordage),
 [Birch Bark Sheet](Birch-Bark-Sheet),
 [Firewood](Firewood),
-[Kindling](Kindling)
+[Kindling](Kindling),
+[Coarse Flour](Coarse-Flour)
