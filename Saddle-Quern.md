@@ -12,6 +12,10 @@ Right click a Saddle Quern base while holding a handstone to place it. Right cli
 
 You can acquire a saddle quern base and a grinding stone by carving [Rough Stone](Rough-Stone) using an [Adze](Adze).
 
+![SaddleQuernRecipe](https://user-images.githubusercontent.com/14938119/188455827-5226903b-9966-4c88-9f70-aa26814df0ed.png)
+
+![SaddleQuernHandstoneRecipe](https://user-images.githubusercontent.com/14938119/188455845-e831cdfd-ba6b-498b-b3e2-b2c900328bfb.png)
+
 ### Usage
 
 Right click the Saddle Quern when holding an item you want to grind to place it into the input slot. More then one item can be placed at a time as long as the items are the same type, and can form a stack, up to a full stack.
