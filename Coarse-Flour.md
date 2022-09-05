@@ -1,12 +1,10 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
-Coarse Flour is the product of processing grain in the early game before making the TFC Quern.
+Coarse Flour is the product of processing grain in the early game.
 
 ### Recipe
 
-Coarse Flour is the product of crushing grains in a [Saddle Quern](Saddle-Quern).
+Acquire Coarse Flour by crushing refined grains and corn in a [Saddle Quern](Saddle-Quern).
 
 ### Usage
 
