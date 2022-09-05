@@ -16,7 +16,7 @@ You can acquire a saddle quern base and a grinding stone by carving [Rough Stone
 
 Right click the Saddle Quern when holding an item you want to grind to place it into the input slot. More then one item can be placed at a time as long as the items are the same type, and can form a stack, up to a full stack.
 
-The item that is being grinded will show up behind the handstone. Right click the item with en empty hand while **sneaking** to retrieve it.
+The item that is being grinded will show up behind the handstone. Right click the item with empty hand while **sneaking** to retrieve it.
 
 Right click the Saddle Quern to operate the handstone. Input item stack will get processed one item at a time. In case of food items such as grain, 4 ounces are processed at a time.
 
@@ -24,7 +24,11 @@ Output material is ejected from the front of the Saddle Quern and falls to the g
 
 A Saddle Quern can be used to process grains. Grain processed with a saddle quern becomes [Coarse Flour](Coarse-Flour).
 
+### Notes
+
+* Although the animation cycle and sound matches the rotary TFC Quern, the Saddle Quern processes input four times slower.
+
 ### Future Features
 
-* It will be possible to collect output material into a container such as a basket.
-* It will be possible to crush olives to be later pressed to extract olive oil.
+* It will be possible to collect output material into a container such as a basket, at least most of it.
+* It will be possible to crush olives to be later pressed to extract olive oil using a lever press.
