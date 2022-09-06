@@ -12,7 +12,7 @@ Three [Seasoned](Wood-Pile) and [Peeled Logs](Peeled-Logs) are placed above the 
 
 Weigh Stone is attached to the free end of the lever using a rope, which start the pressing operation.
 
-The space right in front of the Stone Press should be occupied by a large vessel in which the liquid output will be collected.
+The space right in front of the Stone Press should be occupied by a large vessel, into which the liquid output will be collected.
 
 ### Usage
 
