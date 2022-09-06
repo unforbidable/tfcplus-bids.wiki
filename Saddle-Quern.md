@@ -32,4 +32,4 @@ A Saddle Quern can be used to process grains. Grain processed with a saddle quer
 
 ### Future Features
 
-* It will be possible to crush olives to be later pressed to extract olive oil using a lever press.
+* It will be possible to crush olives in [Olive Paste](Olive-Paste) to be later pressed to extract olive oil using a [Stone Press](Stone-Press).
