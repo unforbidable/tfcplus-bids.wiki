@@ -10,16 +10,24 @@ Stone Press uses the [Saddle Quern](Saddle-Quern) base stone for the base and a 
 
 Three [Seasoned](Wood-Pile) and [Peeled Logs](Peeled-Logs) need to be placed above the Pressing Stone, forming the lever. The lever is anchored in a solid rock or wall block directly behind the Stone Press, and extends two blocks in front of the Stone Press, freely in the air.
 
-Weigh Stone needs to be attached to the free end of the lever using a rope, which start the pressing operation. Removing the weight stone stops the pressing operation.
+Weigh Stone needs to be attached to the free end of the lever using a rope, which start the pressing operation. Removing the weight stone stops the pressing operation. 
+
+
 
 The space right in front of the Stone Press should be occupied by a large vessel, into which the liquid output will be collected.
 
 ### Usage
 
+Right click the Saddle Quern when holding an item you want to press to place it into the input slot. More then one item can be placed at a time as long as the items are the same type, and can form a stack, up to a full stack.
+
+The item that is being pressed will show up behind the Pressing Stone. Right click the item with empty hand while sneaking to retrieve it.
+
+Input item can only be added when the Stone Press is not in operation, i.e. only when the Weight Stone is detached from the lever.
+
 The Stone Press can only make juices from the following fruits and berries:
 * Grapes
 * All berries
 
-Some fruits can be pressed after they have been crushed in a [Saddle Quern](Saddle-Quern).
+Some fruits can be pressed after they have been crushed using a [Saddle Quern](Saddle-Quern).
 * [Olive Paste](Olive-Paste)
 
