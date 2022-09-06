@@ -22,7 +22,7 @@ Right click the Saddle Quern when holding an item you want to press to place it 
 
 The item that is being pressed will show up behind the Pressing Stone. Right click the item with empty hand while sneaking to retrieve it.
 
-Input item can only be added when the Stone Press is not in operation, i.e. only when the Weight Stone is detached from the lever.
+Input item can only be added or removed when the Stone Press is idle, i.e. only when the Weight Stone is detached from the lever.
 
 The Stone Press can only make juices from the following fruits and berries:
 * Grapes
