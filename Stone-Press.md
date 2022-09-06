@@ -12,7 +12,7 @@ Three [Seasoned](Wood-Pile) and [Peeled Logs](Peeled-Logs) need to be placed abo
 
 Weigh Stone needs to be attached to the free end of the lever using a rope, which start the pressing operation. Removing the weight stone stops the pressing operation. 
 
-
+You can acquire a Pressing Stone and a Weight Stone by carving [Rough Stone](Rough-Stone) using an [Adze](Adze).
 
 The space right in front of the Stone Press should be occupied by a large vessel, into which the liquid output will be collected.
 
