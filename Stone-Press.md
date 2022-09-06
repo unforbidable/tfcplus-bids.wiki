@@ -23,4 +23,3 @@ The Stone Press can only make juices from the following fruits and berries:
 Some fruits can be pressed after they have been crushed in a [Saddle Quern](Saddle-Quern).
 * [Olive Paste](Olive-Paste)
 
-The produced juice is low quality, having slightly less nutrients, and a lesser amount is produced compared to a TFC stone press. It can be fermented into low quality wine, but the wine cannot be distilled into higher tier alcohols.
