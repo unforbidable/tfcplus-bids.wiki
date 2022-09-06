@@ -22,7 +22,7 @@ The item that is being grinded will show up behind the handstone. Right click th
 
 Right click the Saddle Quern to operate the handstone. Input item stack will get processed one item at a time. In case of food items such as grain, 4 ounces are processed at a time.
 
-Output material is ejected from the front of the Saddle Quern and falls to the ground and has to collected.
+Output material is ejected from the front of the Saddle Quern and falls to the ground and has to be collected manually. Output material will be automatically collected into an open container such as a basket or a unsealed vessel that is placed right in front of the Saddle Quern.
 
 A Saddle Quern can be used to process grains. Grain processed with a saddle quern becomes [Coarse Flour](Coarse-Flour).
 
@@ -32,5 +32,4 @@ A Saddle Quern can be used to process grains. Grain processed with a saddle quer
 
 ### Future Features
 
-* It will be possible to collect output material into a container such as a basket, at least most of it.
 * It will be possible to crush olives to be later pressed to extract olive oil using a lever press.
