@@ -12,7 +12,7 @@ Then cook the [Coarse Flour](Coarse-Flour) in a sealed large ceramic vessel on a
 
 ### Usage
 
-Consume Porridge to restore hunger. Crushing and cooking grain allows the Porridge to provide the full nutrition benefit of the grain.
+Consume Porridge to restore hunger. Crushing and cooking grain allows the Porridge to provide the full nutrition benefit of the grain, plus an additional 20% increase in volume while cooking.
 
 ### Future Features
 
