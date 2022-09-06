@@ -23,7 +23,7 @@ The table bellow shows blocks than can be carved, and the amount of material dro
 |Block|Drops|Notes|Recipes|
 |---|---|---|---|
 |Raw Stone|1-4 loose rocks|Must be sufficiently exposed||
-|[Rough Stone](Rough-Stone)|1-4 loose rocks||[Saddle Quern](Saddle-Quern)|
+|[Rough Stone](Rough-Stone)|1-4 loose rocks||[Saddle Quern and Handstone](Saddle-Quern)|
 |[Rough Stone Bricks](Rough-Stone)|4 [Loose Rough Stone Bricks](Rough-Stone)|||
 |[Log Wall](Log-Wall)|2 [Peeled Logs](Peeled-Log)|||
 |Stacked Logs|4 logs|||
