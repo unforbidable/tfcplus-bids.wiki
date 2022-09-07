@@ -32,6 +32,8 @@ Up to 8 pieces of Seasoned Firewood will be added at one time when a pit kiln is
 
 ### Notes
 
+* Firewood presents means to turn logs, chopped logs and [Peeled Logs](Peeled-Log) into a single item intended as fuel.
+
 * Firewood cannot be stored in a chest and needs to be placed in a [Wood Pile](Wood-Pile) for storage.
 
 ### Known Issues
