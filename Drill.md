@@ -20,7 +20,7 @@ If sufficient material is provided, stone drills will get automatically repaired
 
 ### Notes
 
-* The chance of the bow string breaking can be configured
+* The drilling speed and the chance of the bowstring breaking can be configured
 
 ### Future Features
 
