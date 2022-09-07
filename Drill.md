@@ -16,7 +16,7 @@ A stone bow drill is used for [Quarrying](Quarry) and so it will only drill bloc
 
 When a stone bow drill breaks down most of the time a bow is returned. Combine it with a new stone drill head and a stick to make a new stone bow drill. There is a chance that an unfinished bow is returned instead. This means the the bowstring has broken too and needs to be replaced as well. 
 
-If sufficient material is provided, stone drills will get automatically repaired, consuming a stone drill head and a stick from the hotbar. If the bowstring has broken as well, in addition string, sinew, or [Bark Cordage](Bark-Fiber) will be consumed from the hotbar to replace it.
+If sufficient material is provided, stone drills will get automatically repaired, consuming a stone drill head and a stick from the hotbar. If the bowstring has broken as well, in addition, a string, sinew, or [Bark Cordage](Bark-Fiber) will be consumed from the hotbar to replace it.
 
 ### Notes
 
