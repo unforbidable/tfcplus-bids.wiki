@@ -52,5 +52,5 @@ Materials -
 [Birch Bark Sheet](Birch-Bark-Sheet),
 [Firewood](Firewood),
 [Kindling](Kindling),
-[Coarse Flour](Coarse-Flour)
+[Coarse Flour](Coarse-Flour),
 [Plug and Feather](Plug-and-Feather),
