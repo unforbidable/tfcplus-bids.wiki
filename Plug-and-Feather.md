@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 A Plug and Feather is a three-piece tool set used to split stone.
 
 ### Recipe
