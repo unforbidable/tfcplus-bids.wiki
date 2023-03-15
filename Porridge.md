@@ -14,6 +14,10 @@ Then cook the [Coarse Flour](Coarse-Flour) in a sealed large ceramic vessel on a
 
 Consume Porridge to restore hunger. Crushing and cooking grain allows the Porridge to provide the full nutrition benefit of the grain, plus an additional 20% increase in volume while cooking.
 
+### Notes
+
+* Porridge can be used as an ingredient for a salad, which simulates a porridge meal.
+
 ### Future Features
 
-* It will be possible to make porridge with  milk and to mix it with some fruits, meat and root vegetables to create more fulfilling meals.
+* It will be possible to make porridge with milk and to mix it with some fruits, meat and root vegetables to create more fulfilling meals.
