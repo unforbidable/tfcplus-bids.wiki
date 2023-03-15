@@ -37,10 +37,10 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Saddle Quern](Saddle-Quern)
 * [Coarse Flour](Coarse-Flour)
 * [Porridge](Porridge)
+* [Plug and Feather](Plug-and-Feather)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Oil Lantern](Oil-Lantern)
 * [Stone Press](Stone-Press)
-* [Plug and Feather](Plug-and-Feather)
