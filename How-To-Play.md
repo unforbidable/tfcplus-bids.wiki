@@ -1,6 +1,6 @@
 ### Disclaimer
 
-Information here-in assumes you want the most of this mod and have enable certain optional features such as the [firepit](Firepit) replacement (`replaceFirepitTFC`). Pottery kiln still accepts freshly felled logs, but you insist on using seasoned [firewood](Firewood). The use of [trapping pit](Trapping-Pit) is encouraged for hunting. The use of [clay crucible](Crucible) is encouraged over smelting ores in a pottery kiln.
+Information here-in assumes you want the most of this mod and so you have enabled certain optional features such as the [firepit](Firepit) replacement (`replaceFirepitTFC`). Pottery kiln still accepts freshly felled logs, but you insist on using seasoned [firewood](Firewood). The use of [trapping pit](Trapping-Pit) is encouraged for hunting. The use of [clay crucible](Crucible) is encouraged over smelting ores in a pottery kiln.
 
 ### First things
 Priorities are somewhat changed compared to TFC.
