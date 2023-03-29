@@ -1,12 +1,13 @@
-# How to play Bids and Pieces
+### Disclaimer
 
-Information here-in assumes you want the most of this mod and have enable certain optional features such as the [firepit](Firepit) replacement (`replaceFirepitTFC`). Pottery kiln still accepts freshly felled logs, but you insist on using seasoned [firewood](Firewood).
+Information here-in assumes you want the most of this mod and have enable certain optional features such as the [firepit](Firepit) replacement (`replaceFirepitTFC`). Pottery kiln still accepts freshly felled logs, but you insist on using seasoned [firewood](Firewood). The use of [trapping pit](Trapping-Pit) is encouraged for hunting. The use of [clay crucible](Crucible) is encouraged over smelting in pottery kiln.
 
 ### First things
 Priorities are somewhat changed compared to TFC.
-* Your first day would be well spent finding a suitable starting base. A cave or thatch roof lean too.
-* Gather some logs, make firewood and allow it season in a [woodpile](Woodpile) at your base. It will be used to make pottery later.
+* Your first day would be well spent finding a suitable starting base. A cave or thatch roof lean-to.
+* Gather some logs, make [firewood](Firewood) and allow it season in a [woodpile](Woodpile) at your base. It will be used to make pottery later.
 * If you see Birch, Willow, White Cedar or White Elm, gather some logs and season them in a [woodpile](Woodpile) too. 
-* Peel the bark once the logs are seasoned for much better yield. It will be used for crafting later. 
+* Peel the bark once the logs are seasoned for a much better yield. It will be used for crafting later. 
 * Hunting using [traps](Trapping-Pit) is possible, if you have the poles, sticks, straw and patience. Having some bait helps.
-* New [firepit](Firepit) accepts seasoned [firewood](Firewood) or [sticks](Stick-Bundle) as fuel.
+* For cooking food, new [firepit](Firepit) accepts seasoned [firewood](Firewood) or [sticks](Stick-Bundle) as fuel.
+* For drying food, you can construct a [drying rack](Drying-Rack), if you have poles and sinew. 
