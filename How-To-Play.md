@@ -10,4 +10,4 @@ Priorities are somewhat changed compared to TFC.
 * Peel the bark once the logs are seasoned for a much better yield. It will be used for crafting later. 
 * Hunting using [traps](Trapping-Pit) is possible, if you have the poles, sticks, straw and patience. Having some bait helps.
 * For cooking food, new [firepit](Firepit) accepts seasoned [firewood](Firewood) or [sticks](Stick-Bundle) as fuel.
-* For drying food, you can construct a [drying rack](Drying-Rack), if you have poles and sinew. 
+* For drying meat, you can construct a [drying rack](Drying-Rack), if you have poles and sinew. 
