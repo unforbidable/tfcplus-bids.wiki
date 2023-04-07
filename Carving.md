@@ -40,7 +40,7 @@ There are currently 3 carving modes:
 
 Current carving mode can be changed by pressing 'N' (key binding can be confugured), also during the carving of a single block.
 
-The selected carving mode is shown in the GUI just right of the tool bar, but only during carving - while looking at an unlocked carving block.
+The selected carving mode is shown in the GUI just right of the tool bar, but only during carving - while looking at an unlocked carving block and holding an [Adze](Adze).
 
 ### Notes
 
