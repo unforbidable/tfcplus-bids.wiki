@@ -4,7 +4,7 @@ A quarry is a multiblock structure the allows harvesting blocks using the method
 
 ### Instructions
 
-The quarrying process requires a [Drill](Drill) and several **sticks to be used as wedges on your hot bar**. The material of the drill determines which types of stone can be quarried.
+The quarrying process requires a [Drill](Drill) and several [Plug and Feather](Plug-and-Feather) to be used as wedges on your hot bar. The material of the drill determines which types of stone can be quarried.
 
 |Stone Group|Stone Types|Minimum Drill Material|
 |:---|:---|:---|
@@ -42,4 +42,3 @@ Wedges can be removed from an unfinished quarry by breaking, preferably with an 
 ### Future Features
 
 * It will be possible to quarry ice using a similar process
-* [Plug and Feathers](Plug-and-Feather) will be used as wedges instead of sticks
