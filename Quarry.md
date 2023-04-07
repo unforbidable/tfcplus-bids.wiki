@@ -21,7 +21,7 @@ The image bellow shows one block with three exposed sides with green numbers tha
 
 ![ExposedSides](https://user-images.githubusercontent.com/14938119/179403665-d4787471-b98c-48eb-b809-39363047b417.png)
 
-Use the [Drill](Drill) as many times as is necessary on each of those 3 sides. Sticks get automatically consumed and inserted into the drilled holes as wedges.
+Use the [Drill](Drill) as many times as is necessary on each of those 3 sides. [Plug and Feather](Plug-and-Feather) get automatically consumed and inserted into the drilled holes as wedges.
 
 The number of wedges needed on one side of the block depends on the number of raw stone blocks that touch the edges of the given side and it is usually 4 or 8 per side. If a side needs more wedges than 8, it means that the block has less than 3 connected sides exposed to air. This means that other blocks need to be quarried away first to make way for this block. 
 
