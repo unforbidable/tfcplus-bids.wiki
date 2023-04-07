@@ -27,7 +27,7 @@ The number of wedges needed on one side of the block depends on the number of ra
 
 Edges of a side that touch a dirt block or another non-raw stone block, don't require wedges. If more than 3 sides of the quarried blocks are exposed to air, only any 3 of those that are connected require wedges. Drilling and adding wedges to more than 3 sides is allowed, but not necessary.
 
-Finally, when all the wedges are in place, mine the block with a hammer until it drops the quarried stone block. The wedges will be dropped as sticks as well, but some might break in the process. If only the wedges break off and the quarried stone block stays in place, it means there wasn't a sufficient amount of wedges.
+Finally, when all the wedges are in place, mine the block with a hammer until it drops the quarried stone block. The wedges will be dropped as [Plug and Feather](Plug-and-Feather) as well, but some might break in the process. If only the wedges break off and the quarried stone block stays in place, it means there wasn't a sufficient amount of wedges.
 
 The image bellow shows a complete quarry, ready to be mined with a hammer.
 
