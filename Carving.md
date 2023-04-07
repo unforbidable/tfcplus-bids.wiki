@@ -29,7 +29,18 @@ The table bellow shows blocks than can be carved, and the amount of material dro
 |Stacked Logs|4 logs|||
 |Vertical Thick Log||Top side must be exposed|[Chopping Block](Chopping-Block)|
 
-The smallest piece that can be carved is 1/4 of the block's size, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes. There are no carving modes currently.
+The smallest piece that can be carved is 1/4 of the block's size, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes.
+
+### Carving modes
+
+There are currently 3 carving modes:
+* Single bit
+* Corner (2x2x2)
+* Side (4x4x1)
+
+Current carving mode can be changed by pressing 'N' (key binding can be confugured), also during the carving of a single block.
+
+The selected carving mode is shown in the GUI just right of the tool bar, but only during carving - while looking at an unlocked carving block.
 
 ### Notes
 
