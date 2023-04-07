@@ -4,9 +4,11 @@ A log wall is a building block made from [Peeled Logs](Peeled-Log) allowing the 
 
 ### Recipe
 
-Combine 2 [Peeled Logs](Peeled-Log) and an [Adze](Adze) in your crafting grid to create a Log Wall block.
+Combine 2 seasoned [Peeled Logs](Peeled-Log) and an [Adze](Adze) in your crafting grid to create a Log Wall block.
 
 ![LogWall](https://user-images.githubusercontent.com/14938119/181723206-6b4a6c63-02a3-4425-a778-b012f6f90952.png)
+
+Log Walls can also be crafted from seasoned logs that haven't been peeled, thus skipping the peeling step. In this case no bark is retrieved, and [Adze](Adze) takes some additional damage for peeling the logs. Also keep in mind that seasoning peeled logs is faster.
 
 Log Walls can be crafted from any type of wood except Palm and Bamboo.
 
