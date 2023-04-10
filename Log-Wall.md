@@ -8,7 +8,7 @@ Combine 2 seasoned [Peeled Logs](Peeled-Log) and an [Adze](Adze) in your craftin
 
 ![LogWall](https://user-images.githubusercontent.com/14938119/181723206-6b4a6c63-02a3-4425-a778-b012f6f90952.png)
 
-Log Walls can also be crafted from seasoned logs that haven't been peeled, thus skipping the peeling step. In this case no bark is retrieved, and [Adze](Adze) takes some additional damage to account for the peeling of the logs. Also, keep in mind that seasoning of logs is faster if they are peeled.
+Log Walls can also be crafted from seasoned logs and split logs that haven't been peeled. In this case the process of peeling is done automatically so [Adze](Adze) takes some additional damage and no bark is retrieved. Also, keep in mind that the seasoning of logs is faster if they are peeled in advance.
 
 Log Walls can be crafted from any type of wood except Palm, Bamboo and Joshua.
 
@@ -39,4 +39,4 @@ When attaching a log wall block to the side of another block while sneaking, a w
 
 ### Future Features
 
-* Log Walls from Bamboo and Palm will be available made from normal logs.
+* Log Walls from Bamboo, Palm and Yoshua tree will be available without peeling and seasoning.
