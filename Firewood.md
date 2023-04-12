@@ -36,10 +36,9 @@ Up to 8 pieces of Seasoned Firewood will be added at one time when a pit kiln is
 
 * Firewood cannot be stored in a chest and needs to be placed in a [Wood Pile](Wood-Pile) for storage.
 
+* Seasoned Firewood can be used to make Pile](Wood-Pile#charcoal). The harder the wood type, the greater charcoal yield.
+
 ### Known Issues
 
 * Partial seasoning progress is transferred from logs to the Firewood only when the Firewood is crafted one at a time, by dragging the Firewood item from the output slot. Shift clicking the output slot will cause any seasoning progress on the original item to be lost. Splitting and peeling logs on a [Chopping Block](Chopping-Block) does not suffer this issue.
 
-### Future Features
-
-* Seasoned Firewood will be used to make charcoal. The harder the wood type, the greater charcoal yield.
