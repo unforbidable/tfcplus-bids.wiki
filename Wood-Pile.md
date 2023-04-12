@@ -38,9 +38,9 @@ The default seasoning duration is 5 days, but depending on the type of wood, and
 
 The process of making charcoal is similar to making charcoal using classic TFC log piles, however only wood piles containing nothing but seasoned [Firewood](Firewood) will be converted to charcoal. Wood piles containing other items will be ignored.
 
-[Firewood](Firewood) from better quality wood types will produce more charcoal. For example [Firewood](Firewood) made from Pine or Spruce produces 6 pieces on average. [Firewood](Firewood) from Oak or Mapple often produces 8 pieces.
+[Firewood](Firewood) from better quality wood types produces more charcoal.
 
-Pitch isn't currently being collected with hoppers.
+Pitch isn't currently being collected into hoppers.
 
 ### Notes
 
@@ -52,5 +52,5 @@ Pitch isn't currently being collected with hoppers.
 
 ### Future Features
 
-* It will be possible to make charcoal from Wood Pile containing [Seasoned Firewood](Firewood).
+* It will be possible to use a Wood Pile containing [Seasoned Firewood](Firewood) to heat up a beehive kiln.
 * Felled trees will spawn in the world that would produce Seasoned Logs when harvested.
