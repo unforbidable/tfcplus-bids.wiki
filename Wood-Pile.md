@@ -34,6 +34,12 @@ The default seasoning duration is 5 days, but depending on the type of wood, and
 |[Peeled Logs](Peeled-Log)|4.5 days|
 |[Firewood](Firewood)|4 days|
 
+### Charcoal
+
+Making charcoal is similar to making charcoal in a classic TFC log pile, however only wood piles containing nothing but seasoned [Firewood](Firewood) will be converted to charcoal. Other wood piles will be ignored.
+
+Pitch isn't currently being collected with hoppers.
+
 ### Notes
 
 * A wood pile can accept items by other mods and can also season them if desired, via the API.
