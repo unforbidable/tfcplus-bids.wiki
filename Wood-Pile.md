@@ -48,11 +48,11 @@ Pitch isn't currently being collected into hoppers.
 
 * A wood pile can accept items by other mods and can also season them if desired, via the API.
 * By default odd rows are rotated similar to TFC log pile but this can be disabled in the options.
-* Chopped logs take advantage of Log Wall textures and render differently than that do in a TFC log pile.
+* Chopped logs take advantage of Log Wall textures and render differently than they do in a TFC log pile.
 * Wood Pile can be oriented in all 4 horizontal directions.
 * TFC log pile and unseasoned TFC logs are still required to run a beehive kiln.
 
 ### Future Features
 
-* It will be possible to use a Wood Pile containing [Seasoned Firewood](Firewood) to heat up a beehive kiln.
+* It will be possible to use a Wood Pile containing [Seasoned Firewood](Firewood) to run a beehive kiln.
 * Felled trees will spawn in the world that would produce Seasoned Logs when harvested.
