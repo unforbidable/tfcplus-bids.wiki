@@ -8,7 +8,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 
 [Getting Started](How-To-Play)
 
-[Achievements](Achievements)
+[Achievements](Achievements) (Planned)
 
 ### Features
 * [Clay and Fireclay Crucible](Crucible)
