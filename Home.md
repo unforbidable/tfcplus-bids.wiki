@@ -7,6 +7,7 @@ Any addition is designed in a way that fits into the world of TFC, and especiall
 As such you won't find huge conceptual changes here, or anything that upsets the progression and balance... much. To the contrary, many features simply add things to do in the lower tech levels, perhaps even lessening the urge to progress, although with limited scope and function, so that the reasons to progress are not entirely removed.
 
 [Getting Started](How-To-Play)
+
 [Achievements](Achievements)
 
 ### Features
