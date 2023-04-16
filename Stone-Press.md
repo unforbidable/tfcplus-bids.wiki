@@ -29,5 +29,6 @@ The Stone Press can only make juices from the following fruits and berries:
 * All berries
 
 Some fruits can be pressed after they have been crushed using a [Saddle Quern](Saddle-Quern).
-* [Olive Paste](Olive-Paste)
+* Crushed Apple
+* Crushed Olive
 
