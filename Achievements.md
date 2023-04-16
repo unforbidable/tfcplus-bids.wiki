@@ -4,4 +4,4 @@
 
 `Time To Carve` - acquire [Adze](Adze)  
 &nbsp;&nbsp; ↳ `The Old Grind` - acquire [Handstone](Saddle-Quern#Handstone)  
-&nbsp;&nbsp; ↳ `The Old Press` - acquire [Pressing Stone](Saddle-Quern#Pressing Stone)  
+&nbsp;&nbsp; ↳ `The Old Press` - acquire [Pressing Stone](Saddle-Quern#Pressing-Stone)  
