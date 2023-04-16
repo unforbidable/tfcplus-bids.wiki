@@ -6,9 +6,9 @@ A saddle quern is an early game alternative to a TFC quern for grinding and crus
 
 A saddle quern consists of a saddle quern base that is placed on the ground, and handstone that is placed on top.
 
-Right click a Saddle Quern base while holding a handstone to place it. Right click the handstone with an empty hand while **sneaking** to retrieve it.
+Right click a Saddle Quern Base while holding a Handstone to place it. Right click the handstone with an empty hand while **sneaking** to retrieve it.
 
-You can acquire a saddle quern base and a grinding stone by carving [Rough Stone](Rough-Stone) using an [Adze](Adze).
+You can acquire a Saddle Guern Base and a Handstone by carving [Rough Stone](Rough-Stone) using an [Adze](Adze).
 
 ![SaddleQuernRecipe](https://user-images.githubusercontent.com/14938119/188455827-5226903b-9966-4c88-9f70-aa26814df0ed.png)
 
