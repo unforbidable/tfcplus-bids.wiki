@@ -10,7 +10,7 @@ Combine a Rough Stone block with an [Adze](Adze) in the crafting grid to make 4 
 
 ![LooseRoughStoneBricks](https://user-images.githubusercontent.com/14938119/180669044-b42f51d3-2d27-4e79-bfab-5d456708ac0e.png)
 
-Combine 4 Loose Rough Stone Bricks to make two Rough Stone Brick blocks.
+Combine 4 Loose Rough Stone Bricks to make 2 Rough Stone Brick blocks.
 
 ![RoughStoneBricks](https://user-images.githubusercontent.com/14938119/180669062-7d0446f9-9879-4e83-a396-3eb2fcf243c7.png)
 
