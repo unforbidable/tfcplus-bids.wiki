@@ -16,7 +16,7 @@ Doing so starts the pressing operation. Right click the part of the lever where 
 
 Similarly, the rope that binds the Weigh Stone can be retrieved when it is on the ground.
 
-You can acquire a Pressing Stone and a Weight Stone by carving [Rough Stone](Rough-Stone) using an [Adze](Adze).
+You can acquire a Pressing Stone and a Weight Stone by [Carving](Carving) [Rough Stone](Rough-Stone) using an [Adze](Adze).
 
 The space right in front of the Stone Press should be occupied by a large vessel, into which the liquid output will be collected.
 
