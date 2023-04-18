@@ -24,6 +24,10 @@ You can acquire a Pressing Stone and a Weight Stone by [Carving](Carving) a [Rou
 
 The space right in front of the Stone Press should be occupied by a large vessel, into which the liquid output will be collected.
 
+A complete Stone Press should look a lot like this.
+
+![StonePressComplete](https://user-images.githubusercontent.com/14938119/232858230-738a14d3-3770-43fd-91eb-06af7abd63c2.png)
+
 ### Usage
 
 Right click the Saddle Quern when holding an item you want to press to place it into the input slot. More then one item can be placed at a time as long as the items are the same type, and can form a stack, up to a full stack.
