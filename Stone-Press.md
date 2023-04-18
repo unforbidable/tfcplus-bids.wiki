@@ -39,7 +39,7 @@ The Stone Press can make juices from the following fruits and berries:
 * Grapes 
 * Many other soft fruits
 
-Some harder fruits can be pressed after they have been crushed using a [Saddle Quern](Saddle-Quern):
+Some harder fruits can be pressed only after they have been crushed using a [Saddle Quern](Saddle-Quern):
 * Crushed apple
 * Crushed olive
 
