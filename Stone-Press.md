@@ -2,7 +2,7 @@
 
 **_Please note that this is a potential future feature._**
 
-Stone Press is the early game press that can turn some soft or crushed fruits and berries into juices, using leverage and weight.
+Stone Press is the early game press that can turn some soft or crushed fruits and berries into juices and oils, using leverage and weight.
 
 ### Construction
 
@@ -10,9 +10,9 @@ Stone Press uses the [Saddle Quern](Saddle-Quern) base stone for the base and a 
 
 Place a solid block behind the base and a [Rough Stone Brick Wall](Rough-Stone) block on top and then right click the top of the Peressing Stone when holding at least four [Seasoned](Wood-Pile) [Peeled Logs](Peeled-Logs) forming the lever. At last, the Weigh Stone needs to be placed under the free hanging end of the lever. 
 
-Two ropes are needed to operate the Stone Press. Click the Weight Stone when holding a rope to neatly bind it. Then click the lever above the Weight Stone to attach the tied Weight Stone to the lever.
+Two ropes are needed to make the Stone Press operational. Click the Weight Stone when holding a rope to neatly bind it. Then click the lever above the Weight Stone to attach the tied Weight Stone to the lever.
 
-Doing so starts the pressing operation. Right click the part of the lever where the Weight Stone is attached with an empty hand to detach the Weight Stone and retrieve the ripe, which stops the pressing operation. 
+Doing so starts the pressing operation. Right click the part of the lever where the Weight Stone is attached with an empty hand to detach the Weight Stone and retrieve the rope, which stops the pressing operation. 
 
 Similarly, the rope that binds the Weigh Stone can be retrieved when it is on the ground.
 
@@ -28,11 +28,14 @@ The item that is being pressed will show up behind the Pressing Stone. Right cli
 
 Input item can only be added or removed when the Stone Press is idle, i.e. only when the Weight Stone is detached from the lever.
 
-The Stone Press can only make juices from the following fruits and berries:
+The Stone Press can make juices from the following fruits and berries:
 * Berries
-* Grapes and most other soft fruits
+* Grapes 
+* Many other soft fruits
 
 Some harder fruits can be pressed after they have been crushed using a [Saddle Quern](Saddle-Quern):
 * Crushed apple
 * Crushed olive
 
+### Notes
+* The Stone Press will accept food stuffs that have been cooked, but not if they have been processed in other ways (such as brinned or pickled).
