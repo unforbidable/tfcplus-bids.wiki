@@ -1,6 +1,6 @@
 ### Description
 
-Stone Press is the early game press that can turn some soft or crushed fruits and berries into juices and oils, using leverage and weight.
+Stone Press is the early game press that can turn some soft or crushed fruits and berries into juices and oils, employing lever and weight.
 
 ### Construction
 
@@ -47,4 +47,4 @@ Some harder fruits can be pressed after they have been crushed using a [Saddle Q
 * Compared to the classic TFC hopper press, the Stone Press is 80% as efficient, which means more input is consumed to produce 1 unit of liquid. The efficiency can be changed in the configuration.
 * The Stone Press operates at half the speed of the classic TFC hopper press.
 * The Stone Press will accept food stuffs that have been cooked, but not if they have been processed in other ways (such as brined or pickled).
-* In the real world, a stone press with such apparent proportions would enjoy roughly a 6:1 mechanical advantage.
+* In the real world, a stone press with such design and apparent proportions is considered a class 2 lever and would enjoy roughly a 6:1 mechanical advantage.
