@@ -8,7 +8,7 @@ A saddle quern consists of a saddle quern base that is placed on the ground, and
 
 Right click a Saddle Quern Base while holding a Handstone to place it. Right click the handstone with an empty hand while **sneaking** to retrieve it.
 
-You can acquire a Saddle Guern Base and a Handstone by carving [Rough Stone](Rough-Stone) using an [Adze](Adze).
+You can acquire a Saddle Guern Base and a Handstone by [Carving](Carving) a [Rough Stone](Rough-Stone) block using an [Adze](Adze).
 
 ![SaddleQuernRecipe](https://user-images.githubusercontent.com/14938119/188455827-5226903b-9966-4c88-9f70-aa26814df0ed.png)
 
