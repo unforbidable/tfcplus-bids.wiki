@@ -23,7 +23,8 @@ Devices -
 [Drying Rack](Drying-Rack),
 [Chopping Block](Chopping-Block),
 [Trapping Pit](Trapping-Pit),
-[Saddle Quern](Saddle-Quern)
+[Saddle Quern](Saddle-Quern),
+[Stone Press](Stone-Press)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
