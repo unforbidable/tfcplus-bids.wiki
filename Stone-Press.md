@@ -4,7 +4,7 @@ Stone Press is the early game press that can turn some soft or crushed fruits an
 
 ### Construction
 
-Stone Press uses the [Saddle Quern](Saddle-Quern) base stone for the base and a Pressing Stone instead of a handstone.
+Stone Press uses the [Saddle Quern](Saddle-Quern) with a Pressing Stone instead of a Handstone.
 
 Place a solid block behind the base and a [Rough Stone Brick Wall](Rough-Stone) block on top and then right click the top of the Pressing Stone when holding at least four [Seasoned](Wood-Pile) [Peeled Logs](Peeled-Logs) forming the lever. At last, the Weigh Stone needs to be placed under the free hanging end of the lever. 
 
