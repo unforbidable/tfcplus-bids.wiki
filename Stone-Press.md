@@ -2,15 +2,19 @@
 
 **_Please note that this is a potential future feature._**
 
-Stone Press is the early game press that can turn some soft or crushed fruits and berries into juices, using lever and weight.
+Stone Press is the early game press that can turn some soft or crushed fruits and berries into juices, using leverage and weight.
 
 ### Construction
 
 Stone Press uses the [Saddle Quern](Saddle-Quern) base stone for the base and a Pressing Stone instead of a handstone.
 
-Place a solid block behind the base and then place four [Seasoned](Wood-Pile) [Peeled Logs](Peeled-Logs) on top of the Pressing Stone, forming the lever. The lever is anchored in a solid rock or wall block directly behind the Stone Press, and extends two blocks in front of the Stone Press, hanging freely in the air.
+Place a solid block behind the base and a [Rough Stone Brick Wall](Rough-Stone) block on top and then right click the top of the Peressing Stone when holding at least four [Seasoned](Wood-Pile) [Peeled Logs](Peeled-Logs) forming the lever. At last, place a weigh Stone needs to be placed under the free hanging end of the lever. 
 
-Weigh Stone needs to be attached to the free end of the lever using a rope. Doing so starts the pressing operation. Removing the weight stone stops the pressing operation. 
+Two ropes are needed to operate the Stone Press. Click the Weight Stone when holding a rope to neatly bind it. Then click the lever above the Weight Stone to attach the tied Weight Stone to the lever.
+
+Doing so starts the pressing operation. Right click the part of the lever where the Weight Stone is attached with an empty hand to detach the Weight Stone and retrieve the ripe, which stops the pressing operation. 
+
+Similarly, the rope that binds the Weigh Stone can be retrieved when it is on the ground.
 
 You can acquire a Pressing Stone and a Weight Stone by carving [Rough Stone](Rough-Stone) using an [Adze](Adze).
 
