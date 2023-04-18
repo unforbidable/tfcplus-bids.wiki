@@ -31,3 +31,4 @@ Saddle Quern can be used to crush olives and apples to be later pressed to extra
 ### Notes
 
 * Although the animation cycle and sound matches the rotary TFC Quern, the Saddle Quern processes input four times slower.
+* The Saddle Quern will accept food stuffs that have been cooked, but not if they have been processed in other ways (such as brined or pickled).
