@@ -1,7 +1,5 @@
 ### Description
 
-**_Please note that this is a potential future feature._**
-
 Stone Press is the early game press that can turn some soft or crushed fruits and berries into juices and oils, using leverage and weight.
 
 ### Construction
