@@ -18,6 +18,10 @@ Similarly, the rope that binds the Weigh Stone can be retrieved when it is on th
 
 You can acquire a Pressing Stone and a Weight Stone by [Carving](Carving) a [Rough Stone](Rough-Stone) block using an [Adze](Adze).
 
+![PressingStone](https://user-images.githubusercontent.com/14938119/232849970-9f4955b2-c545-4862-a242-88f38c7abd0c.png)
+
+![StonePressWeight](https://user-images.githubusercontent.com/14938119/232849896-5a254202-cb94-4e2c-8f62-701c7dc0e8a1.png)
+
 The space right in front of the Stone Press should be occupied by a large vessel, into which the liquid output will be collected.
 
 ### Usage
