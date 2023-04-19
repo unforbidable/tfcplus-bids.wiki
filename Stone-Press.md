@@ -20,7 +20,7 @@ You can acquire a Pressing Stone and a Weight Stone by [Carving](Carving) a [Rou
 
 ![StonePressWeight](https://user-images.githubusercontent.com/14938119/232849896-5a254202-cb94-4e2c-8f62-701c7dc0e8a1.png)
 
-The space right in front of the Stone Press should be occupied by a large vessel, into which the liquid output will be collected.
+The space right in front of the Stone Press should be occupied by a large vessel, into which the liquid output will be collected. The process will pause if the vessel fills up or when it is removed.
 
 A complete Stone Press during operation should look a lot like this.
 
