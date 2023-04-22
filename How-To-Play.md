@@ -11,3 +11,9 @@ Priorities are somewhat changed compared to TFC.
 * Hunting using [traps](Trapping-Pit) is possible, if you have the poles, sticks, straw and patience. Having some bait helps.
 * For cooking food, new [firepit](Firepit) accepts seasoned [firewood](Firewood) or [sticks](Stick-Bundle) as fuel.
 * For drying meat, you can construct a [drying rack](Drying-Rack), if you have poles and sinew. 
+
+### Pernament base
+You can build a proper house before making metal tools, from materials besides wattle-and-doub.
+* [Log Cabin](Log-Walls) can be built from seasoned logs. It takes some time for logs to season and many logs will be required so start with a smaller one.
+* Rough Stone buildings can be build from [quarried](Quarry) stone, but it takes even more time and resources.
+
