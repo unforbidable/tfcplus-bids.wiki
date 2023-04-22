@@ -2,6 +2,10 @@
 
 Information here-in assumes you want the most of this mod and so you have enabled certain optional features such as the [firepit](Firepit) replacement (`replaceFirepitTFC`). Pottery kiln still accepts freshly felled logs, but you insist on using seasoned [firewood](Firewood). The use of [trapping pit](Trapping-Pit) is encouraged for hunting. The use of [clay crucible](Crucible) is encouraged over smelting ores in a pottery kiln.
 
+### Your world
+If you don't mind trying a few seeds, some will be more suitable depending on what you want to do.
+* If you plan to hang in the stone age find a stone type that you can [quarry](Quarry) without metal tools to settle in.
+
 ### First things
 Priorities are somewhat changed compared to TFC.
 * Your first day would be well spent finding a suitable starting base. A cave or thatch roof lean-to.
@@ -14,6 +18,6 @@ Priorities are somewhat changed compared to TFC.
 
 ### Pernament base
 You can build a proper house before making metal tools, from materials besides wattle-and-doub.
-* [Log Cabin](Log-Walls) can be built from seasoned logs. It takes some time for logs to season and many logs will be required so start with a smaller one.
+* [Log cabin](Log-Walls) can be built from seasoned logs. It takes some time for logs to season and many logs will be required so start with a smaller one.
 * Rough Stone buildings can be build from [quarried](Quarry) stone, but it takes even more time and resources.
 
