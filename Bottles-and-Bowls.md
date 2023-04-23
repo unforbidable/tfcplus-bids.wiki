@@ -4,7 +4,7 @@ More options for transferring liquids between containers using bottles and bowls
 
 ### Usage
 
-Bowls can contain 250mb and bottles can contain 1000mb of liquid. Some liquids can be filled up partially.
+Bowls can contain 250mb and bottles can contain 1000mb of specific liquid. Some liquids, usually those that are consumed in parts, are able to partially fill up bottles.
 
 New items include:
 * Bowl of Olive Oil
