@@ -1,6 +1,6 @@
 ### Description
 
-More options to put liquids into bottles and bowls, which allows mixing fluids outside the barrel.
+More options to put liquids into bottles and bowls, which complement those that already exist in TFC+ and allow mixing fluids without a barrel.
 
 ### Usage
 
