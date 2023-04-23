@@ -13,7 +13,7 @@ The quarrying process requires a [Drill](Drill) and several [Plug and Feather](P
 |Igneous Intrusive|Diorite, Gabbro, Granite|Bronze|
 |Igneous Extrusive|Andesite, Basalt, Dacite, Rhyolite|Bronze|
 
-Quarrying raw stone produces [Rough Stone](Rough-Stone) blocks.
+Quarrying raw stone yields [Rough Stone](Rough-Stone) blocks.
 
 To successfully quarry a raw stone block, the block needs to be exposed to air at least on 3 sides that share one corner.
 
