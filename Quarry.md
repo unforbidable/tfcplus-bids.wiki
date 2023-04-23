@@ -10,8 +10,8 @@ The quarrying process requires a [Drill](Drill) and several [Plug and Feather](P
 |:---|:---|:---|
 |Sedimentary|Chalk, Chert, Claystone, Sandstone, Dolomite, Limestone, Rock Salt, Shale|Stone|
 |Metamorphic|Gneiss, Marble, Phyllite, Quartzite, Schist and Slate|Bronze|
-|Igneous Intrusive|Diorite, Gabbro, Granite|Steel|
-|Igneous Extrusive|Andesite, Basalt, Dacite, Rhyolite|Steel|
+|Igneous Intrusive|Diorite, Gabbro, Granite|Bronze|
+|Igneous Extrusive|Andesite, Basalt, Dacite, Rhyolite|Bronze|
 
 Quarrying raw stone produces [Rough Stone](Rough-Stone) blocks.
 
