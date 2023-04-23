@@ -9,21 +9,31 @@ Bowls can contain 250mb and bottles can contain 1000mb of liquid. Some liquids c
 New items include:
 * Bowl of Olive Oil
 * Bowl of Vinegar
-* Bottle of Olive Oil (partial)
-* Bottle of Vinegar (partial)
-* Bottle of Brine (partial)
+* Bottle of Olive Oil (partial, 25mb)
+* Bottle of Vinegar (partial, 25mb)
+* Bottle of Brine (partial, 25mb)
 * Bottle of Salt Water
 * Bottle of Milk + Vinegar Mix
-* Bottle of Honey (partial)
+* Bottle of Honey (partial, 250mb)
 * Bottle of Honey Water
 
 ### Mixing
 
+Combine Salt with a Bottle of Fresh Water and an empty glass bottle to make a bottle of Salt Water.
+
+![SaltWater](https://user-images.githubusercontent.com/14938119/233856534-3a8d2ab4-43ba-4699-80e9-b9d4ad83a568.png)
+
 Combine a Bowl of Vinegar with a Bottle of Salt Water and an empty glass bottle to make a bottle of Brine.
+
+![Brine](https://user-images.githubusercontent.com/14938119/233856545-21c0ffab-645c-494a-9867-92b64afec6dd.png)
 
 Combine a Bowl of Vinegar with a Bottle of Milk and an empty glass bottle to make a Bottle of Milk + Vinegar Mix.
 
+![MilkVinegar](https://user-images.githubusercontent.com/14938119/233856563-0a9aea82-bce9-4a2c-b030-1167132ee20f.png)
+
 Combine a Bowl of Honey with a Bowl of Water and an empty glass bottle to make a Bottle of Honey Water.
+
+![HoneyWater](https://user-images.githubusercontent.com/14938119/233856584-69e42695-6bfb-478c-85b6-474fc45374bd.png)
 
 ### Notes
 
