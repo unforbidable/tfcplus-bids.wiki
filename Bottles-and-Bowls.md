@@ -35,6 +35,8 @@ Combine a Bowl of Honey with a Bowl of Water and an empty glass bottle to make a
 
 ![HoneyWater](https://user-images.githubusercontent.com/14938119/233856584-69e42695-6bfb-478c-85b6-474fc45374bd.png)
 
+The ratios of consumed materials when mixing fluids in the crafting grid is different compared to mixing fluids in barrels in that that somewhat more honey or vinegar is consumed. This follows the difference in implementation and is not intended, but perhaps it may seem more true.
+
 ### Notes
 
 * Annoyingly a Bottle of Honey cannot be consumed.
