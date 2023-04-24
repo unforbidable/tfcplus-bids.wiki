@@ -9,12 +9,12 @@ Bowls can contain 250mb and bottles can contain 1000mb of specific liquid. Some 
 New items include:
 * Bowl of Olive Oil
 * Bowl of Vinegar
-* Bottle of Olive Oil (partial, 25mb)
-* Bottle of Vinegar (partial, 25mb)
-* Bottle of Brine (partial, 25mb)
+* Bottle of Olive Oil (partial)
+* Bottle of Vinegar (partial)
+* Bottle of Brine (partial)
 * Bottle of Salt Water
 * Bottle of Milk + Vinegar Mix
-* Bottle of Honey (partial, 250mb)
+* Bottle of Honey (partial)
 * Bottle of Honey Water
 
 ### Mixing
