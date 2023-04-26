@@ -16,6 +16,12 @@ New items include:
 * Bottle of Milk + Vinegar Mix
 * Bottle of Honey (partial)
 * Bottle of Honey Water
+* Bucket of Brine
+* Bucket of Salt Water
+* Bucket of Milk + Vinegar Mix
+* Bucket of Honey Water
+
+Both ceramic and non-ceramic bowls can be used, and both ceramic and wooden bucket.
 
 ### Mixing
 
