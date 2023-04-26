@@ -25,11 +25,11 @@ Both ceramic and non-ceramic bowls can be used, and both ceramic and wooden buck
 
 ### Mixing
 
-Combine Salt with a Bottle of Fresh Water and an empty glass bottle to make a bottle of Salt Water.
+Combine Salt with a Bottle of Fresh Water and an empty glass bottle to make a Bottle of Salt Water.
 
 ![SaltWater](https://user-images.githubusercontent.com/14938119/233856534-3a8d2ab4-43ba-4699-80e9-b9d4ad83a568.png)
 
-Combine a Bowl of Vinegar with a Bottle of Salt Water and an empty glass bottle to make a bottle of Brine.
+Combine a Bowl of Vinegar with a Bottle of Salt Water and an empty glass bottle to make a Bottle of Brine.
 
 ![Brine](https://user-images.githubusercontent.com/14938119/233856545-21c0ffab-645c-494a-9867-92b64afec6dd.png)
 
