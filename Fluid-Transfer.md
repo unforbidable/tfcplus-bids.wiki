@@ -40,7 +40,7 @@ Combine a Bowl of Honey with a Bottle of Water and an empty glass bottle to make
 
 ![HoneyWater](https://user-images.githubusercontent.com/14938119/233856584-69e42695-6bfb-478c-85b6-474fc45374bd.png)
 
-A bottles can be substituted with buckets in the recipes above.
+Bottles can be substituted with wooden or ceramic buckets in the recipes above.
 
 The ratios of consumed materials when mixing fluids in the crafting grid is different compared to mixing fluids in barrels in that that somewhat more honey or vinegar is consumed. This follows the difference in implementation and is not intended. Perhaps it will seem closer to actual cost, and getting a barrel will mean the more of an upgrade.
 
