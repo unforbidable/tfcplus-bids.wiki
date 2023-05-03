@@ -1,10 +1,10 @@
 ### Description
 
-More options for transferring liquids between containers using bottles and bowls, which complement those that already exist in TFC+ and also allow mixing fluids without a barrel.
+More options for transferring liquids between containers using bottles, buckets and bowls, which complement those that already exist in TFC+ and also allow mixing fluids without a barrel.
 
 ### Usage
 
-Bowls can contain 250mb and bottles can contain 1000mb of specific liquid. Some liquids, usually those that are consumed in parts, are able to partially fill up bottles.
+Bowls can contain 250mb and glass bottles and buckets can contain 1000mb of specific liquid. Some liquids, usually those that are consumed in parts, are able to partially fill up glass bottles.
 
 New items include:
 * Bowl of Olive Oil
@@ -37,9 +37,11 @@ Combine a Bowl of Vinegar with a Bottle of Milk and an empty glass bottle to mak
 
 ![MilkVinegar](https://user-images.githubusercontent.com/14938119/233856563-0a9aea82-bce9-4a2c-b030-1167132ee20f.png)
 
-Combine a Bowl of Honey with a Bowl of Water and an empty glass bottle to make a Bottle of Honey Water.
+Combine a Bowl of Honey with a Bottle of Water and an empty glass bottle to make a Bottle of Honey Water.
 
 ![HoneyWater](https://user-images.githubusercontent.com/14938119/233856584-69e42695-6bfb-478c-85b6-474fc45374bd.png)
+
+A bottles can be substituted with buckets in the recipes above.
 
 The ratios of consumed materials when mixing fluids in the crafting grid is different compared to mixing fluids in barrels in that that somewhat more honey or vinegar is consumed. This follows the difference in implementation and is not intended. Perhaps it will seem closer to actual cost, and getting a barrel will mean the more of an upgrade.
 
@@ -49,4 +51,3 @@ The ratios of consumed materials when mixing fluids in the crafting grid is diff
 * Bottle of Milk + Vinegar Mix can be emptied into a vessel or a barrel to make curdled milk and eventually cheese.
 * Bottle of Honey Water can be emptied into  a vessel or a barrel and fermented to make mead.
 * The only reason why an empty bottle is required in a fluid mixing recipe is that an empty bottle is always returned and that cannot be prevented.
-
