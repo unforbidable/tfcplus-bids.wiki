@@ -47,6 +47,6 @@ The ratios of consumed materials when mixing fluids in the crafting grid is diff
 ### Notes
 
 * Annoyingly, a Bottle of Honey cannot be consumed.
-* Bottle of Milk + Vinegar Mix can be emptied into a vessel or a barrel to make curdled milk and eventually cheese.
-* Bottle of Honey Water can be emptied into  a vessel or a barrel and fermented to make mead.
+* Milk + Vinegar Mix can be placed into a vessel or a barrel to make curdled milk and eventually cheese.
+* Honey Water can be placed into a vessel or a barrel and fermented to make mead.
 * The only reason why an empty bottle is required in a fluid mixing recipe is that an empty bottle is always returned and that cannot be prevented.
