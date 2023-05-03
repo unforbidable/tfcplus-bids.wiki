@@ -17,7 +17,6 @@ New items include:
 * Bottle of Honey (partial)
 * Bottle of Honey Water
 * Bucket of Brine
-* Bucket of Salt Water
 * Bucket of Milk + Vinegar Mix
 * Bucket of Honey Water
 
