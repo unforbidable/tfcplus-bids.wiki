@@ -12,7 +12,7 @@ An Oil Lamp that is in your inventory can be filled or emptied by placing it int
 
 An Oil Lamp can be placed on flat surface to become a stationary light source when lit while consuming Olive Oil. 
 
-An Oil Lamp that has be places in the world can be filled up when holding a bowl or a glass bottle of Olive Oil. In case of a bowl there needs to be room for 250 mb of fuel in the Oil Lamp. Glass Bottles can top up Oil Lamps containing any amount of fuel because glass bottles can be partially emptied.
+An Oil Lamp that has be places in the world can be filled up when holding a bowl or a glass bottle of Olive Oil. In case of a bowl there needs to be room for 250 mB of fuel in the Oil Lamp. Glass Bottles can top up Oil Lamps containing any amount of fuel because glass bottles can be partially emptied.
 
 A placed Oil Lamp can be lit by right clicking while holding a candle, or a torch that has been lit, and it can be turned off by right clicking with an empty hand.
 
