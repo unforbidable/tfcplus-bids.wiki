@@ -21,5 +21,5 @@ An lit Oil Lamp can be used to set a torch or a candle alight by right clicking 
 ### Notes
 * A [Stone Press](Stone-Press) can be used to extract olive oil from crushed olives.
 * An Oil Lamp with fuel cannot stack but without fuel it can stack up to 4 items.
-* An Oil Lamp can contain up to 300 mb of fuel.
-* An Oil Lamp can be filled up from a bowl of Olive when it contains 50 mb or less fuel, which is when the wick starts to show up at the bottom of the Oil Lamp.
+* An Oil Lamp can contain up to 300 mB of fuel.
+* An Oil Lamp can be filled up from a bowl of Olive when it contains 50 mB or less fuel, which is when the wick starts to show up at the bottom of the Oil Lamp.
