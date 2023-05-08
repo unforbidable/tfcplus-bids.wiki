@@ -8,9 +8,15 @@ Combine a Bowl of Olive Oil and a thread to craft an Oil Lamp.
 
 ### Usage
 
-An Oil Lamp can be lit when held by right clicking an open fire light source such as a fire pit, a candle, a torch or an Oil Lamp that has been lit. A lit Oil Lamp will give off light when held. Right click the air while holding a lit Oil Lamp to turn it off.
+An empty Oil Lamp that is in your inventory can be filled up by holding it in your hand and right clicking a barrel with Olive Oil. If an Oil Lamp contains any fuel it can be emptied by holding it in your hand and right clicking a barrel with Olive Oil or one that is empty.
 
-An Oil Lamp can be placed on flat surface to become a stationary light source when lit while consuming Olive Oil. A placed Oil Lamp can be lit by right clicking while holding a candle, a torch or an Oil Lamp that has been lit, and it can be turned off by right clicking with an empty hand.
+An Oil Lamp can be placed on flat surface to become a stationary light source when lit while consuming Olive Oil. 
+
+
+
+A placed Oil Lamp can be lit by right clicking while holding a candle, or a torch that has been lit, and it can be turned off by right clicking with an empty hand.
+
+An lit Oil Lamp can be used to set a torch or a candle alight by right clicking it.
 
 ### Notes
-An Oil Lamp consumes Olive Oil when lit only when placed in the world.
+* An Oil Lamp without fuel can be stacked up to 4 items.
