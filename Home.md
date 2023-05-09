@@ -43,10 +43,10 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Porridge](Porridge)
 * [Plug and Feather](Plug-and-Feather)
 * [Stone Press](Stone-Press)
+* [Fluid Mixing](Fluid-Mixing)
+* [Clay Lamp](Clay-Lamp)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
-* [Oil Lantern](Oil-Lantern)
-* [Oil Lamp](Oil-Lamp)
-* [Fluid Mixing](Fluid-Mixing)
+* [Lantern](Oil-Lantern)
