@@ -25,7 +25,7 @@ Devices -
 [Trapping Pit](Trapping-Pit),
 [Saddle Quern](Saddle-Quern),
 [Stone Press](Stone-Press),
-[Oil Lamp](Oil-Lamp)
+[Clay Lamp](Clay-Lamp)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
