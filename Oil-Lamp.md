@@ -4,19 +4,19 @@ Oil lamp is a simple light source block that consumes olive oil when active.
 
 ### Recipe
 
-Combine a Bowl of Olive Oil and a thread to craft an Oil Lamp.
+Combine a Ceramic Bowl and a thread to craft an Oil Lamp.
 
 ### Usage
 
-An Oil Lamp that is in your inventory can be filled or emptied by placing it into a barrel containing Olive Oil.
+An Oil Lamp that is in your inventory can be filled or emptied by placing it into a barrel containing Olive Oil, or simply holding it in your hand and right clicking the barrel.
 
-An Oil Lamp can be placed on flat surface to become a stationary light source when lit while consuming Olive Oil. 
+An Oil Lamp can be placed on flat surface and places where a torch can be placed such as a fence post to become a stationary light source when lit while consuming Olive Oil. 
 
-An Oil Lamp that has be places in the world can be filled up when holding a bowl or a glass bottle of Olive Oil. In case of a bowl there needs to be room for 250 mB of fuel in the Oil Lamp. Glass Bottles can top up Oil Lamps containing any amount of fuel because glass bottles can be partially emptied.
+An Oil Lamp that has be places in the world can be filled up when holding a bowl or a glass bottle of Olive Oil. In case of a bowl there needs to be room for 250 mB of fuel in the Oil Lamp. Glass Bottles can top up Oil Lamps containing any amount of fuel up to 50 mB because glass bottles can be partially emptied.
 
-A placed Oil Lamp can be lit by right clicking while holding a candle, or a torch that has been lit, and it can be turned off by right clicking with an empty hand.
+A placed Oil Lamp can be lit by right clicking while holding a candle, or a torch that has been lit, and it can be turned off by right clicking with an empty hand. An Oil lamp cannot be lit when it's raining unless covered, and it will get doused if it's already lit.
 
-An lit Oil Lamp can be used to set a torch or a candle alight by right clicking it.
+An lit Oil Lamp can be used to set a torch or a candle alight by holding it in your hand and right clicking it.
 
 ### Notes
 * A [Stone Press](Stone-Press) can be used to extract olive oil from crushed olives.
