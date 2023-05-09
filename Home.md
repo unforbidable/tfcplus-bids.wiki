@@ -49,4 +49,4 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 ### Planned features
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
-* [Lantern](Oil-Lantern)
+* [Lantern](Lantern)
