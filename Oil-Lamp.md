@@ -4,7 +4,9 @@ Oil lamp is a simple light source block that consumes olive oil when active.
 
 ### Recipe
 
-Combine a Ceramic Bowl and a thread to craft an Oil Lamp.
+Combine a Ceramic Bowl and a string to craft an Oil Lamp.
+
+![Clay Lamp](https://github.com/unforbidable/tfcplus-bids/assets/14938119/ad160476-c2ff-499d-b8e8-71ade25554c4)
 
 ### Usage
 
