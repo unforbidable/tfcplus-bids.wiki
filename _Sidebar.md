@@ -24,7 +24,8 @@ Devices -
 [Chopping Block](Chopping-Block),
 [Trapping Pit](Trapping-Pit),
 [Saddle Quern](Saddle-Quern),
-[Stone Press](Stone-Press)
+[Stone Press](Stone-Press),
+[Oil Lamp](Oil-Lamp)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
