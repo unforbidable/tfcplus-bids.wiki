@@ -1,6 +1,6 @@
 ### Description
 
-A ceramic mug is a fluid container made out of clay with capacity of 200mb mainly used for drinking.
+A ceramic mug is a fluid container made out of clay with capacity of 200 mB mainly used for drinking.
 
 ### Recipe
 
