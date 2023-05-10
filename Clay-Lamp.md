@@ -16,6 +16,8 @@ A Clay Lamp can be placed on flat surface and places where a torch can be placed
 
 A Clay Lamp that has be places in the world can be filled up when holding a bowl or a glass bottle of Olive Oil. In case of a bowl there needs to be room for 250 mB of fuel in the Oil Lamp. Glass Bottles can top up Clay Lamps containing any amount of fuel up to 50 mB because glass bottles can be partially emptied. Olive Oil can be completely topped up from a held Clay Lamp containing enough Olive Oil.
 
+A Clay Lamp can contain up to 300 mB of Olive Oil.
+
 A placed Clay Lamp can be lit by right clicking while holding a candle, or a torch that has been lit, and it can be turned off by right clicking with an empty hand. An Clay lamp cannot be lit when it's raining unless covered, and it will get doused if it's already lit.
 
 A lit Clay Lamp can be used to set a torch or a candle alight by holding it in your hand and right clicking it.
@@ -24,6 +26,5 @@ By default a lit Clay Lamp consumes 1 mB of Olive Oil every 4 hours and produces
 
 ### Notes
 * A [Stone Press](Stone-Press) can be used to extract olive oil from crushed olives.
-* A Clay Lamp with fuel cannot stack but without fuel it can stack up to 4 items.
-* A Clay Lamp can contain up to 300 mB of fuel.
+* A Clay Lamp containing any fuel cannot stack. Empty Clay Lamps can stack up to 4 items.
 * A Clay Lamp can be filled up from a bowl of Olive when it contains 50 mB or less fuel, which is when the wick starts to show up at the bottom of the Clay Lamp.
