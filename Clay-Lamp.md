@@ -4,7 +4,7 @@ Clay lamp is a simple light source block that consumes olive oil when active.
 
 ### Recipe
 
-Combine a Ceramic Bowl and a string to craft a Clay Lamp.
+Combine a Ceramic Bowl and a string to craft a Clay Lamp. Any of Linen String, Wool String, Cotton String or Silk String is allowed.
 
 ![Clay Lamp](https://github.com/unforbidable/tfcplus-bids/assets/14938119/ad160476-c2ff-499d-b8e8-71ade25554c4)
 
