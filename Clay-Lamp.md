@@ -10,7 +10,7 @@ Combine a Ceramic Bowl and a string to craft a Clay Lamp. Any of Linen String, W
 
 ### Usage
 
-A Clay Lamp that is in your inventory can be filled or emptied by placing it into a barrel containing Olive Oil, or simply holding it in your hand and right clicking the barrel.
+A Clay Lamp that is in your inventory can be filled (and also emptied) by placing it into a barrel containing Olive Oil, or simply holding it in your hand and right clicking the barrel.
 
 A Clay Lamp can be placed on flat surface and places where a torch can be placed such as a fence post to become a stationary light source when lit while consuming Olive Oil. 
 
