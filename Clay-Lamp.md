@@ -20,6 +20,8 @@ A placed Clay Lamp can be lit by right clicking while holding a candle, or a tor
 
 A lit Clay Lamp can be used to set a torch or a candle alight by holding it in your hand and right clicking it.
 
+By default a lit Clay Lamp consumes 1 mB of Olive Oil every 4 hours and produces a light level of 12. Both of these parameters can be configured.
+
 ### Notes
 * A [Stone Press](Stone-Press) can be used to extract olive oil from crushed olives.
 * A Clay Lamp with fuel cannot stack but without fuel it can stack up to 4 items.
