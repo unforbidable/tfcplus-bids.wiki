@@ -50,3 +50,5 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Lantern](Lantern)
+* [Wall Hook](Wall-Hook)
+* [Stick Fence](Stick-Fence)
