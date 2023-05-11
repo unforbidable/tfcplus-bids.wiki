@@ -14,7 +14,7 @@ Right click a Wall Hook while holding an item to place it. Right click a Wall Ho
 
 A wooden Wall Hook can hold a tool, a weapon, an empty bag, a water skin, or a piece of clothing.
 
-Wet clothing will dry off when hung on a Wall Hook that is not exposed to rain.
+Wet clothing will slowly dry off when hung on a Wall Hook that is not exposed to rain.
 
 ### Future features
 
