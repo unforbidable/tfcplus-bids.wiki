@@ -4,14 +4,21 @@ An aquifer is a block that generates below the surface and is able to continuous
 
 ### Generation
 
-Aquifer blocks spawn as pancakes below the surface a couple of blocks below the gravel layers, or equivalent depth in locations without gravel.
+Aquifer blocks generate as flat pancakes below the surface a couple of blocks below the gravel layers, or equivalent depth in locations without gravel.
 
 The size of the deposits ranges from 2 to 16 blocks and mostly depends on the rainfall value.
 
-Gravel, clay, and dirt spawn above and around the aquifer blocks. This provides an additional source of clay and allows access to the aquifer blocks without a pickaxe when the soil layer would be too thin.
+Gravel, clay, and dirt are generated above and around the aquifer blocks. This provides an additional source of clay and allows access to the aquifer blocks without a pickaxe when the soil layer would be too thin.
 
-A few goldenrods spawn above ground as an indication.
+A few goldenrods are generated above ground as an indication.
 
-Aquifer blocks spawn in dry areas and even deserts but they are more rare and smaller.
+Aquifer blocks generate also in dry areas and even deserts but they are more rare and smaller.
 
-Aquifer blocks spawn below surface that is on sealevel up to 15 blocks above see level.
+Aquifer blocks generate below surface that is on sea level up to 15 blocks above see level.
+
+### Usage
+
+Aquifer blocks continuously spawn fresh water blocks when their top side is exposed and when the water block would be surrounded by solid blocks that form a well.
+
+If the Aquifer depost is big enough it may spawn a column of fresh water blocks up to 4 blocks high as long as the sides of the well are crafted blocks such as stone bricks or wood building blocks. If the sides of the well are natural soil blocks, the Aquifer will spawn only one block of fresh water.
+
