@@ -14,7 +14,7 @@ A few goldenrods are generated above ground as an indication.
 
 Aquifer blocks generate also in dry areas and even deserts but they are more rare and smaller.
 
-Aquifer blocks generate below surface that is on sea level up to 15 blocks above see level.
+Aquifer blocks generate below surface that is on sea level up to 15 blocks above see level. This means you may find Aquifer in high plains and even high hills biomes.
 
 ### Usage
 
@@ -22,3 +22,8 @@ Aquifer blocks continuously spawn fresh water blocks when their top side is expo
 
 If the Aquifer depost is big enough it may spawn a column of fresh water blocks up to 4 blocks high as long as the sides of the well are crafted blocks such as stone bricks or wood building blocks. If the sides of the well are natural soil blocks, the Aquifer will spawn only one block of fresh water.
 
+If the well structure is broken the fresh water blocks above will disappear. This means that the spawned fresh water blocks cannot be used as source blocks.
+
+The well above the Aquifer fills up over time and the water blocks taken with buckets or barrels are constantly replenished. 
+
+The speed of refilling depends on the rainfall value, the size of the 
