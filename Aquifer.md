@@ -20,7 +20,7 @@ Aquifer blocks generate below surface that is on sea level up to 15 blocks above
 
 Aquifer blocks continuously spawn fresh water blocks when their top side is exposed and when the water block would be surrounded by solid blocks that form a well.
 
-If the Aquifer depost is big enough it may spawn a column of fresh water blocks up to 4 blocks high as long as the sides of the well are crafted blocks such as stone bricks or wood building blocks. If the sides of the well are natural soil blocks, the Aquifer will spawn only one block of fresh water.
+If the Aquifer depost is big enough it may spawn a column of fresh water blocks up to 4 blocks high as long as the sides of the well are crafted blocks such as stone bricks or wood building blocks. If the sides of the well are natural soil blocks, the Aquifer will spawn only one block of fresh water above.
 
 If the well structure is broken the fresh water blocks above will disappear. This means that it is very hard to use the spawned fresh water blocks as source blocks.
 
@@ -28,5 +28,5 @@ The well above the Aquifer fills up over time and the water blocks taken with bu
 
 ### Notes
 
-* When broken, Aquifer blocks drop as regular gravel block.
+* When broken, an Aquifer block drops as regular gravel block.
 * Aquifer blocks do not fall with gravity but may turn into regular gravel blocks that will when needed.
