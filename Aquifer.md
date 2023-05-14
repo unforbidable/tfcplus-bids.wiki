@@ -4,7 +4,7 @@ An aquifer is a block that generates below the surface and is able to continuous
 
 ### Generation
 
-Aquifer blocks generate in connected clusters 1 block high in the ground a couple of blocks below the gravel layers, or equivalent depth in locations without gravel.
+Aquifer blocks generate in connected clusters 1 block thick in the ground a couple of blocks below the gravel layers, or equivalent depth in locations without gravel.
 
 The size of the deposits ranges from 1 to 16 blocks and depends on rainfall and chance.
 
