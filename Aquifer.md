@@ -25,3 +25,8 @@ If the Aquifer depost is big enough it may spawn a column of fresh water blocks 
 If the well structure is broken the fresh water blocks above will disappear. This means that it is very hard to use the spawned fresh water blocks as source blocks.
 
 The well above the Aquifer fills up over time and the water blocks taken with buckets or barrels are constantly replenished. The speed of refilling depends on rainfall, the current level, the number of Aquifer blocks connected and how many of them are exposed.
+
+### Notes
+
+* When broken, Aquifer blocks drop as regular gravel block.
+* Aquifer blocks do not fall with gravity but may turn into regular gravel blocks that will when needed.
