@@ -4,7 +4,7 @@ An aquifer is a block that generates below the surface and is able to continuous
 
 ### Generation
 
-Aquifer blocks generate in flat patches below the surface a couple of blocks below the gravel layers, or equivalent depth in locations without gravel.
+Aquifer blocks generate in connected clusters 1 block high in the ground a couple of blocks below the gravel layers, or equivalent depth in locations without gravel.
 
 The size of the deposits ranges from 1 to 16 blocks and depends on rainfall and chance.
 
@@ -20,7 +20,7 @@ Aquifer blocks generate below surface that is on sea level up to 15 blocks above
 
 Aquifer blocks continuously spawn fresh water blocks when their top side is exposed and when the water block would be surrounded by solid blocks that form a well.
 
-If the Aquifer depost is big enough it may spawn a column of fresh water blocks up to 4 blocks high as long as the sides of the well are crafted blocks such as stone bricks or wood building blocks. If the sides of the well are natural soil, gravel or raw stone blocks, the Aquifer will be able to spawn only a single block of fresh water above.
+If the Aquifer deposit is big enough it may spawn a column of fresh water blocks up to 4 blocks high as long as the sides of the well are crafted blocks such as stone bricks or wood building blocks. If the sides of the well are natural soil, gravel or raw stone blocks, the Aquifer will be able to spawn only a single block of fresh water above.
 
 If the well structure is broken the fresh water blocks spawned above will disappear. This means that it is very hard to use the spawned fresh water blocks as source blocks.
 
