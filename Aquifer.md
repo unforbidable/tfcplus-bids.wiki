@@ -12,9 +12,9 @@ Gravel, clay, and dirt are generated above and around the aquifer blocks. This p
 
 A few goldenrods are generated above ground as an indication.
 
-Aquifer blocks generate also in dry areas and even deserts but they are more rare and smaller.
+Aquifer blocks generate also in dry areas where clay does not generate outside of lakeshores and river banks, including deserts, but they will be more rare and smaller.
 
-Aquifer blocks generate below surface that is on sea level up to 15 blocks above see level. This means you may find Aquifer in high plains and even high hills biomes.
+Aquifer blocks generate below surface that is on sea level up to 15 blocks above see level so you may find Aquifer blocks in high plains and high hills biomes.
 
 ### Usage
 
@@ -28,5 +28,5 @@ The well above the Aquifer fills up over time and the water blocks taken with bu
 
 ### Notes
 
-* When broken, an Aquifer block drops as regular gravel block.
-* Aquifer blocks do not fall with gravity but may turn into regular gravel blocks that will when needed.
+* When broken, an Aquifer block drops as a regular gravel block.
+* Aquifer blocks do not fall with gravity but may turn into regular gravel blocks that will when appropriate.
