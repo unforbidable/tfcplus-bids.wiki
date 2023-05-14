@@ -10,7 +10,7 @@ The size of the deposits ranges from 2 to 16 blocks and depends on rainfall and 
 
 Gravel, clay, and dirt are generated above and around the aquifer blocks. This provides an additional source of clay and allows access to the aquifer blocks without a pickaxe when the soil layer would be too thin.
 
-A few goldenrods are generated above ground as an indication. Their number loosely correlates with the size of the Aquifer deposit.
+One or more goldenrods generate above ground as an indication. Their number loosely correlates with the size of the Aquifer deposit. An Aquifer deposits that generated under a clay deposit might be challenging to discover.
 
 Aquifer blocks generate also in dry areas where clay does not generate outside of lakeshores and river banks, including deserts, but they will be more rare and smaller.
 
