@@ -30,3 +30,4 @@ The well above the Aquifer fills up over time and the water blocks taken with bu
 
 * When broken, an Aquifer block drops as a regular gravel block.
 * Aquifer blocks do not fall with gravity but may turn into regular gravel blocks that will when appropriate.
+* Sides of the well other than natural soil, gravel and raw stone blocks keep the water from freezing during winter, so consider using other blocks for the bottom of the well as well.
