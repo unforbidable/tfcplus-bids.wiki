@@ -20,7 +20,7 @@ Aquifer blocks generate below surface that is on sea level up to 15 blocks above
 
 Aquifer blocks continuously spawn fresh water blocks when their top side is exposed and when the water block would be surrounded by solid blocks that form a well.
 
-If the Aquifer deposit is big enough it may spawn a column of fresh water blocks up to 4 blocks high as long as the sides of the well are crafted blocks such as stone bricks or wood building blocks. If the sides of the well are natural soil, gravel or raw stone blocks, the Aquifer will be able to spawn only a single block of fresh water above. However, no more then two Aquifer blocks can be exposed for the water level to raise above one level.
+If the Aquifer deposit is big enough it may spawn a column of fresh water blocks up to 4 blocks high as long as the sides of the well are crafted blocks such as stone bricks or wood building blocks. If the sides of the well are natural soil, gravel or raw stone blocks, the Aquifer will be able to spawn only a single block of fresh water above. However, no more then two Aquifer blocks can be exposed for the water level to be able to raise above one level.
 
 If the well structure is broken the fresh water blocks spawned on this level and above will disappear. This means that it is not possible to use the spawned fresh water blocks as source blocks and for example as means to turn the waterwheel.
 
