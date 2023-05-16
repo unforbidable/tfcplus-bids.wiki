@@ -53,3 +53,5 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Wall Hook](Wall-Hook)
 * [Stick Fence](Stick-Fence)
 * [Aquifer](Aquifer)
+* [Well Water](Well-Water)
+* [Bucket and Rope](Bucket-and-Rope)
