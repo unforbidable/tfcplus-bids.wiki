@@ -1,10 +1,10 @@
 ### Description
 
-Bucket and Rope is a bucked with a rope attached to it featuring extended reach.
+Bucket and Rope is a bucked with a rope attached to it providing extended reach.
 
 ### Recipe
 
-Combine a wooden bucked or a ceramic bucket with a rope.
+Combine a wooden bucked or a ceramic bucket with a rope to craft a Bucket and Rope.
 
 Bucket and Rope can be deconstructed when empty.
 
