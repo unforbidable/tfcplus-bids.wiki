@@ -30,7 +30,7 @@ The well above the Aquifer fills up over time and the water blocks taken with bu
 
 The water spawned in the well is regular fresh water blocks and they can be interacted with in the usual manner. This means that they can be used to fill containers such as barrels, large vessels, buckets, and jugs and drunk from directly. As per TFC+ mechanics, filling up barrels, large vessels and buckets consumes a whole block.
 
-[Bucket and rope](Bucket-and-Rope) interacts in with fresh water in wells differently in that only 1/10th of a block is consumed at a time. The partially drained block will appear as full block and will disappear only when enough water has been drained before it gets refilled.
+[Bucket and Rope](Bucket-and-Rope) interacts in with fresh water in wells differently in that only 1/10th of a block is consumed at a time. The partially drained block will appear as full block and will disappear only when enough water has been drained before it gets refilled.
 
 ### Notes
 
