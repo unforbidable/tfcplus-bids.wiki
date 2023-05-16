@@ -14,7 +14,7 @@ One or more goldenrods generate above ground as an indication. Their number loos
 
 Aquifer blocks generate also in dry areas where clay does not generate outside of lakeshores and river banks, including deserts, but they will be more rare and smaller.
 
-Aquifer blocks generate below surface that is on sea level up to 15 blocks above see level so you may find Aquifer blocks in high plains and high hills biomes.
+Aquifer blocks generate below surface that is on sea level up to 15 blocks above see level so you may find Aquifer blocks in high plains, high hills and the lower parts of mountain biomes.
 
 ### Usage
 
