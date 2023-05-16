@@ -10,7 +10,7 @@ Bucket and Rope can be deconstructed when empty.
 
 ### Usage
 
-Bucket and Rope can be used to draw water from Fresh Water blocks well beyond the reach of a bucket alone. It's especially useful when drawing water from wells dug above [Aquifer](Aquifer) that are usually deep.
+Bucket and Rope can be filled up from Fresh Water blocks well beyond the reach of a bucket alone. It's especially useful when drawing water from wells dug above [Aquifer](Aquifer) that are usually deep.
 
 In addition, compared to regular buckets, they do not consume a whole block of Fresh Water.
 
