@@ -16,7 +16,7 @@ Aquifer blocks generate also in dry areas where clay does not generate outside o
 
 Aquifer blocks generate below surface that is on sea level up to 15 blocks above see level so you may find Aquifer blocks in high plains, high hills and the lower parts of mountain biomes.
 
-### Usage
+### Well Construction
 
 Aquifer blocks continuously spawn fresh water blocks when their top side is exposed and when the water block would be surrounded by solid blocks that form a well.
 
@@ -26,8 +26,14 @@ If the well structure is broken the fresh water blocks spawned on this level and
 
 The well above the Aquifer fills up over time and the water blocks taken with buckets or barrels are constantly replenished. The speed of refilling depends on rainfall, the current level, the number of Aquifer blocks connected and how many of them are exposed.
 
+### Usage
+
+The water spawned in the well is regular fresh water blocks and they can be interacted with in the usual manner. This means that they can be used to fill containers such as barrels, large vessels, buckets, and jugs and drunk from directly. As per TFC+ mechanics, filling up barrels, large vessels and buckets consumes a whole block.
+
+[Bucket and rope](Bucket-and-Rope) interacts in with fresh water in wells differently in that only 1/10th of a block is consumed at a time. The partially drained block will appear as full block and will disappear only when enough water has been drained before it gets refilled.
+
 ### Notes
 
 * When mined, an Aquifer block drops as a regular gravel block.
 * Aquifer blocks do not fall with gravity but may turn into regular gravel blocks that will when appropriate.
-* Sides of the well other than natural soil, gravel and raw stone blocks keep the water from freezing during winter, so consider using other blocks for the bottom of the well as well.
+* Sides of the well other than natural soil, gravel and raw stone blocks keep the water from freezing during winter, however the very bottom fresh water block may freeze when exposed.
