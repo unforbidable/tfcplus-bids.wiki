@@ -13,4 +13,4 @@ Well Water has the following properties:
 * Does not irrigate crops
 * Is not a "source block"
 * Water consumption and refilling is shared with connected blocks
-* Has clear water color not influences by the composition
+* Has clear water color not influences by the area
