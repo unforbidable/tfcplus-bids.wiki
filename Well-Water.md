@@ -10,7 +10,7 @@ Well Water has the following properties:
 * Can refill any container that supports fresh water by consuming appropriate volume
 * Can be drunk from directly consuming appropriate volume
 * Cannot freeze in winter
-* Cannot provide water for crops close by
+* Does not irrigate crops
 * Is not a "source block"
 * Water consumption and refilling is shared with connected blocks
 * Has clear water color not influences by the composition
