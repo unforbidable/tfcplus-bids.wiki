@@ -1,6 +1,6 @@
 ### Description
 
-Well Water is a kind of a Fresh Water block that spawns in wells above [Aquifer](Aquifer) blocks.
+Well Water is a modified Fresh Water block that can be found in [Aquifer](Aquifer) wells and rain water [Cisterns](Cistern).
 
 ### Behavior
 
@@ -13,5 +13,3 @@ Well Water has the following properties:
 * Cannot provide water for crops close by
 * Is not a "source block"
 * Water consumption and refilling is shared with connected blocks
-
-Well Water can be found in [Aquifer](Aquifer) wells and rain water [Cisterns](Cistern).
