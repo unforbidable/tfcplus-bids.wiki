@@ -19,6 +19,8 @@ In addition, compared to regular buckets, Bucket and Rope does not consume a who
 
 Bucket and Rope filled with Fresh Water can be emptied into a barrel or a large vessel and they can be used to create mud by dumping the water on straw and dirt items in the world just like regular bucket filled up with Fresh Water.
 
+Ceramic Bucket and Rope will break when dropped and has a chance to break when used. The rope is reclaimed when this happens.
+
 ### Notes
 
 * Bucket and Rope can only be filled up with Fresh Water.
