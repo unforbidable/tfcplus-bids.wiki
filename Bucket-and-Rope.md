@@ -6,6 +6,9 @@ Bucket and Rope is a bucked with a rope attached to it providing extended reach.
 
 Combine a wooden bucked or a ceramic bucket with a rope to craft a Bucket and Rope.
 
+![CeramicBucketAndRope](https://github.com/unforbidable/tfcplus-bids/assets/14938119/4b7d8166-cdb2-4329-b9a9-cf7c134cb7e7)
+![WoodenBucketAndRope](https://github.com/unforbidable/tfcplus-bids/assets/14938119/d917e9a3-bae9-433b-a2b7-255f2bc35281)
+
 Bucket and Rope can be deconstructed when empty.
 
 ### Usage
