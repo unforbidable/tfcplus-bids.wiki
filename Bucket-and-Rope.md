@@ -15,7 +15,7 @@ Bucket and Rope can be deconstructed when empty.
 
 Bucket and Rope can be filled up from Fresh Water blocks well beyond the reach of a bucket alone. It's especially useful when drawing water from wells dug above [Aquifer](Aquifer) that are usually deep.
 
-In addition, compared to regular buckets, Bucket and Rope does not consume a whole block of Fresh Water.
+In addition, compared to regular buckets, Bucket and Rope does not consume a whole block of Fresh Water when filled up.
 
 Bucket and Rope filled with Fresh Water can be emptied into a barrel or a large vessel and they can be used to create mud by dumping the water on straw and dirt items in the world just like regular bucket filled up with Fresh Water.
 
