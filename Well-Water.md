@@ -12,5 +12,5 @@ Well Water has the following properties:
 * Cannot freeze in winter
 * Does not irrigate crops
 * Is not a "source block"
-* Water consumption and refilling is shared with connected blocks
+* Water consumption and refilling is shared with connected blocks (aka communicating vessels)
 * Has clear water color not influences by the area
