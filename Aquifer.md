@@ -24,6 +24,8 @@ If the well structure is broken the fresh water blocks spawned on this level and
 
 The well above the Aquifer fills up over time and the water blocks taken with buckets or barrels are constantly replenished. The speed of refilling depends on rainfall, the current level, the number of Aquifer blocks connected and how many of them are exposed.
 
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/3cb1bf60-81c6-4e7d-adc5-4a8fdc51269b)
+
 ### Usage
 
 The water in the well is spawned in form of regular fresh water blocks and they can be interacted with in the usual manner. This means that they can be used to fill containers such as barrels, large vessels, buckets, jugs and drunk from directly. As per TFC+ mechanics, filling up barrels, large vessels and buckets consumes a whole block.
