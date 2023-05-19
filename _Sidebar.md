@@ -3,7 +3,8 @@
 Tools - 
 [Metal Blowpipe](Metal-Blowpipe), 
 [Drill](Drill),
-[Adze](Adze)
+[Adze](Adze),
+[Bucket and Rope](Bucket-and-Rope)
 
 Equipment -
 [Birch Bark Bag](Birch-Bark-Sheet),
