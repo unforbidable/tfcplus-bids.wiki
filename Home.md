@@ -45,13 +45,13 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Stone Press](Stone-Press)
 * [Fluid Mixing](Fluid-Mixing)
 * [Clay Lamp](Clay-Lamp)
+* [Wall Hook](Wall-Hook)
+* [Aquifer](Aquifer)
+* [Bucket and Rope](Bucket-and-Rope)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Lantern](Lantern)
-* [Wall Hook](Wall-Hook)
 * [Stick Fence](Stick-Fence)
-* [Aquifer](Aquifer)
 * [Well Water](Well-Water)
-* [Bucket and Rope](Bucket-and-Rope)
