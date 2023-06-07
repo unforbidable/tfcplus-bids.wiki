@@ -30,4 +30,4 @@ Right click a section of the Drying Rack with an empty hand to retrieve an item 
 
 * Drying Rack can support drying recipes from other mods.
 * Drying Rack can support tying equipment from other mods.
-* Drying meat and cheese takes 24 in game hours, compared to 4 ours in TFC, to simulate reality more closely.
+* Drying meat and cheese takes 12 in game hours, compared to 4 ours in TFC, to simulate reality more closely.
