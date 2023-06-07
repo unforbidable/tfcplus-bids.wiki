@@ -21,7 +21,7 @@ Before Bark Fiber Strips can be used to make cordage and rope, they need to be c
 
 ### Curing
 
-Use the [Drying Rack](Drying-Rack) to cure the Bark Fiber Strips. The curing process takes 24 hours.
+Use the [Drying Rack](Drying-Rack) to cure the Bark Fiber Strips. The curing process takes 12 hours.
 
 ![BarkFiberCuring](https://user-images.githubusercontent.com/14938119/184514478-c190cfde-ba48-4359-b35e-a783f500cf19.png)
 
