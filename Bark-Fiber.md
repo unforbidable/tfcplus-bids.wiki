@@ -4,7 +4,7 @@ Bark Fiber is extracted from the inner bark of some trees.
 
 ### Recipe
 
-Soak the [Bark](Bark) of White Cedar, White Elm or Willow in a sealed barrel or large vessel for 48 hours to acquire Bark Fiber. A barrel full of fresh water can process up to 16 pieces of bark.
+Soak the [Bark](Bark) of White Cedar, White Elm or Willow in a sealed barrel or large vessel for 8 hours to acquire Bark Fiber. A barrel full of fresh water can process up to 16 pieces of bark.
 
 ![SoakBarkFibers](https://user-images.githubusercontent.com/14938119/184511880-1862040c-b396-4c6c-909b-9e0dff546bdf.png)
 ![SoakBarkFibersDone](https://user-images.githubusercontent.com/14938119/184511995-154f8a74-b35f-4e98-9673-b37af315f5c4.png)
