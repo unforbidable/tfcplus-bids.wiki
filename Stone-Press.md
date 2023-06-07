@@ -44,6 +44,7 @@ Some harder fruits can be pressed only after they have been crushed using a [Sad
 * Crushed olive
 
 ### Notes
+* Stone Press continues to press when the player sleeps or leaves the area, much unlike the classic TFC Stone Hopper press.
 * Ropes required to operate the Stone Press can be made from [Bark Fiber](Bark-Fiber) if conventional material is not available.
 * Compared to the classic TFC hopper press, the Stone Press is 80% as efficient, which means more input is consumed to produce 1 unit of liquid. The efficiency can be changed in the configuration.
 * The Stone Press operates at half the speed of the classic TFC hopper press.
