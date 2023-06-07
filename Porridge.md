@@ -16,7 +16,7 @@ Consume Porridge to restore hunger. Crushing and cooking grain allows the Porrid
 
 ### Notes
 
-* Porridge can be used as an ingredient for a salad, which simulates a porridge meal.
+* Porridge can be used as an ingredient for a salad, which currently simulates a porridge meal.
 
 ### Future Features
 
