@@ -37,7 +37,7 @@ Wedges can be removed from an unfinished quarry by breaking, preferably with an 
 
 ### Notes
 
-* In some instances an [Adze](Adze) can be used to [Carve out](Carving) blocks that prevent another block from being quarried.
+* In some instances an [Adze](Adze) can be used to [Carve out](Carving) blocks that prevent another block from being quarried, or make the quarrying of other blocks easier. 
 
 ### Future Features
 
