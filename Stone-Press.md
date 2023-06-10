@@ -6,7 +6,7 @@ Stone Press is the early game press that can turn some soft or crushed fruits an
 
 Stone Press uses the [Saddle Quern](Saddle-Quern) with a Pressing Stone instead of a Handstone.
 
-Place a solid block behind the base and a [Rough Stone Bricks](Rough-Stone), Stone Bricks, Clay Bricks block or Wattle and Daub to anchor the lever on top and then right click the top of the Pressing Stone when holding at least four [Seasoned](Wood-Pile) [Peeled Logs](Peeled-Logs) forming the lever. At last, the Weigh Stone needs to be placed under the free hanging end of the lever. 
+Place a solid block behind the base and a [Rough Stone Bricks](Rough-Stone), Stone Bricks, Bricks block or Wattle and Daub to anchor the lever on top and then right click the top of the Pressing Stone when holding at least four [Seasoned](Wood-Pile) [Peeled Logs](Peeled-Logs) forming the lever. At last, the Weigh Stone needs to be placed under the free hanging end of the lever. 
 
 Two ropes are needed to make the Stone Press operational. Click the Weight Stone when holding a rope to neatly bind it. Then click the lever above the Weight Stone to attach the tied Weight Stone to the lever.
 
