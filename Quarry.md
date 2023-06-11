@@ -38,7 +38,7 @@ Wedges can be removed from an unfinished quarry by breaking, preferably with an 
 ### Notes
 
 * In some instances an [Adze](Adze) can be used to [Carve out](Carving) blocks that prevent another block from being quarried, or make the quarrying of other blocks easier. 
-* Slate can be quarried using a Stone Drill but it can only be processed into rough stone tiles with an Adze.
+* Slate can be quarried using a Stone Drill but it cannot be [Carved](Carving) and can only be processed into [Rough Stone Tiles](Rough-Stone) with an [Adze](Adze).
 
 ### Future Features
 
