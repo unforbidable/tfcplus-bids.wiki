@@ -9,7 +9,7 @@ The quarrying process requires a [Drill](Drill) and several [Plug and Feather](P
 |Stone Types|Minimum Drill Material|Notes|
 |:---|:---|:---|
 |Chalk, Chert, Claystone, Sandstone, Dolomite, Limestone, Rock Salt, Shale, Slate|Stone|Sedimentary rocks and Slate|
-|Gneiss, Marble, Phyllite, Quartzite, Schist|Bronze|Metamorphic rocks|
+|Gneiss, Marble, Phyllite, Quartzite, Schist|Copper|Metamorphic rocks|
 |Diorite, Gabbro, Granite|Bronze|Igneous Intrusive rocks|
 |Andesite, Basalt, Dacite, Rhyolite|Bronze|Igneous Extrusive rocks|
 
