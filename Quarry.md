@@ -6,9 +6,9 @@ A quarry is a multiblock structure the allows harvesting raw stone blocks using 
 
 The quarrying process requires a [Drill](Drill) and several [Plug and Feather](Plug-and-Feather) to be used as wedges on your hot bar. The material of the drill determines which types of stone can be quarried.
 
-|Stone Types|Minimum Drill Material|Notes|
+|Stone Types|Minimum Drill / Wedge Material|Notes|
 |:---|:---|:---|
-|Chalk, Chert, Claystone, Sandstone, Dolomite, Limestone, Rock Salt, Shale, Slate|Stone|Sedimentary rocks and Slate|
+|Chalk, Chert, Claystone, Sandstone, Dolomite, Limestone, Rock Salt, Shale, Slate|Stone / Wood|Sedimentary rocks and Slate|
 |Gneiss, Marble, Phyllite, Quartzite, Schist|Copper|Metamorphic rocks|
 |Diorite, Gabbro, Granite|Bronze|Igneous Intrusive rocks|
 |Andesite, Basalt, Dacite, Rhyolite|Bronze|Igneous Extrusive rocks|
