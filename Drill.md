@@ -12,7 +12,7 @@ Then combine the stone drill head with a stick and a bow in your crafting grid t
 
 ### Usage
 
-A stone bow drill is used for [Quarrying](Quarry) and so it will only drill blocks that can be quarried. Also, make sure you have some sticks on your toolbar to use as wedges.
+A stone bow drill is used for [Quarrying](Quarry) and so it will only drill blocks that can be quarried. Also, make sure you have some [Plug and Feather](Plug-and-Feather) on your toolbar to use as wedges.
 
 When a stone bow drill breaks down most of the time a bow is returned. Combine it with a new stone drill head and a stick to make a new stone bow drill. There is a chance that an unfinished bow is returned instead. This means the the bowstring has broken too and needs to be replaced as well. 
 
