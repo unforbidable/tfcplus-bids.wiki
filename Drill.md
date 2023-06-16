@@ -24,4 +24,4 @@ If sufficient material is provided, stone drills will get automatically repaired
 
 ### Future Features
 
-* Drills made out of better materials will be available for faster drilling and longer durability
+* Drills made out of other materials will be available for faster drilling and longer durability, and required to drill harder rock types.
