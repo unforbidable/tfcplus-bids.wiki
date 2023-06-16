@@ -12,4 +12,4 @@ Plug and Feathers are used as wedges when [Quarrying](Quarry) using the drill an
 
 ### Future Features
 
-* Plug and Feathers made from Bronze and Steel will be available and required to split harder rock types.
+* Plug and Feathers made from other materials will be available and required to split harder rock types.
