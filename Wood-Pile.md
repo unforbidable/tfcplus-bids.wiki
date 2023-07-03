@@ -38,8 +38,6 @@ The default seasoning duration is 5 days, but depending on the type of wood, and
 
 ### Charcoal
 
-**_Coming soon._**
-
 The process of making charcoal is similar to making charcoal using classic TFC log piles, however only wood piles containing nothing but seasoned [Firewood](Firewood) will be converted to charcoal. Wood piles containing other items will be ignored.
 
 [Firewood](Firewood) from better quality wood types (in terms of hardness) produces more charcoal.
