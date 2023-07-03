@@ -21,3 +21,5 @@ A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Hone
 |4500 mB of Fresh water|Large Bowl of Honey|5000 mB of Honey water|
 
 ### Notes
+
+* Large bowls offer an alternative to [Fluid Mixing](Fluid-Mixing) allowing production of Brine, Milk + Vinegar mix and Honey water before acquiring a saw to make barrels.
