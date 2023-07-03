@@ -1,0 +1,23 @@
+### Description
+
+Large bowl is a container that can be used to transfer 500 mB of liquid.
+
+### Crafting
+
+Knap 5 pieces of clay to craft an unfired large clay bowl.
+
+Fire unfired large clay bowl in a kiln to make a large ceramic bowl.
+
+### Usage
+
+A large bowl can be filled up with Fresh water, Salt water, Vinegar, Milk and Honey. Fresh water and Salt water can be filled up from the world, and also emptied into the world.
+
+A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Honey water in a large vessel or barrel - new recipes added by this plugin - and half a bucket of liquid is required.
+
+|Fluid in a large vessel or barrel|Fluid in a Large bowl|Product|
+|---|---|---|
+|4500 mB of Salt water|Large Bowl of Vinegar|5000 mB of Brine|
+|4500 mB of Milk|Large Bowl of Vinegar|5000 mB of Milk + Vinegar mix|
+|4500 mB of Fresh water|Large Bowl of Honey|5000 mB of Honey water|
+
+### Notes
