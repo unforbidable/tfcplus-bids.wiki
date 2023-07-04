@@ -12,9 +12,9 @@ Fire unfired large clay bowl in a kiln to make a large ceramic bowl.
 
 A large bowl can be filled up with Fresh water, Salt water, Vinegar, Milk and Honey. Fresh water and Salt water can be filled up from the world, and also emptied into the world.
 
-A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Honey water in a large vessel or barrel - new recipes added by this addon - and half a bucket of liquid is required.
-
 Two honeycombs can be emptied into a large bowl with a knife using a crafting grid recipe.
+
+A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Honey water in a large vessel or barrel - new recipes added by this addon - and half a bucket of liquid is required.
 
 |Large vessel or barrel|Large bowl|Product|
 |---|---|---|
