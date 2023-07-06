@@ -10,7 +10,7 @@ A ladder piece cannot be placed in the world by itself.
 
 Combine 2-4 ladder pieces of the same wood type to craft a ladder.
 
-### Usage
+### Placement
 
 A ladder requires a solid surface block to stand on and a suitable block to lean the top of the ladder against. A ladder can lean against any solid block and some transparent blocks such as tree branches.
 
