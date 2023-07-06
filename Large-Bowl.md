@@ -1,6 +1,6 @@
 ### Description
 
-Large bowl is a container that can be used to transfer 500 mB of liquid.
+Large bowl is a container that can be used to store and transfer 500 mB of select liquids.
 
 ### Crafting
 
