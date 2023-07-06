@@ -16,4 +16,4 @@ A ladder requires a solid surface block to stand on and a suitable block to lean
 
 ### Notes
 
-* Ladders are placed with the ideal safe angle of 1:4.
+* Ladders are placed with the ideal safe angle ratio of 1:4.
