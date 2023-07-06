@@ -12,5 +12,5 @@ A ladder is made up from 2-4 ladder pieces of the same wood type.
 
 ### Usage
 
-A ladder requires solid surface to stand on and suitable block to lean the top of the ladder against. A ladder can lean against any solid block and some transparent blocks such as tree branches.
+A ladder requires a solid surface block to stand on and a suitable block to lean the top of the ladder against. A ladder can lean against any solid block and some transparent blocks such as tree branches.
 
