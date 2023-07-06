@@ -4,11 +4,11 @@ A ladder is a multiblock structure that can be used to scale obstacles and reach
 
 ### Recipe
 
-First carve ladder pieces from thick logs placed vertically.
+First [carve](Carving) ladder pieces from thick logs placed vertically using an [Adze](Adze).
 
 A ladder piece cannot be placed in the world by itself.
 
-A ladder is made up from 2-4 ladder pieces of the same wood type.
+Combine 2-4 ladder pieces of the same wood type to craft a ladder.
 
 ### Usage
 
