@@ -14,3 +14,6 @@ Combine 2-4 ladder pieces of the same wood type to craft a ladder.
 
 A ladder requires a solid surface block to stand on and a suitable block to lean the top of the ladder against. A ladder can lean against any solid block and some transparent blocks such as tree branches.
 
+### Notes
+
+* Ladders are placed with the ideal safe angle of 1:4.
