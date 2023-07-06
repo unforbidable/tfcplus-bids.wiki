@@ -17,3 +17,4 @@ A ladder requires a solid surface block to stand on and a suitable block to lean
 ### Notes
 
 * Ladders are placed with the ideal safe angle ratio of 1:4.
+* In the future, it will be possible to join two ladders with hinges into a double ladder which will be able to stand on its own.
