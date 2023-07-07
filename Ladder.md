@@ -8,7 +8,7 @@ First [carve](Carving) ladder pieces from thick logs placed vertically using an 
 
 A ladder piece cannot be placed in the world by itself.
 
-Combine 2-4 ladder pieces of the same wood type to craft a ladder.
+Combine 2 or 4 ladder pieces of the same wood type to craft a ladder.
 
 ### Placement
 
