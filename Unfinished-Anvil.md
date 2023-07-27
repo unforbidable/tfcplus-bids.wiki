@@ -6,7 +6,7 @@ Unfinished anvil is a item representing intermediate stages of welding an anvil.
 
 Weld two double ingots together with flux to craft stage 1 unfinished anvil.
 
-Weld an unfinished anvil with another double ingot to advance it to the next stage. Repeat this step 5 times to craft the finished anvil.
+Weld an unfinished anvil with another double ingot and flux to advance it to the next stage. Repeat this step 5 times to craft the finished anvil.
 
 Double ingots and unfinished anvil need to be heated up to welding temperature.
 
