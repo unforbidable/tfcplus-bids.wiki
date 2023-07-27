@@ -6,7 +6,15 @@ Unfinished anvil represents 5 intermediate stages of the welding of an anvil.
 
 Weld two double ingots together with flux to craft stage 1 unfinished anvil.
 
+![UnfinishedAnvil1](https://github.com/unforbidable/tfcplus-bids/assets/14938119/bc3dd370-dfad-4218-a0ab-8b72a448fd53)
+
 Weld an unfinished anvil with another double ingot and flux to advance it to the next stage. Repeat this step 5 times to craft the finished anvil.
+
+![UnfinishedAnvil2](https://github.com/unforbidable/tfcplus-bids/assets/14938119/64d637d8-a5ee-4791-994b-079d1e09956f)
+![UnfinishedAnvil3](https://github.com/unforbidable/tfcplus-bids/assets/14938119/aac0f79e-c580-438f-8610-4d9af84772be)
+![UnfinishedAnvil4](https://github.com/unforbidable/tfcplus-bids/assets/14938119/14802f39-4b9b-4af4-b297-a962a1c8bcb5)
+![UnfinishedAnvil5](https://github.com/unforbidable/tfcplus-bids/assets/14938119/8e2b07c9-1202-4773-8013-aacacc705ffd)
+![FinishedAnvil](https://github.com/unforbidable/tfcplus-bids/assets/14938119/d823ab43-26ed-4a5b-8f48-cd6384b25328)
 
 Double ingots and unfinished anvil need to be heated up to welding temperature.
 
