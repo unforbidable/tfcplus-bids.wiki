@@ -1,6 +1,6 @@
 ### Description
 
-Unfinished anvil is a item representing intermediate stages of welding an anvil.
+Unfinished anvil represents 5 intermediate stages of the welding of an anvil.
 
 ### Crafting
 
