@@ -8,7 +8,7 @@ Weld two double ingots together with flux to craft stage 1 unfinished anvil.
 
 ![UnfinishedAnvil1](https://github.com/unforbidable/tfcplus-bids/assets/14938119/bc3dd370-dfad-4218-a0ab-8b72a448fd53)
 
-Weld an unfinished anvil with another double ingot and flux to advance it to the next stage. Repeat this step 5 times to craft the finished anvil.
+Weld an unfinished anvil with another double ingot and flux to advance it to the next stage. Repeat this step 4 more times to craft the finished anvil.
 
 ![UnfinishedAnvil2](https://github.com/unforbidable/tfcplus-bids/assets/14938119/64d637d8-a5ee-4791-994b-079d1e09956f)
 ![UnfinishedAnvil3](https://github.com/unforbidable/tfcplus-bids/assets/14938119/aac0f79e-c580-438f-8610-4d9af84772be)
