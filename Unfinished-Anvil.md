@@ -16,7 +16,7 @@ Weld an unfinished anvil with another double ingot and flux to advance it to the
 ![UnfinishedAnvil5](https://github.com/unforbidable/tfcplus-bids/assets/14938119/8e2b07c9-1202-4773-8013-aacacc705ffd)
 ![FinishedAnvil](https://github.com/unforbidable/tfcplus-bids/assets/14938119/d823ab43-26ed-4a5b-8f48-cd6384b25328)
 
-Double ingots and unfinished anvil need to be heated up to welding temperature and the usual welding requirement regarding the tier of the anvil used applies.
+Double ingots and unfinished anvil need to be heated up to welding temperature. The usual welding requirement regarding the tier of the anvil used applies.
 
 It is possible to weld together an anvil in this fashion from following metals: Copper, Bronze, Bismuth Bronze, Black Bronze, Rose Gold, Wrought Iron, Steel, Black Steel, Blue Steel and Red Steel.
 
