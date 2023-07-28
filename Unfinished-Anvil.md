@@ -21,3 +21,5 @@ Double ingots and unfinished anvil need to be heated up to welding temperature.
 ### Notes
 
 * Unfinished anvil presents a more involved way to make anvils, however the ability to craft anvils in the crafting grid is still available.
+* Unfinished anvil can be melted in TFC crucible and the new [Fire Clay Crucible](Crucible).
+* When an unfinished anvil melts in the forge, it turns into an appropriate number of unshaped molds. Due to the lack of support for blocks melting in a forge, empty molds are neither required not consumed in such an event. You may dispose of these extra molds for fair play.
