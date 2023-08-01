@@ -49,6 +49,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Aquifer](Aquifer)
 * [Bucket and Rope](Bucket-and-Rope)
 * [Large Bowl](Large-Bowl)
+* [Unfinished Anvil](Unfinished-Anvil)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -57,4 +58,3 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Stick Fence](Stick-Fence)
 * [Well Water](Well-Water)
 * [Ladder](Ladder)
-* [Unfinished Anvil](Unfinished-Anvil)
