@@ -57,7 +57,9 @@ Materials -
 [Firewood](Firewood),
 [Kindling](Kindling),
 [Coarse Flour](Coarse-Flour),
-[Plug and Feather](Plug-and-Feather)
+[Plug and Feather](Plug-and-Feather),
+[Unfinished Anvil](Unfinished-Anvil)
+
 
 World Gen -
 [Aquifer](Aquifer)
