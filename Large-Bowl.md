@@ -14,6 +14,8 @@ A large bowl can be filled up with Fresh water, Salt water, Vinegar, Milk and Ho
 
 Two honeycombs can be emptied into a large bowl with a knife using a crafting grid recipe.
 
+![LargeBowlHoney](https://github.com/unforbidable/tfcplus-bids/assets/14938119/e750dcd0-74ea-47d3-a56e-0871ec6a0e6f)
+
 A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Honey water in a large vessel or barrel - new recipes added by this addon - and half a bucket of liquid is required.
 
 |Large vessel or barrel|Large bowl|Product|
