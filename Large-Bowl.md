@@ -6,6 +6,8 @@ Large bowl is a container item that can be used to store and transfer 500 mB of 
 
 Knap 5 pieces of clay to craft an unfired large clay bowl.
 
+![LargeBowlClay](https://github.com/unforbidable/tfcplus-bids/assets/14938119/d466e13e-7053-42d8-85a7-1bf6445282ab)
+
 Fire unfired large clay bowl in a kiln to make a large ceramic bowl.
 
 ### Usage
