@@ -22,6 +22,8 @@ When a stone bow drill breaks down most of the time a bow is returned. Combine i
 
 If sufficient material is provided, stone drills will get automatically repaired, consuming a stone drill head and a stick from the hotbar. If the bowstring has broken as well, in addition, a string, sinew, or [Bark Cordage](Bark-Fiber) will be consumed from the hotbar to replace it.
 
+Metal drills have much longer durability and so they don't get automatically repaired when they break.
+
 ### Notes
 
 * The drilling speed and the chance of the bowstring breaking can be configured
