@@ -25,7 +25,3 @@ If sufficient material is provided, stone drills will get automatically repaired
 ### Notes
 
 * The drilling speed and the chance of the bowstring breaking can be configured
-
-### Future Features
-
-* Drills made out of other materials will be available for faster drilling and longer durability, and required to drill harder rock types.
