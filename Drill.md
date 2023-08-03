@@ -14,6 +14,11 @@ Metal drill heads can be cast using Copper, Bronze, Bismuth Bronze or Black Bron
 
 ![DrillMold](https://github.com/unforbidable/tfcplus-bids/assets/14938119/964524f2-38ed-493e-b3d7-c982b5f11459)
 
+![CopperDrillHead](https://github.com/unforbidable/tfcplus-bids/assets/14938119/1af62dc8-6420-4550-a959-ef609b099784)
+![BronzeDrillHead](https://github.com/unforbidable/tfcplus-bids/assets/14938119/8eeeffc8-4ba6-4c98-985f-a5c6d8895215)
+![BizBronzeDrillHead](https://github.com/unforbidable/tfcplus-bids/assets/14938119/d3d10e84-ff9f-4d2f-a134-9f086d14d607)
+![BlkBronzeDrillHead](https://github.com/unforbidable/tfcplus-bids/assets/14938119/60c72139-8fb7-4eb1-adca-54f64117eb93)
+
 ### Usage
 
 A stone bow drill is used for [Quarrying](Quarry) and so it will only drill blocks that can be quarried. Also, make sure you have some [Plug and Feather](Plug-and-Feather) on your toolbar to use as wedges.
