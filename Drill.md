@@ -10,7 +10,7 @@ Only a drill made of stone is available currently. First knap a stone drill head
 
 Then combine the stone drill head with a stick and a bow in your crafting grid to acquire a stone drill. The bow must not be damaged.
 
-Metal drill heads can be cast using Copper, Bronze, Bismuth Bronze or Black Bronze into a drill head mold.
+Metal drill heads can be cast using Copper, Bronze, Bismuth Bronze or Black Bronze into a drill head mold below, or hammered on an anvil.
 
 ![DrillMold](https://github.com/unforbidable/tfcplus-bids/assets/14938119/964524f2-38ed-493e-b3d7-c982b5f11459)
 
