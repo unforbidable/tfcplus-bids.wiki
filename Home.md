@@ -43,7 +43,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Porridge](Porridge)
 * [Plug and Feather](Plug-and-Feather)
 * [Stone Press](Stone-Press)
-* [Fluid Mixing](Fluid-Mixing)
 * [Clay Lamp](Clay-Lamp)
 * [Wall Hook](Wall-Hook)
 * [Aquifer](Aquifer)
@@ -58,3 +57,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Stick Fence](Stick-Fence)
 * [Well Water](Well-Water)
 * [Ladder](Ladder)
+
+### Discontinued features
+* [~Fluid Mixing~](Fluid-Mixing)
