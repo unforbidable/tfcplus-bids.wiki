@@ -28,4 +28,4 @@ A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Hone
 
 ### Notes
 
-* Large bowls is an alternative and replacement to [~Fluid Mixing~](Fluid-Mixing) which used bottles and buckets to allow production of Brine, Milk + Vinegar mix and Honey water before acquiring a saw and barrels.
+* Large bowls is an alternative and replacement to [~~Fluid Mixing~~](Fluid-Mixing) which used bottles and buckets to allow production of Brine, Milk + Vinegar mix and Honey water before acquiring a saw and barrels.
