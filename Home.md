@@ -59,4 +59,4 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Ladder](Ladder)
 
 ### Discontinued features
-* [~Fluid Mixing~](Fluid-Mixing)
+* [~~Fluid Mixing~~](Fluid-Mixing)
