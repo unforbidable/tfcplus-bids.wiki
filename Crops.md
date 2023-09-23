@@ -34,5 +34,5 @@ There is a chance that harvesting new crops will yield a winter crop seed instea
 ### Planned features
 
 - It will be possible to water crops and allow them to grow even at insufficient distance from a fresh water block.
-- Entirely new crops will be added, such as Sugar Beet and Red Beet.
+- Entirely new crops will be added, such as Sea Beet.
 
