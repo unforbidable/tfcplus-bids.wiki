@@ -13,6 +13,7 @@ New crop seeds have the following features:
 - Variable growth time - crops planted at the same time will not all mature at the same time
 - Improved hardiness - hardy crops will more likely survive harsh weather fluctuation when still young
 - Winter crops - some crops will have a hardy version allowing autumn planting
+- Early harvest - harvesting nearly mature crops will be possible, but with reduced yield
 
 New crops also fix the following outstanding crop related bugs:
 
@@ -20,7 +21,7 @@ New crops also fix the following outstanding crop related bugs:
 
 ### Winter crops
 
-There are following winter crops: winter barley, winter wheat and winter rye.
+The winter crops are winter barley, winter wheat and winter rye.
 
 There is a chance that harvesting new crops will yield a winter crop seed instead. The chance depends on the average bio temperature and the player's harvesting skill:
 
@@ -34,5 +35,4 @@ There is a chance that harvesting new crops will yield a winter crop seed instea
 ### Planned features
 
 - It will be possible to water crops and allow them to grow even at insufficient distance from a fresh water block.
-- Entirely new crops will be added, such as Sea Beet.
-
+- A new wild crop will be added, Sea Beet, found at the coasts of Europe, Asia and Africa.
