@@ -21,7 +21,7 @@ New crops also fix the following outstanding crop related bugs:
 
 ### Winter crops
 
-The winter crops are winter barley, winter wheat and winter rye.
+The winter crops are winter oats, winter barley, winter wheat and winter rye.
 
 There is a chance that harvesting new crops will yield a winter crop seed instead. The chance depends on the average bio temperature and the player's harvesting skill:
 
