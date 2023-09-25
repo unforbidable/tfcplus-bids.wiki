@@ -14,7 +14,7 @@ New crop seeds have the following features:
 - Improved hardiness - hardy crops will more likely survive harsh weather fluctuation when still young
 - Early harvest - harvesting nearly mature crops will be possible, but with reduced yield
 - Winter crops - some crops will drop seeds of a hardy version of itself allowing autumn planting
-- Cultivated crops - some crops will drop seeds of a cultivated version of itself becoming a new plant
+- Cultivated crops - some crops will drop seeds of a cultivated version of itself allowing growing a new plant
 
 New crops also fix the following outstanding crop related bugs:
 
