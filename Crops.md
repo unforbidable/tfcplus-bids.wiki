@@ -12,8 +12,9 @@ New crop seeds have the following features:
 
 - Variable growth time - crops planted at the same time will not all mature at the same time
 - Improved hardiness - hardy crops will more likely survive harsh weather fluctuation when still young
-- Winter crops - some crops will have a hardy version allowing autumn planting
 - Early harvest - harvesting nearly mature crops will be possible, but with reduced yield
+- Winter crops - some crops will drop seeds of a hardy version of itself allowing autumn planting
+- Cultivated crops - some crops will drop seeds of a cultivated version of itself becoming a new plant
 
 New crops also fix the following outstanding crop related bugs:
 
@@ -21,12 +22,20 @@ New crops also fix the following outstanding crop related bugs:
 
 ### Winter crops
 
+There is a chance that harvesting new crops will yield a winter crop seed in addition to the regular seed. The chance depends on the average bio temperature and the player's agriculture skill:
+- The lower the average bio temperature, the greater the chance. 
+- The higher the player's agriculture skill, the greater the chance.
+
 The winter crops are winter oats, winter barley, winter wheat and winter rye.
 
-There is a chance that harvesting new crops will yield a winter crop seed instead. The chance depends on the average bio temperature and the player's harvesting skill:
+### Cultivated crops
 
-- The lower the average bio temperature, the greater the chance. 
-- The higher the player's harvesting skill, the greater the chance.
+There is a chance that harvesting new crops will yield a cultivated crop seed in addition to the regular seed. The chance depends on the player's agriculture skill:
+- The higher the player's agriculture skill, the greater the chance.
+
+| Wild crop | Cultivated Crops |
+|---|---|
+| Sea beet | Sugar beet, Beetroot |
 
 ### Notes
 
@@ -35,4 +44,4 @@ There is a chance that harvesting new crops will yield a winter crop seed instea
 ### Planned features
 
 - It will be possible to water crops and allow them to grow even at insufficient distance from a fresh water block.
-- A new wild crop will be added, [Sea Beet](Sea-Beet), found at the coasts of Europe, Asia and Africa.
+- A new wild crop will be added, Sea Beet, found at the coasts of Europe, Asia and Africa.
