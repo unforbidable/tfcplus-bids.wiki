@@ -35,4 +35,4 @@ There is a chance that harvesting new crops will yield a winter crop seed instea
 ### Planned features
 
 - It will be possible to water crops and allow them to grow even at insufficient distance from a fresh water block.
-- A new wild crop will be added, Sea Beet, found at the coasts of Europe, Asia and Africa.
+- A new wild crop will be added, [Sea Beet](Sea Beet), found at the coasts of Europe, Asia and Africa.
