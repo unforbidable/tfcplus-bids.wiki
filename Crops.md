@@ -33,9 +33,9 @@ The winter crops are winter oats, winter barley, winter wheat and winter rye.
 There is a chance that harvesting new crops will yield a cultivated crop seed in addition to the regular seed. The chance depends on the player's agriculture skill:
 - The higher the player's agriculture skill, the greater the chance.
 
-| Wild crop | Cultivated Crops |
+| Wild crop | Cultivated crop(s) |
 |---|---|
-| Sea beet | Sugar beet, Beetroot |
+| Sea Beet | Sugar Beet, Beetroot |
 
 ### Notes
 
