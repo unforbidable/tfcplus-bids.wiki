@@ -58,6 +58,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Well Water](Well-Water)
 * [Ladder](Ladder)
 * [Crops](Crops)
+* [More Fruit Trees](Fruit-Trees)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
