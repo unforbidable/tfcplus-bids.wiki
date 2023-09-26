@@ -4,9 +4,9 @@ These are additional fruit trees that generate in the world next to regular TFC+
 
 ### Generation
 
-|Name|Rainfall|Bio Temp|Region|Flowering|Harvest|
-|---|---|---|---|---|
-|Walnut Tree|150-500|3-13|Asia|May|October|
+| Name | Rainfall | Bio Temp | Region | Bloom | Harvest |
+|---|---|---|---|---|---|
+| Walnut Tree | 150-550 | 3-13 | Asia | May | October |
 
 ### Walnut Tree
 
