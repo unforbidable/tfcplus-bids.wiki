@@ -1,6 +1,6 @@
 ### Description
 
-These are additional fruit trees that generate in the world next to regular TFC+ fruit trees.
+These are additional fruit trees that generate in the world much like TFC+ fruit trees.
 
 ### Generation
 
