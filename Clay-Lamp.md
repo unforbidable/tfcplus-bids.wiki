@@ -30,4 +30,4 @@ By default a lit Clay Lamp consumes 1 mB of Olive Oil every 4 hours and produces
 * A Clay Lamp can be filled up from a bowl of Olive when it contains 50 mB or less fuel, which is when the wick starts to show up at the bottom of the Clay Lamp.
 
 ### Future features
-* More fuel options will be added later including butter, linseed oil, fish oil, walnut oil and kerosene.
+* More fuel options will be added later including butter, linseed oil, fish oil, [Walnut Oil](Fruit-Trees) and kerosene.
