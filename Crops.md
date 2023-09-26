@@ -37,6 +37,15 @@ There is a chance that harvesting new crops will yield a cultivated crop seed in
 |---|---|
 | Sea Beet | Sugar Beet, Beetroot |
 
+### New Crops
+
+| Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time| Food Group |
+|---|---|---|---|---|---|
+| Sea Beet | No | 3 | 5 | 24 | Vegetable |
+| Sugar Beet | No | 3 | 5 | 28 | Vegetable |
+| Beetroot | No | 2 | 3 | 20 | Vegetable |
+| Broad Beans | Yes | 4 | 1 | 20 | Protein |
+
 ### Notes
 
 - Other addons can add their own crops that will benefit all the features of the new crops.
@@ -44,4 +53,3 @@ There is a chance that harvesting new crops will yield a cultivated crop seed in
 ### Planned features
 
 - It will be possible to water crops and allow them to grow even at insufficient distance from a fresh water block.
-- A new wild crop will be added, Sea Beet, found at the coasts of Europe, Asia and Africa.
