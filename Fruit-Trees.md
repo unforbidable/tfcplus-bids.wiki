@@ -6,7 +6,7 @@ These are additional fruit trees that generate in the world much like TFC+ fruit
 
 | Name | Rainfall | Bio Temp | Region | Bloom | Harvest |
 |---|---|---|---|---|---|
-| Walnut Tree | 150-550 | 3-13 | Asia | May | October |
+| Walnut Tree | 150-550 | 5-15 | Asia | May | October |
 
 ### Walnut Tree
 
