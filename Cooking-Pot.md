@@ -24,10 +24,10 @@ Cooking pot mixes prepared with a [Cooking Surface](Cooking-Surface) are cooked 
 
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
-| Fish Soup | n/a | Fish And Vegetable Mix | n/a | On | Medium | 2 |
-| Fish Stew | n/a | Fish And Vegetable Mix | n/a | Off | Low | 4 |
-| Meat Soup | n/a | Meat And Vegetable Mix  | n/a | On | Medium  | 2 |
-| Meat Stew | n/a | Meat And Vegetable Mix  | n/a | Off  | Low | 4 |
+| Fish Soup | n/a | Fish + Vegetable Mix | n/a | On | Medium | 2 |
+| Fish Stew | n/a | Fish + Vegetable Mix | n/a | Off | Low | 4 |
+| Meat Soup | n/a | Meat + Vegetable Mix  | n/a | On | Medium  | 2 |
+| Meat Stew | n/a | Meat + Vegetable Mix  | n/a | Off  | Low | 4 |
 
 #### Boiling
 
@@ -39,7 +39,7 @@ Steaming recipes process the input item using heat while consuming a portion of 
 
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
-| n/a | Steamed Fish Meat | Water (250 mb) | Fish Meat | On | Low | 4 |
+| n/a | Steamed Fish Meat | Water (250 mB) | Fish Meat | On | Low | 4 |
 
 #### Soaking
 
