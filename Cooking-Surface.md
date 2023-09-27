@@ -32,7 +32,7 @@ Sandwiches are crafted when the special ingredient slot contains an item, usuall
 |Output|Special Ingredient|Main Ingredients|
 |---|---|---|
 |Generic Sandwich|Bread|2-4 any food items|
-|Stuffed Pepper (Uncooked)|Pepper|2-4 any food items|
+|Stuffed Pepper (Uncooked)|Pepper|1-4 any food items|
 
 Sandwiches may require to be cooked in order to become an edible meal after crafting.
 
@@ -44,6 +44,8 @@ Cooking pot mixes are crafted when the special ingredient slot contains a [Cooki
 |---|---|---|
 | Cooking Pot with Fish + Vegetable Mix | Cooking Pot with Salt water | Fish + 1-3 vegetable items |
 | Cooking Pot with Meat + Vegetable Mix | Cooking Pot with Salt water | Non-fish meat + 1-3 vegetable items |
+| Cooking Pot with Porridge | Cooking Pot with Fresh water | Coarse flour + 1-3 root vegetable items |
+| Cooking Pot with Milk Porridge | Cooking Pot with Milk | Coarse flour + 1-3 root vegetable items |
 
 Cooking pot mixes may first require being cooked inside the [Cooking Pot](Cooking-Pot) to become an edible meal and must be retrieved from the Cooking Pot with a bowl.
 
