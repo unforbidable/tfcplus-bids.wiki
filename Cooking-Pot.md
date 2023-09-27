@@ -22,10 +22,10 @@ Cooking recipes process the liquid content using heat without an input item for 
 
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
-| Fish Soup | n/a | Fish and vegetable Mix | n/a | Off | Medium | 2 |
-| Fish Stew | n/a | Fish and vegetable Mix | n/a | On | Low | 4 |
-| Meat Soup | n/a | Meat and vegetable Mix  | n/a | Off | Medium  | 2 |
-| Meat Stew | n/a | Meat and vegetable Mix  | n/a | On | Low | 4 |
+| Fish Soup | n/a | Fish and vegetable Mix | n/a | On | Medium | 2 |
+| Fish Stew | n/a | Fish and vegetable Mix | n/a | Off | Low | 4 |
+| Meat Soup | n/a | Meat and vegetable Mix  | n/a | On | Medium  | 2 |
+| Meat Stew | n/a | Meat and vegetable Mix  | n/a | Off  | Low | 4 |
 
 #### Boiling
 
