@@ -1,6 +1,6 @@
 ### Description
 
-A cooking pot is a partial alternative to large vessel when it comes to cooking, mixing and separating fluids and items.
+A cooking pot is a partial alternative to large vessel with additional features for cooking, mixing and separating fluids and items.
 
 ### Crafting
 
