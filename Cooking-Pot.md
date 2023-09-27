@@ -20,6 +20,13 @@ The cooking pot processes recipes much like a Large Vessel does. The categories 
 
 Cooking recipes process the liquid content using heat without an input item for a period of time.
 
+| Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
+|---|---|---|---|---|---|---|
+| Fish Soup | n/a | Fish and vegetable Mix | n/a | Off | Medium | 2 |
+| Meat Soup | n/a | Meat and vegetable Mix  | n/a | Off | Medium  | 2 |
+| Fish Stew | n/a | Fish and vegetable Mix | n/a | On | Low | 4 |
+| Meat Stew | n/a | Meat and vegetable Mix  | n/a | On | Low | 4 |
+
 #### Boiling
 
 Boiling recipes process the input item using heat while consuming a portion of the liquid content, typically water.
