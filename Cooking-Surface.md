@@ -38,7 +38,7 @@ Sandwiches may required to be cooked or roasted to become an edible meal.
 
 #### Cooking Pot Mixes
 
-Cooking pot mixes are crafted when the special ingredient slot contains a [Cooking Pot](Cooking-Pot) that may contain liquid. The liquid inside the [Cooking Pot](Cooking-Pot) can be another cooking mix.
+Cooking pot mixes are crafted when the special ingredient slot contains a [Cooking Pot](Cooking-Pot) that may contain liquid. The liquid inside the [Cooking Pot](Cooking-Pot) can be another cooking pot mix.
 
 |Output|Special Ingredient|Main Ingredients|
 |---|---|---|
