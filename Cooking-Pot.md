@@ -20,12 +20,14 @@ The cooking pot processes recipes much like a Large Vessel does. The categories 
 
 Cooking recipes process the liquid content using heat without an input item for a period of time.
 
+Cooking pot mixes prepared with a [Cooking Surface](Cooking-Surface) are cooked this way.
+
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
-| Fish Soup | n/a | Fish and vegetable Mix | n/a | On | Medium | 2 |
-| Fish Stew | n/a | Fish and vegetable Mix | n/a | Off | Low | 4 |
-| Meat Soup | n/a | Meat and vegetable Mix  | n/a | On | Medium  | 2 |
-| Meat Stew | n/a | Meat and vegetable Mix  | n/a | Off  | Low | 4 |
+| Fish Soup | n/a | Fish And Vegetable Mix | n/a | On | Medium | 2 |
+| Fish Stew | n/a | Fish And Vegetable Mix | n/a | Off | Low | 4 |
+| Meat Soup | n/a | Meat And Vegetable Mix  | n/a | On | Medium  | 2 |
+| Meat Stew | n/a | Meat And Vegetable Mix  | n/a | Off  | Low | 4 |
 
 #### Boiling
 
