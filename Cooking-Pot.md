@@ -16,7 +16,7 @@ The cooking pot lid is a separate item that is placed on the cooking pot, and re
 
 The cooking pot processes recipes much like a Large Vessel does. The categories of available recipes are as follows:
 
-In order to process recipes that require heat, the cooking pot needs to be placed over a firepit that is part of a [Cooking Range](Cooking-Range).
+In order to process recipes that require heat, the cooking pot needs to be placed next to a lit firepit. A cooking pot placed next to a lit firepit can be moved closer or further away from the firepit to regulate the heat.
 
 #### Cooking
 
@@ -65,3 +65,7 @@ The process of fluid separation takes a substantial amount of time.
 |---|---|---|---|---|---|
 | Fish Oil + Fresh Water | n/a | Oily Fish Water | n/a | n/a | 48 |
 | Cream + Skimmed Milk | n/a | Milk | n/a | n/a | 48 |
+
+### Future features
+
+- It will be possible to use metal cooking pots combined with [Cooking Range](Cooking-Range) for more efficient cooking.
