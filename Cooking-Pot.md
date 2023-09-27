@@ -42,7 +42,9 @@ Dissolving recipes consume the input item to produce a new liquid. If another li
 
 #### Fluid Separation
 
-Fluid separation processes the liquid content into two separate liquids, moving the lighter one of the two to a separate layer at the very top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using a bowl before the rest of the liquid can be retrieved. The process of fluid separation takes a substantial amount of time.
+Fluid separation recipes process the input liquid content into two distinct liquids, moving the lighter one of the two to a separate layer at the very top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using a bowl before the rest of the liquid can be retrieved. 
+
+The process of fluid separation takes a substantial amount of time.
 
 | Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time (hours) |
 |---|---|---|---|---|---|
