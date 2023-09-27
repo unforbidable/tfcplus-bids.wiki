@@ -27,14 +27,14 @@ If the special ingredient slot is empty, a bowl must be present in one of the ex
 
 #### Sandwiches
 
-Sandwiches are crafted when the special ingredient slot contains an item, usually edible, that can be filled up with other food items. This can be a kind of bread, or large vegetable, or anything at all.
+Sandwiches are crafted when the special ingredient slot contains an item, usually edible, that can be filled up with other food items. This can be a kind of bread, or some hollowed out fruit or vegetable, or anything at all.
 
 |Output|Special Ingredient|Main Ingredients|
 |---|---|---|
 |Generic Sandwich|Bread|2-4 any food items|
 |Stuffed Pepper (Uncooked)|Pepper|2-4 any food items|
 
-Sandwiches may required to be cooked or roasted to become an edible meal.
+Sandwiches may require to be cooked in order to become an edible meal after crafting.
 
 #### Cooking Pot Mixes
 
