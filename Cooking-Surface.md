@@ -42,8 +42,8 @@ Cooking pot mixes are crafted when the special ingredient slot contains a [Cooki
 
 |Output|Special Ingredient|Main Ingredients|
 |---|---|---|
-| Fish + Vegetable Mix | Cooking Pot with Salt water | Fish + 1-3 vegetable items |
-| Meat + Vegetable Mix | Cooking Pot with Salt water | Non-fish meat + 1-3 vegetable items |
+| Cooking Pot with Fish + Vegetable Mix | Cooking Pot with Salt water | Fish + 1-3 vegetable items |
+| Cooking Pot with Meat + Vegetable Mix | Cooking Pot with Salt water | Non-fish meat + 1-3 vegetable items |
 
 Cooking pot mixes may first require being cooked inside the [Cooking Pot](Cooking-Pot) to become an edible meal and must be retrieved from the Cooking Pot with a bowl.
 
