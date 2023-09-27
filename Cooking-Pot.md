@@ -1,0 +1,46 @@
+### Description
+
+A cooking pot is a partial alternative to large vessel when it comes to cooking, mixing and separating fluids and items.
+
+### Crafting
+
+A clay cooking pot and lid can be crafted by knapping clay.
+
+Then fired in a kiln to become a ceramic cooking pot and lid.
+
+### Usage
+
+The cooking pot can contain a liquid substance and a solid item, and in addition, there is an slot for an accessory item. The fluid is visible, as well as the accessory item and the solid item, unless when the lid is placed on the cooking pot.
+
+The cooking pot lid is a separate item that is placed on the cooking pot, and removed as needed, instead of pressing a button in the UI.
+
+The cooking pot processes recipes much like a Large Vessel does. The categories of available recipes are as follows:
+
+#### Cooking
+
+Cooking recipes process the liquid content using heat without an input item for a period of time.
+
+#### Boiling
+
+Boiling recipes process the input item using heat while consuming a portion of the liquid content, typically water.
+
+#### Steaming
+
+Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is used as the accessory.
+
+#### Soaking
+
+Soaking recipes process the input item while consuming a portion of the liquid.
+
+#### Dissolving
+
+Dissolving recipes consume the input item to produce a new liquid. If another liquid is present in the cooking pot, the liquids will mix together.
+
+| Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time (hours) |
+|---|---|---|---|---|---|
+| Salt water | n/a | Fresh Water | 1x Salt | n/a | 1/6 |
+
+#### Liquid Separation
+
+Liquid separation processes the liquid content into two separate liquids, moving the lighter one of the two to the top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using a bowl, before the rest of the liquid can be retrieved.
+
