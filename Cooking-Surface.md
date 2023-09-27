@@ -32,4 +32,4 @@ Sandwiches are crafted when the special ingredient slot contains an item, usuall
 |Output|Special Ingredient|Main Ingredients|
 |---|---|---|
 |Generic Sandwich|Bread|2-4 any food items|
-|Uncooked Stuffed Pepper|Pepper|2-4 any food items|
+|Stuffed Pepper (Uncooked)|Pepper|2-4 any food items|
