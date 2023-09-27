@@ -44,3 +44,6 @@ Dissolving recipes consume the input item to produce a new liquid. If another li
 
 Liquid separation processes the liquid content into two separate liquids, moving the lighter one of the two to the top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using a bowl, before the rest of the liquid can be retrieved.
 
+| Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time (hours) |
+|---|---|---|---|---|---|
+| Fish Oil + Fresh Water | n/a | Oily Fish Water | n/a | n/a | 48 |
