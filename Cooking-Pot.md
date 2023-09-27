@@ -23,8 +23,8 @@ Cooking recipes process the liquid content using heat without an input item for 
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
 | Fish Soup | n/a | Fish and vegetable Mix | n/a | Off | Medium | 2 |
-| Meat Soup | n/a | Meat and vegetable Mix  | n/a | Off | Medium  | 2 |
 | Fish Stew | n/a | Fish and vegetable Mix | n/a | On | Low | 4 |
+| Meat Soup | n/a | Meat and vegetable Mix  | n/a | Off | Medium  | 2 |
 | Meat Stew | n/a | Meat and vegetable Mix  | n/a | On | Low | 4 |
 
 #### Boiling
@@ -34,6 +34,10 @@ Boiling recipes process the input item using heat while consuming a portion of t
 #### Steaming
 
 Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is used as the accessory.
+
+| Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
+|---|---|---|---|---|---|---|
+| n/a | Steamed Fish Meat | Water (250 mb) | Fish Meat | On | Low | 4 |
 
 #### Soaking
 
