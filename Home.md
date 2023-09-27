@@ -59,6 +59,9 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Ladder](Ladder)
 * [More Crops](Crops)
 * [More Fruit Trees](Fruit-Trees)
+* [Cooking Surface](Cooking-Surface)
+* [Cooking Pot](Cooking-Pot)
+* [Cooking Range](Cooking-Range)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
