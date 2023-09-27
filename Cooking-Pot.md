@@ -16,6 +16,8 @@ The cooking pot lid is a separate item that is placed on the cooking pot, and re
 
 The cooking pot processes recipes much like a Large Vessel does. The categories of available recipes are as follows:
 
+In order to process recipes that require heat, the cooking pot needs to be placed over a firepit that is part of a [Cooking Range](Cooking-Range).
+
 #### Cooking
 
 Cooking recipes process the liquid content using heat without an input item for a period of time.
