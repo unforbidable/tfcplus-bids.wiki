@@ -16,10 +16,20 @@ Crafting items using the Cooking Surface is recipe based.
 
 #### Salads
 
-Salads are crafted when the special ingredient slot is empty, or when it contains a bowl. If the special ingredient slot is empty, a bowl must be present in one of the extra ingredient slots instead. If the special ingredient slot contains a bowl, the bowl may contain a liquid. The liquid in the bowl will be used as an ingredient for the recipe.
+Salads are crafted when the special ingredient slot is empty, or when it contains a bowl. 
 
-|Output|Special|Main
+If the special ingredient slot is empty, a bowl must be present in one of the extra ingredient slots instead. If the special ingredient slot contains a bowl, the bowl may contain a liquid. The liquid in the bowl will be used as an ingredient for the recipe.
+
+|Output|Special Ingredient|Main Ingredients|
 |---|---|---|
-|Salad|Bowl|2-4 any food item|
-|Milk Cereal|Bowl (Milk)|Coarse flour + 1-3 any food item|
+|Generic Salad|Bowl|2-4 any food items|
+|Milk Cereal|Bowl (Milk)|Coarse flour + 1-3 any food items|
 
+#### Sandwiches
+
+Sandwiches are crafted when the special ingredient slot contains an item, usually edible, that can be filled up with other food items. This can be a kind of bread, or large vegetable, or anything at all.
+
+|Output|Special Ingredient|Main Ingredients|
+|---|---|---|
+|Generic Sandwich|Bread|2-4 any food items|
+|Uncooked Stuffed Pepper|Pepper|2-4 any food items|
