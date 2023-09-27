@@ -40,10 +40,11 @@ Dissolving recipes consume the input item to produce a new liquid. If another li
 |---|---|---|---|---|---|
 | Salt water | n/a | Fresh Water | 1x Salt | n/a | 1/6 |
 
-#### Liquid Separation
+#### Fluid Separation
 
-Liquid separation processes the liquid content into two separate liquids, moving the lighter one of the two to the top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using a bowl, before the rest of the liquid can be retrieved.
+Fluid separation processes the liquid content into two separate liquids, moving the lighter one of the two to a separate layer at the very top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using a bowl before the rest of the liquid can be retrieved. The process of fluid separation takes a substantial amount of time.
 
 | Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time (hours) |
 |---|---|---|---|---|---|
 | Fish Oil + Fresh Water | n/a | Oily Fish Water | n/a | n/a | 48 |
+| Cream + Skimmed Milk | n/a | Milk | n/a | n/a | 48 |
