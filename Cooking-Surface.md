@@ -23,7 +23,7 @@ If the special ingredient slot is empty, a bowl must be present in one of the ex
 |Output|Special Ingredient|Main Ingredients|
 |---|---|---|
 |Generic Salad|Bowl|2-4 any food items|
-|Milk Cereal|Bowl (Milk)|Coarse flour + 1-3 any food items|
+|Milk Cereal|Bowl (Milk)|Coarse flour + 1-3 any fruit or nut items|
 
 #### Sandwiches
 
