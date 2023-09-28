@@ -14,9 +14,11 @@ The cooking pot can contain a liquid substance and a solid item, and in addition
 
 The cooking pot lid is a separate item that is placed on the cooking pot, and removed as needed, instead of pressing a button in the UI.
 
-The cooking pot processes recipes much like a Large Vessel does. The categories of available recipes are as follows:
+In order to process recipes that require heat, the ceramic cooking pot needs to be placed next to a lit firepit, and moved to the edge of the firepit by right clicking the ground. Depending on the fuel used the heat level can be either LOW or MEDIUM.
 
-In order to process recipes that require heat, the cooking pot needs to be placed next to a lit firepit. A cooking pot placed next to a lit firepit can be moved closer or further away from the firepit to regulate the heat.
+The cooking pot processes recipes much like a Large Vessel with slight differences.
+
+When the conditions change and a recipe becomes invalid (lid removed, insufficient or too much heat) the progress is paused and will resume once the conditions are met again. However, if only minimal progress has been made, the progress is reset. This prevents locking in recipes that might partially overlap with others, while the player is still setting up the cooking conditions. For the same reason, there is a certain delay after the last change has been made before the recipe progress starts. When the input item or input fluid changes, the progress is reset as well.
 
 #### Cooking
 
@@ -68,4 +70,4 @@ The process of fluid separation takes a substantial amount of time.
 
 ### Future features
 
-- It will be possible to use metal cooking pots combined with [Cooking Range](Cooking-Range) for more efficient cooking.
+- It will be possible to use metal cooking pots combined with [Cooking Range](Cooking-Range) for more efficient cooking and enabling HIGH heat level cooking.
