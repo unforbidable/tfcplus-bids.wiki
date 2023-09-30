@@ -62,6 +62,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Cooking Surface](Cooking-Surface)
 * [Cooking Pot](Cooking-Pot)
 * [Cooking Range](Cooking-Range)
+* [Cooking Stone](Cooking-Stone)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
