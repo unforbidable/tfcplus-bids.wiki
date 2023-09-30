@@ -61,7 +61,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [More Fruit Trees](Fruit-Trees)
 * [Cooking Prep Surface](Cooking-Prep-Surface)
 * [Cooking Pot](Cooking-Pot)
-* [Cooking Range](Cooking-Range)
+* [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
 
 ### Discontinued features
