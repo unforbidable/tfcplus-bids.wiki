@@ -1,12 +1,12 @@
 ### Description
 
-A cooking range is a multi block structure that can be used to provide regulated heat to a [Cooking Pot](Cooking-Pot) prior to building a stove.
+A cooking rack is a multi block structure that can be used to provide regulated heat to a [Cooking Pot](Cooking-Pot) prior to building a stove.
 
 ### Construction
 
 Craft a wooden cooking rack by combining two wooden poles and two wooden spears togehter in your crafting grid.
 
-Right click the ground next to a firepit while holding the cooking rack to construct the cooking range. The location of the firepit determines the position of the cooking range at the time of building only and it can be moved afterwards.
+Right click the ground next to a firepit while holding the cooking rack to place it. The location of the firepit determines the position of the cooking range at the time of building only and it can be moved afterwards.
 
 ### Usage
 
@@ -16,4 +16,4 @@ Place the cooking pot on the Cooking Rack in one of three positions to allow hea
 
 ### Future features
 
-- It will be possible to build a cooking range using metal poles which will be able to span 3 blocks and support two cooking pots at a time.
+- It will be possible to build a cooking rack using metal poles which will be able to span 3 blocks and support two cooking pots at a time.
