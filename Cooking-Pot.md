@@ -24,7 +24,7 @@ When the conditions change and a recipe becomes invalid (lid removed, insufficie
 
 Cooking recipes process the liquid content using heat without an input item for a period of time.
 
-Cooking pot mixes prepared with a [Cooking Prep Surface](Cooking-Prep-Surface) are cooked this way.
+Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface are cooked this way.
 
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
