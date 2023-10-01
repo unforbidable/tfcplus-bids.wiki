@@ -1,6 +1,6 @@
 ### Description
 
-A cooking pot is a partial alternative to large vessel with additional features for cooking, mixing and separating fluids and items.
+A cooking pot is a partial alternative to large vessel with additional features mainly focused on cooking, mixing and separating fluids and items.
 
 ### Crafting
 
@@ -56,6 +56,12 @@ Dissolving recipes consume the input item to produce a new liquid. If another li
 | Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time (hours) |
 |---|---|---|---|---|---|
 | Salt water | n/a | Fresh Water | 1x Salt | n/a | 1/6 |
+
+#### Solidifying
+
+Solidifying recipes consume liquid to craft a solid item.
+
+Cheese is crafted this way.
 
 #### Fluid Separation
 
