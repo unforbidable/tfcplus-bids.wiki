@@ -14,7 +14,7 @@ The cooking pot can contain a liquid substance and a solid item, and in addition
 
 The cooking pot lid is a separate item that is placed on the cooking pot, and removed as needed, instead of pressing a button in the UI.
 
-In order to process recipes that require heat, the ceramic cooking pot needs to be placed next to a lit firepit, and moved to the edge of the firepit by right clicking the ground. Depending on the fuel used the heat level can be either LOW or MEDIUM.
+In order to process recipes that require heat, the ceramic cooking pot needs to be placed next to a lit firepit, and moved to the edge of the firepit by right clicking the ground. Depending on the fuel used in the firepit the heat level can be either LOW or MEDIUM.
 
 The cooking pot processes recipes much like a Large Vessel with slight differences.
 
@@ -37,13 +37,17 @@ Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface are cooke
 
 Boiling recipes process the input item using heat while consuming a portion of the liquid content, typically water.
 
+Any uncooked food item can be cooked in fresh water or salt water, receiving the Cooked status and Cooked level depending on the cooking time, but no higher than Well Done.
+
 #### Steaming
 
 Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is used as the accessory.
 
+Any uncooked food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time, but no higher than Well Done.
+
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
-| n/a | Steamed Fish Meat | Water (250 mB) | Fish Meat | On | Low | 4 |
+| n/a | Fish Meat (Steamed) | Water (250 mB) | Fish Meat | On | Low | 4 |
 
 #### Soaking
 
