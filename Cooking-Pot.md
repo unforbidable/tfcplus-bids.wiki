@@ -37,13 +37,13 @@ Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface are cooke
 
 Boiling recipes process the input item using heat while consuming a portion of the liquid content, typically water.
 
-Any uncooked food item can be cooked in fresh water or salt water, receiving the Cooked status and Cooked level depending on the cooking time, but no higher than Well Done.
+Any simple food item can be cooked in fresh water or salt water, receiving the Cooked status and Cooked level depending on the cooking time, but no higher than Well Done.
 
 #### Steaming
 
-Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is used as the accessory.
+Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is placed as the accessory inside the cooking pot.
 
-Any uncooked food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time, but no higher than Well Done.
+Any simple food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time, but no higher than Well Done.
 
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
