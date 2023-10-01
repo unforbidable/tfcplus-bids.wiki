@@ -65,7 +65,7 @@ Dissolving recipes consume the input item to produce a new liquid. If another li
 
 #### Solidifying
 
-Solidifying recipes consume liquid to craft a solid item.
+Solidifying recipes consume input liquid to craft a solid item.
 
 Cheese is crafted this way.
 
