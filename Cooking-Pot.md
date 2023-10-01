@@ -39,6 +39,8 @@ Boiling recipes process the input item using heat while consuming a portion of t
 
 Any simple food item can be cooked in fresh water or salt water, receiving the Cooked status and Cooked level depending on the cooking time, but no higher than Well Done.
 
+Boiling in salt water enhances the saltiness of the cooked food.
+
 #### Steaming
 
 Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is placed as the accessory inside the cooking pot.
@@ -76,7 +78,7 @@ The process of fluid separation takes a substantial amount of time.
 | Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time (hours) |
 |---|---|---|---|---|---|
 | Fish Oil + Fresh Water | n/a | Oily Fish Water | n/a | n/a | 48 |
-| Cream + Skimmed Milk | n/a | Milk | n/a | n/a | 48 |
+| Cream 250 mB + Skimmed Milk 4750 mB | n/a | Milk 5000 mB | n/a | n/a | 48 |
 
 ### Future features
 
