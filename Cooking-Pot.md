@@ -37,15 +37,17 @@ Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface are cooke
 
 Boiling recipes process the input item using heat while consuming a portion of the liquid content, typically water.
 
-Any simple food item can be cooked in fresh water or salt water, receiving the Cooked status and Cooked level depending on the cooking time, but no higher than Well Done.
+Any simple food item can be cooked in fresh water or salt water, receiving the Cooked status as well as Boiled status and Cooked level depending on the cooking time, but no higher than Well Done.
 
-Boiling in salt water enhances the saltiness of the cooked food.
+Boiling in salt water enhances the saltiness of the cooked food. Boiling in fresh water reduces the over taste.
 
 #### Steaming
 
 Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is placed as the accessory inside the cooking pot.
 
 Any simple food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time, but no higher than Well Done.
+
+Steaming does not change the taste profile of the food.
 
 | Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
 |---|---|---|---|---|---|---|
@@ -79,6 +81,12 @@ The process of fluid separation takes a substantial amount of time.
 |---|---|---|---|---|---|
 | Fish Oil + Fresh Water | n/a | Oily Fish Water | n/a | n/a | 48 |
 | Cream 250 mB + Skimmed Milk 4750 mB | n/a | Milk 5000 mB | n/a | n/a | 48 |
+
+### Fluid mixing
+
+Fluid mixing recipes merges two input fluids together. The primary liquid needs to be added into the cooking pot. The secondary liquid is delivered by using a fluid container (such as a bottle) on the cooking pot. As long as the rario is correct and there is sufficient room in the cooking pot, the output liquid is crafted and placed inside the cooking pot instantly.
+
+Containers that support partial volume can be partially emptied to provide the secondary liquid. Containers that do not support partial volume must hold the exact amount of liquid required.
 
 ### Future features
 
