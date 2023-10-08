@@ -22,7 +22,7 @@ When the conditions change and a recipe becomes invalid (lid removed, insufficie
 
 Cooking pot will retain all of its content when broken and picked up, even without a lid.
 
-There is no direct way to empty a cooking pot. Liquids need to be removed using other containers, such as large vessels.
+There is no direct way to empty a cooking pot. Liquids need to be removed using other containers, such as bottles and large vessels.
 
 #### Cooking
 
