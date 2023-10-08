@@ -81,9 +81,9 @@ Soaking recipes process the input item while consuming some amount of the liquid
 
 Dissolving recipes consume the input item to craft a new liquid from an existing liquid.
 
-| Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time |
-|---|---|---|---|---|---|
-| Salt water 500 mB | n/a | Fresh Water 500 mB | 1x Salt | n/a | 20 |
+| Output Liquid | Input Liquid | Input Item | Heat | Time |
+|---|---|---|---|---|
+| Salt water 500 mB | Fresh Water 500 mB | 1x Salt | n/a | 20 |
 
 #### Solidifying
 
