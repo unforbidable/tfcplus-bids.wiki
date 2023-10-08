@@ -95,7 +95,7 @@ Solidifying recipes consume input liquid to craft a solid item.
 
 #### Melting
 
-Melting recipes consume input sloid item to craft output liquid. 
+Melting recipes consume solid input items to craft a new liquid. 
 
 | Output Liquid | Input Item| Heat | Time |
 |---|---|---|---|
