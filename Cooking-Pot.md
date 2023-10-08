@@ -61,7 +61,7 @@ Steaming recipes process the input item using heat while consuming a portion of 
 
 Any cookable raw food item can be boiled in fresh water or salt water, receiving the Cooked status as well as Boiled status and Cooked level depending on the cooking time. Any cookable raw food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time.
 
-With LOW heat level the cooked level cannot exceed Medium for meat and Light for fruit and vegetable. With MEDIUM heat level the cooked level cannot exceed Well Done for meat and Medium for fruit and vegetable.
+With LOW heat level the cooked level cannot exceed Medium for meat and Light for fruit and vegetable. With MEDIUM heat level the cooked level cannot exceed Well Done for meat and Medium for fruit and vegetable. Heat level also affects the speed of boiling and steaming.
 
 Boiling in salt water enhances the saltiness of the cooked food. Boiling in fresh water slightly reduces the overall taste. Steaming does not change the taste profile of the food.
 
