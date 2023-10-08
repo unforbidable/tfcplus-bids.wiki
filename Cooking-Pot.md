@@ -12,17 +12,33 @@ Then fired in a kiln to become a ceramic cooking pot and lid.
 
 The cooking pot can contain a liquid substance and a solid item, and in addition, there is an slot for an accessory item. The fluid is visible, as well as the accessory item and the solid item, unless when the lid is placed on the cooking pot.
 
-The cooking pot lid is a separate item that is placed on the cooking pot, and removed as needed, instead of pressing a button in the UI.
+The cooking pot lid is a separate item that can be placed on top of the cooking pot, and removed as needed, instead of pressing a button in the UI. Shift right click the cooking pot with an empty hand to remove the lid.
 
-In order to process recipes that require heat, the ceramic cooking pot needs to be placed next to a lit firepit, and moved to the edge of the firepit by right clicking the ground. Depending on the fuel used in the firepit the heat level can be either LOW or MEDIUM.
+Similarly an accessory can be placed on the cooking pot. Currently only Steaming Mesh exists as an accessory. Input items are placed on top of the accessory, so if the cooking pot already contains an input item, accessory cannot be placed, or removed. Shift right click the cooking pot with an empty hand to remove the accessory.
+
+Cooking pot will retain all of its content when broken and picked up, even without a lid placed.
+
+#### Solid ingredients
+
+Input item can be placed either inside the cooking pot or on top of the accessory. When placing a stack of items, such as salt when making salt water, the exact amount that is required for the recipe will be placed if possible. Sometimes, depending on the recipe, more items can be added to an existing stack of items, such as resin when making pitch. Shift right click the cooking pot with an empty hand to remove then input item. If a stack of items is present, the whole stack is removed at a time.
+
+#### Liquid ingredients
+
+Liquids can be added and removed using any item container and large vessel.
+
+Without any UI, there is no direct way to empty the liquid from a cooking pot while it is placed on the ground. While the cooking pot is placed on the ground, liquids can to be removed using other containers, such as bottles and large vessels.
+
+To empty the liquids from a cooking pot, first break it to pick it up, then craft in. This action clears out any liquid that may be present in the cooking pot and the liquid is lost forever. If the cooking pot had a lid, any accessory or an input item, those will remain inside the cooking pot.
+
+#### Recipes
 
 The cooking pot processes recipes much like a Large Vessel with slight differences.
 
+In order to process recipes that require heat, the cooking pot needs to be placed next to a lit firepit, and moved to the edge of the firepit by right clicking the ground. Depending on the fuel used in the firepit the heat level can be either LOW or MEDIUM.
+
 When the conditions change and a recipe becomes invalid (lid removed, insufficient or too much heat) the progress is paused and will resume once the conditions are met again. However, if only minimal progress has been made, the progress is reset. This prevents locking in recipes that might partially overlap with others, while the player is still setting up the cooking conditions. For the same reason, there is a certain delay after the last change has been made before the recipe progress starts. When the input item or input fluid changes, the progress is reset as well.
 
-Cooking pot will retain all of its content when broken and picked up, even without a lid.
-
-There is no direct way to empty a cooking pot. Liquids need to be removed using other containers, such as bottles and large vessels.
+When a cooking pot is broken and picked up, any recipe progress is reset.
 
 #### Cooking
 
