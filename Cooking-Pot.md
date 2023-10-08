@@ -93,6 +93,17 @@ Solidifying recipes consume input liquid to craft a solid item.
 |---|---|---|---|
 | Salt 1x | Salt water 500 mB | LOW-HIGH | 750 |
 
+#### Melting
+
+Melting recipes consume input sloid item to craft output liquid. 
+
+| Output Liquid | Input Item| Heat | Time |
+|---|---|---|---|
+| Pitch 500 mB | Resin 1x | LOW-HIGH | 750 |
+| Wax 300 mB | Salt 1x | LOW-HIGH | 750 |
+| Fresh water 200 mB | Snowball 1x | LOW-HIGH | 200 |
+| Fresh water 200 mB | Snowball 1x | NONE | 1000 |
+
 #### Fluid Separation
 
 Fluid separation recipes process the input liquid content into two distinct liquids, moving the lighter one of the two to a separate layer at the very top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using a bowl before the rest of the liquid can be retrieved. 
