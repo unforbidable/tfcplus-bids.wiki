@@ -53,45 +53,45 @@ Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface are cooke
 | Meat Soup | n/a | Meat + Vegetable Mix  | n/a | On | Medium  | 2 |
 | Meat Stew | n/a | Meat + Vegetable Mix  | n/a | Off  | Low | 4 |
 
-#### Boiling
+#### Boiling and Steaming
 
 Boiling recipes process the input item using heat while consuming a portion of the liquid content, typically water.
 
-Any cookable raw food item can be boiled in fresh water or salt water, receiving the Cooked status as well as Boiled status and Cooked level depending on the cooking time.  
+Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is placed as the accessory inside the cooking pot.
+
+Any cookable raw food item can be boiled in fresh water or salt water, receiving the Cooked status as well as Boiled status and Cooked level depending on the cooking time. Any cookable raw food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time.
 
 With LOW heat level the cooked level cannot exceed Medium for meat and Light for fruit and vegetable. With MEDIUM heat level the cooked level cannot exceed Well Done for meat and Medium for fruit and vegetable.
 
-Boiling in salt water enhances the saltiness of the cooked food. Boiling in fresh water slightly reduces the overall taste.
+Boiling in salt water enhances the saltiness of the cooked food. Boiling in fresh water slightly reduces the overall taste. Steaming does not change the taste profile of the food.
 
-#### Steaming
-
-Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is placed as the accessory inside the cooking pot.
-
-Any cookable raw food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time.
-
-Steaming does not change the taste profile of the food.
-
-| Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
-|---|---|---|---|---|---|---|
-| n/a | Fish Meat (Steamed) | Water (250 mB) | Fish Meat | On | Low | 4 |
+Boiled and steamed food will cool down after a while if they are kept in the cooking pot without a heat source.
 
 #### Soaking
 
-Soaking recipes process the input item while consuming a portion of the liquid.
+Soaking recipes process the input item while consuming some amount of the liquid.
+
+| Output Item | Input Item| Input Liquid | Heat | Time |
+|---|---|---|---|---|
+| Torch | Stick | Pitch 50 mB | n/a | Instant |
+| Unfinished Waterskin | Leather Bag | Pitch 250 mB | n/a | Instant |
+| Candle | String | Wax 200 mB | n/a | Instant |
 
 #### Dissolving
 
 Dissolving recipes consume the input item to craft a new liquid from an existing liquid.
 
-| Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time (hours) |
+| Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time |
 |---|---|---|---|---|---|
-| Salt water 500 mB | n/a | Fresh Water 500 mB | 1x Salt | n/a | 1/6 |
+| Salt water 500 mB | n/a | Fresh Water 500 mB | 1x Salt | n/a | 20 |
 
 #### Solidifying
 
 Solidifying recipes consume input liquid to craft a solid item.
 
-Cheese is crafted this way.
+| Output Item | Input Liquid | Heat | Time |
+|---|---|---|---|
+| Salt 1x | Salt water 500 mB | LOW-HIGH | 750 |
 
 #### Fluid Separation
 
@@ -99,10 +99,10 @@ Fluid separation recipes process the input liquid content into two distinct liqu
 
 The process of fluid separation takes a substantial amount of time.
 
-| Output Liquid | Output Item | Input Liquid | Input Item | Heat | Time (hours) |
-|---|---|---|---|---|---|
-| Fish Oil + Fresh Water | n/a | Oily Fish Water | n/a | n/a | 48 |
-| Cream 250 mB + Skimmed Milk 4750 mB | n/a | Milk 5000 mB | n/a | n/a | 48 |
+| Top Output Liquid | Bottom Output Liquid | Input Liquid | Heat | Time |
+|---|---|---|---|---|
+| Fish Oil 250 mB | Fresh Water 4750 mB | Oily Fish Water | n/a | 24 hours |
+| Cream 250 mB | Skimmed Milk 4750 mB | Milk 5000 mB | n/a | 24 hours |
 
 ### Fluid mixing
 
