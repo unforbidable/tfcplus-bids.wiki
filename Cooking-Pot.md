@@ -115,9 +115,9 @@ The process of fluid separation takes a substantial amount of time.
 | Fish Oil 250 mB | Fresh Water 4750 mB | Oily Fish Water | n/a | 24 hours |
 | Cream 250 mB | Skimmed Milk 4750 mB | Milk 5000 mB | n/a | 24 hours |
 
-### Fluid mixing
+#### Fluid Mixing
 
-Fluid mixing recipes merges two input fluids together. The primary liquid needs to be added into the cooking pot. The secondary liquid is delivered by using a fluid container (such as a bottle) on the cooking pot. As long as the rario is correct and there is sufficient room in the cooking pot, the output liquid is crafted and placed inside the cooking pot instantly.
+Fluid mixing recipes merges two input fluids together. The primary liquid needs to be added into the cooking pot. The secondary liquid is delivered by using a fluid container (such as a bottle) on the cooking pot. As long as the ratio is correct and there is sufficient room in the cooking pot, the output liquid is crafted and placed inside the cooking pot instantly.
 
 Containers that support partial volume can be partially emptied to provide the secondary liquid. Containers that do not support partial volume must hold the exact amount of liquid required.
 
