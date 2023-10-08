@@ -112,7 +112,7 @@ The process of fluid separation takes a substantial amount of time.
 
 | Top Output Liquid | Bottom Output Liquid | Input Liquid | Heat | Time |
 |---|---|---|---|---|
-| Fish Oil 250 mB | Fresh Water 4750 mB | Oily Fish Water | n/a | 24 hours |
+| Fish Oil 250 mB | Fresh Water 4750 mB | Oily Fish Water 5000 mB | n/a | 24 hours |
 | Cream 250 mB | Skimmed Milk 4750 mB | Milk 5000 mB | n/a | 24 hours |
 
 #### Fluid Mixing
@@ -120,6 +120,14 @@ The process of fluid separation takes a substantial amount of time.
 Fluid mixing recipes merges two input fluids together. The primary liquid needs to be added into the cooking pot. The secondary liquid is delivered by using a fluid container (such as a bottle) on the cooking pot. As long as the ratio is correct and there is sufficient room in the cooking pot, the output liquid is crafted and placed inside the cooking pot instantly.
 
 Containers that support partial volume can be partially emptied to provide the secondary liquid. Containers that do not support partial volume must hold the exact amount of liquid required.
+
+Any amount of fluids can be mixed as long as the ratio is correct. For example, for the common ratio of 9:1 the following amounts are valid: 4500 + 500 => 5000, 2250 + 250 => 2500, 900 + 100 => 1000 and so on. However, the limitation however is having containers that can provide these exact amounts.
+
+| Output Liquid | Primary Input Liquid | Secondary Item Liquid | Heat | Time |
+|---|---|---|---|---|
+| Honey Water 10 mB | Fresh Water 9 mB | Honey 1 mB | n/a | Instant |
+| Brine 10 mB | Salt Water 9 mB | Vinegar 1 mB | n/a | Instant |
+| Milk + Vinegar Mix 10 mB | Milk 9 mB | Vinegar 1 mB | n/a | Instant |
 
 ### Future features
 
