@@ -20,6 +20,10 @@ The cooking pot processes recipes much like a Large Vessel with slight differenc
 
 When the conditions change and a recipe becomes invalid (lid removed, insufficient or too much heat) the progress is paused and will resume once the conditions are met again. However, if only minimal progress has been made, the progress is reset. This prevents locking in recipes that might partially overlap with others, while the player is still setting up the cooking conditions. For the same reason, there is a certain delay after the last change has been made before the recipe progress starts. When the input item or input fluid changes, the progress is reset as well.
 
+Cooking pot will retain all of its content when broken and picked up, even without a lid.
+
+There is no direct way to empty a cooking pot. Liquids need to be removed using other containers, such as large vessels.
+
 #### Cooking
 
 Cooking recipes process the liquid content using heat without an input item for a period of time.
@@ -37,15 +41,17 @@ Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface are cooke
 
 Boiling recipes process the input item using heat while consuming a portion of the liquid content, typically water.
 
-Any simple food item can be cooked in fresh water or salt water, receiving the Cooked status as well as Boiled status and Cooked level depending on the cooking time, but no higher than Well Done.
+Any cookable raw food item can be boiled in fresh water or salt water, receiving the Cooked status as well as Boiled status and Cooked level depending on the cooking time.  
 
-Boiling in salt water enhances the saltiness of the cooked food. Boiling in fresh water reduces the over taste.
+With LOW heat level the cooked level cannot exceed Medium for meat and Light for fruit and vegetable. With MEDIUM heat level the cooked level cannot exceed Well Done for meat and Medium for fruit and vegetable.
+
+Boiling in salt water enhances the saltiness of the cooked food. Boiling in fresh water slightly reduces the overall taste.
 
 #### Steaming
 
 Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is placed as the accessory inside the cooking pot.
 
-Any simple food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time, but no higher than Well Done.
+Any cookable raw food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time.
 
 Steaming does not change the taste profile of the food.
 
