@@ -6,6 +6,9 @@ A cooking pot is a partial alternative to large vessel with additional features 
 
 A clay cooking pot and lid can be crafted by knapping clay.
 
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/96af36e3-5e1d-4396-b1e9-43dbdf059004)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/fc7e1ff9-acef-493f-954e-78018b590fbd)
+
 Then fired in a kiln to become a ceramic cooking pot and lid.
 
 ### Usage
