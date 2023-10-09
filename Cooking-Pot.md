@@ -87,7 +87,7 @@ Dissolving recipes consume the input item to craft a new liquid from an existing
 
 Solidifying recipes consume input liquid to craft a solid item.
 
-When making cheese, a non diary food item can be added for infusion as the input item. The weigh must not exceed 10oz per 5000mb of curled milk.
+When making cheese, a non diary food item can be added for infusion as the input item. The weigh must not exceed 2oz per 1000mb of curdled milk.
 
 | Output Item | Input Liquid | Heat | Time |
 |---|---|---|---|
@@ -107,14 +107,14 @@ Melting recipes consume solid input items to craft a new liquid.
 
 #### Fluid Separation
 
-Fluid separation recipes process the input liquid content into two distinct liquids, moving the lighter one of the two to a separate layer at the very top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using a bowl before the rest of the liquid can be retrieved. 
+Fluid separation recipes process the input liquid content into two distinct liquids, moving the lighter one of the two to a separate layer at the very top of the cooking pot. The lighter liquid needs to be removed from the cooking pot using an empty container before the rest of the liquid can be retrieved. 
 
 The process of fluid separation takes a substantial amount of time.
 
 | Top Output Liquid | Bottom Output Liquid | Input Liquid | Heat | Time |
 |---|---|---|---|---|
-| Fish Oil 250 mB | Fresh Water 4750 mB | Oily Fish Water 5000 mB | n/a | 24 hours |
-| Cream 250 mB | Skimmed Milk 4750 mB | Milk 5000 mB | n/a | 24 hours |
+| Fish Oil 50 mB | Fresh Water 950 mB | Oily Fish Water 1000 mB | n/a | 24 hours |
+| Cream 50 mB | Skimmed Milk 950 mB | Milk 1000 mB | n/a | 24 hours |
 
 #### Fluid Mixing
 
