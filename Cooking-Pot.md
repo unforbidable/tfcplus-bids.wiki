@@ -89,9 +89,12 @@ Dissolving recipes consume the input item to craft a new liquid from an existing
 
 Solidifying recipes consume input liquid to craft a solid item.
 
+When making cheese, a non diary food item can be added for infusion as the input item. The weigh must not exceed 10oz per 5000mb of curled milk.
+
 | Output Item | Input Liquid | Heat | Time |
 |---|---|---|---|
 | Salt 1x | Salt water 500 mB | LOW-HIGH | 750 |
+| Cheese 16oz | Curdled Milk 1000 mB | NONE | 8000 |
 
 #### Melting
 
