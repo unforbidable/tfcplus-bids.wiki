@@ -51,19 +51,27 @@ Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface are cooke
 | Meat Soup | n/a | Meat + Vegetable Mix  | n/a | On | Medium  | 2 |
 | Meat Stew | n/a | Meat + Vegetable Mix  | n/a | Off  | Low | 4 |
 
-#### Boiling and Steaming
+#### Boiling
 
 Boiling recipes process the input item using heat while consuming a portion of the liquid content, typically water.
 
+Any cookable raw food item can be boiled in fresh water or salt water, receiving the Cooked status as well as Boiled status and Cooked level depending on the cooking time. 
+
+With LOW heat level the cooked level cannot exceed Medium for meat and Light for fruit and vegetable. With MEDIUM heat level the cooked level cannot exceed Well Done for meat and Medium for fruit and vegetable. The heat level also affects the speed of boiling.
+
+Boiling in salt water enhances the saltiness of the cooked food. Boiling in fresh water slightly reduces the overall taste. 
+
+Boiled food will cool down after a while if they are kept in the cooking pot without a heat source.
+
+#### Steaming
+
 Steaming recipes process the input item using heat while consuming a portion of the liquid, typically water, when a steaming mesh is placed as the accessory inside the cooking pot.
 
-Any cookable raw food item can be boiled in fresh water or salt water, receiving the Cooked status as well as Boiled status and Cooked level depending on the cooking time. Any cookable raw food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time.
+Any cookable raw food item can be steamed in fresh water, receiving the Cooked status as well as the Steamed status, and Cooked level depending on the cooking time. The cooked level cannot exceed Medium for meat and Light for fruit and vegetable. The heat level affects the speed of steaming.
 
-With LOW heat level the cooked level cannot exceed Medium for meat and Light for fruit and vegetable. With MEDIUM heat level the cooked level cannot exceed Well Done for meat and Medium for fruit and vegetable. Heat level also affects the speed of boiling and steaming.
+Steaming does not change the taste profile of the food.
 
-Boiling in salt water enhances the saltiness of the cooked food. Boiling in fresh water slightly reduces the overall taste. Steaming does not change the taste profile of the food.
-
-Boiled and steamed food will cool down after a while if they are kept in the cooking pot without a heat source.
+Steamed food will cool down after a while if they are kept in the cooking pot without a heat source.
 
 #### Soaking
 
