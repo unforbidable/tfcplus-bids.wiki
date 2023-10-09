@@ -28,7 +28,8 @@ Devices -
 [Saddle Quern](Saddle-Quern),
 [Stone Press](Stone-Press),
 [Clay Lamp](Clay-Lamp),
-[Wall Hook](Wall-Hook)
+[Wall Hook](Wall-Hook),
+[Cooking Pot](Cooking-Pot)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
