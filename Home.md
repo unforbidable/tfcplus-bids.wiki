@@ -49,6 +49,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Bucket and Rope](Bucket-and-Rope)
 * [Large Bowl](Large-Bowl)
 * [Unfinished Anvil](Unfinished-Anvil)
+* [Cooking Pot](Cooking-Pot)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -60,7 +61,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [More Crops](Crops)
 * [More Fruit Trees](Fruit-Trees)
 * [Cooking Prep](Cooking-Prep)
-* [Cooking Pot](Cooking-Pot)
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
 
