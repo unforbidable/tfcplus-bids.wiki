@@ -45,14 +45,15 @@ When a cooking pot is broken and picked up, any recipe progress is reset.
 
 Cooking recipes process the liquid content using heat without an input item for a period of time.
 
-Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface are cooked this way.
+Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface will cooked this way.
 
-| Output Liquid | Output Item | Input Liquid | Input Item | Lid | Heat | Time (hours) |
-|---|---|---|---|---|---|---|
-| Fish Soup | n/a | Fish + Vegetable Mix | n/a | On | Medium | 2 |
-| Fish Stew | n/a | Fish + Vegetable Mix | n/a | Off | Low | 4 |
-| Meat Soup | n/a | Meat + Vegetable Mix  | n/a | On | Medium  | 2 |
-| Meat Stew | n/a | Meat + Vegetable Mix  | n/a | Off  | Low | 4 |
+#### Resting
+
+Resting recipes process the liquid content without using heat for a period of time.
+
+| Output Fluid | Input Liquid | Time |
+|---|---|---|
+| Curdled Milk 1 mB | Milk + Vinegar Mix 1 mB | 8000 |
 
 #### Boiling
 
