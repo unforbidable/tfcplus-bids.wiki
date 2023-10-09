@@ -80,7 +80,7 @@ Soaking recipes process the input item while consuming some amount of the liquid
 | Output Item | Input Item| Input Liquid | Heat | Time |
 |---|---|---|---|---|
 | Torch | Stick | Pitch 50 mB | n/a | Instant |
-| Unfinished Waterskin | Leather Bag | Pitch 250 mB | n/a | Instant |
+| Unfinished Waterskin | Leather Bag | Pitch 250 mB | n/a | 100 |
 | Candle | String | Wax 200 mB | n/a | Instant |
 
 #### Dissolving
