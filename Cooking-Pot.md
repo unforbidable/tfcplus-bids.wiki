@@ -53,7 +53,7 @@ Resting recipes process the liquid content without using heat for a period of ti
 
 | Output Fluid | Input Liquid | Time |
 |---|---|---|
-| Curdled Milk 1 mB | Milk + Vinegar Mix 1 mB | 8000 |
+| Curdled Milk 1 mB | Milk + Vinegar Mix 1 mB | 8 hours |
 
 #### Boiling
 
@@ -84,7 +84,7 @@ Soaking recipes process the input item while consuming some amount of the liquid
 | Output Item | Input Item| Input Liquid | Heat | Time |
 |---|---|---|---|---|
 | Torch | Stick | Pitch 50 mB | n/a | Instant |
-| Unfinished Waterskin | Leather Bag | Pitch 250 mB | n/a | 100 |
+| Unfinished Waterskin | Leather Bag | Pitch 250 mB | n/a | 1/10 hour |
 | Candle | String | Wax 200 mB | n/a | Instant |
 
 #### Dissolving
@@ -103,8 +103,8 @@ When making cheese, a non diary food item can be added for infusion as the input
 
 | Output Item | Input Liquid | Heat | Time |
 |---|---|---|---|
-| Salt 1x | Salt water 500 mB | LOW-HIGH | 750 |
-| Cheese 16oz | Curdled Milk 1000 mB | NONE | 8000 |
+| Salt 1x | Salt water 500 mB | LOW-HIGH | 3/4 hour |
+| Cheese 16oz | Curdled Milk 1000 mB | NONE | 8 hours |
 
 #### Melting
 
@@ -113,9 +113,9 @@ Melting recipes consume solid input items to craft a new liquid.
 | Output Liquid | Input Item| Heat | Time |
 |---|---|---|---|
 | Pitch 500 mB | Resin 1x | LOW-HIGH | 750 |
-| Wax 300 mB | Empty honeycomn 1x | LOW-HIGH | 750 |
-| Fresh water 200 mB | Snowball 1x | LOW-HIGH | 200 |
-| Fresh water 200 mB | Snowball 1x | NONE | 1000 |
+| Wax 300 mB | Empty honeycomn 1x | LOW-HIGH | 3/4 hour |
+| Fresh water 200 mB | Snowball 1x | LOW-HIGH | 1/5 hour |
+| Fresh water 200 mB | Snowball 1x | NONE | 1 hour |
 
 #### Fluid Separation
 
