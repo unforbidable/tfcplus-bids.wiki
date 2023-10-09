@@ -112,7 +112,7 @@ Melting recipes consume solid input items to craft a new liquid.
 
 | Output Liquid | Input Item| Heat | Time |
 |---|---|---|---|
-| Pitch 500 mB | Resin 1x | LOW-HIGH | 750 |
+| Pitch 500 mB | Resin 1x | LOW-HIGH | 3/4 hour |
 | Wax 300 mB | Empty honeycomn 1x | LOW-HIGH | 3/4 hour |
 | Fresh water 200 mB | Snowball 1x | LOW-HIGH | 1/5 hour |
 | Fresh water 200 mB | Snowball 1x | NONE | 1 hour |
