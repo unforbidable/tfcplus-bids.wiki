@@ -6,9 +6,7 @@ Porridge is simple food that enables consuming grain without the loss of nutriti
 
 First crush any grain type into [Coarse Flour](Coarse-Flour) using the [Saddle Quern](Saddle-Quern).
 
-Then cook the [Coarse Flour](Coarse-Flour) in a sealed large ceramic vessel on a firepit.
-
-![PorridgeRecipe](https://user-images.githubusercontent.com/14938119/188456538-944a69a2-1916-4983-b498-288ebed03b90.png)
+Then cook the [Coarse Flour](Coarse-Flour) in a [Cooking Pot](Cooking-Pot).
 
 ### Usage
 
