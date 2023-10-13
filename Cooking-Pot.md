@@ -144,7 +144,7 @@ Any amount of fluids can be mixed as long as the ratio is correct. For example, 
 
 ### Notes
 
-- Other addons can register their own recipes for the cooking pot
+- Other addons can register their own recipes for the Cooking Pot.
 - Other addons can register extended food heat index which allows morphing boiled or steamed food item into another food item, similar to how dough can be baked into bread, or how [Coarse Flour](Coarse-Flour) can be boiled into [Porridge](Porridge).
 
 ### Future features
