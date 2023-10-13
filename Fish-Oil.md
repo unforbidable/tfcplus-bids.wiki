@@ -1,0 +1,18 @@
+### Description
+
+Fish oil is a fluid with potential application in cooking and as fuel.
+
+### Acquisition
+
+To extract Fish oil from fish, first steam the fish in a [Cooking Pot](Cooking-Pot). Steaming requires a steaming mesh and a lid.
+
+Next place the steamed fish into a [Stone Press](Stone-Press) and activate it, producing Oily Fish Water fluid.
+
+Lastly pour 1-5 buckets of Oily Fish Water into a [Cooking Pot](Cooking-Pot) and let the liquid sit there for 24 hours. After 24 hours the Fish oil separates from the water and can be skimmed from the top using an empty container, such as a bottle.
+
+Separating the maximum amount (5 buckets) of Oily Fish Water in a [Cooking Pot](Cooking-Pot) produces 250 mB of Fish Oil was produced allows an empty bowl to be used to skim the Fish Oil. An empty bottle needs to be used to skill a lesser amount of Fish oil.
+
+### Usage
+
+Fish oil can be used as a fuel in a [Clay Lamp](Clay-Lamp).
+
