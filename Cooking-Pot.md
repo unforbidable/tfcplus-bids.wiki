@@ -142,6 +142,16 @@ Any amount of fluids can be mixed as long as the ratio is correct. For example, 
 | Brine 10 mB | Salt Water 9 mB | Vinegar 1 mB | n/a | Instant |
 | Milk + Vinegar Mix 10 mB | Milk 9 mB | Vinegar 1 mB | n/a | Instant |
 
+### About boiled and steamed status
+
+Boiled and Steamed status is currently implemented by adding `Boiled` resp. `Steamed` food processing tag to the item stack's NBT. For boiled food, there is an additional tag `BoiledFluid` that holds the name of the fluid the item stack was boiled in. 
+
+These new tags are considered when items are being matched against this addon's recipes. For example, when pressing fish into [Fish Oil](Fish-Oil), the fish being pressed needs to have the `Steamed` tag.
+
+TFC+ obviously does not recognize these new tags, so boiled or steamed food is only shown as "Cooked". For debugging purposes, the new tags can be at least seen if the debug mode is enabled.
+
+As a temporary and ever so slightly hacky measure to distinguish steamed food items, the tag `Infusion` is also set for steamed food items using the value "(Steamed)" which changes the display text of steamed food items, e.g. "Cooked (Steamed) Fish (Light)".
+
 ### Notes
 
 - Other addons can register their own recipes for the Cooking Pot.
