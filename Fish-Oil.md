@@ -8,9 +8,9 @@ To extract Fish oil from fish, first steam the fish in a [Cooking Pot](Cooking-P
 
 Next place the steamed fish into a [Stone Press](Stone-Press) and activate it, producing Oily Fish Water fluid.
 
-Lastly pour 1-5 buckets of Oily Fish Water into a [Cooking Pot](Cooking-Pot) and let the liquid sit there for 24 hours. After 24 hours the Fish oil separates from the water and can be skimmed from the top using an empty container, such as a bottle.
+Lastly pour 1000, 2000, 3000, 4000 or 5000 mB of Oily Fish Water into a [Cooking Pot](Cooking-Pot) and let the liquid sit there for 24 hours. After 24 hours the Fish oil separates from the water and can be skimmed from the top using an empty container, such as a bottle.
 
-Separating the maximum amount (5 buckets) of Oily Fish Water in a [Cooking Pot](Cooking-Pot) produces 250 mB of Fish Oil was produced allows an empty bowl to be used to skim the Fish Oil. An empty bottle needs to be used to skill a lesser amount of Fish oil.
+Separating the maximum amount (5000 mB) of Oily Fish Water in a [Cooking Pot](Cooking-Pot) produces 250 mB of Fish Oil was produced allows an empty bowl to be used to skim the Fish Oil. An empty bottle needs to be used to skill a lesser amount of Fish oil.
 
 ### Usage
 
