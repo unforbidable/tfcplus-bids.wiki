@@ -142,6 +142,11 @@ Any amount of fluids can be mixed as long as the ratio is correct. For example, 
 | Brine 10 mB | Salt Water 9 mB | Vinegar 1 mB | n/a | Instant |
 | Milk + Vinegar Mix 10 mB | Milk 9 mB | Vinegar 1 mB | n/a | Instant |
 
+### Notes
+
+- Other addons can register their own recipes for the cooking pot
+- Other addons can register extended food heat index which allows morphing boiled or steamed food item into another food item, similar to how dough can be baked into bread, or how [Coarse Flour](Coarse-Flour) can be boiled into [Porridge](Porridge).
+
 ### Future features
 
 - It will be possible to use metal cooking pots combined with [Cooking Range](Cooking-Range) for more efficient cooking and enabling HIGH heat level cooking.
