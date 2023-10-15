@@ -50,6 +50,8 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Large Bowl](Large-Bowl)
 * [Unfinished Anvil](Unfinished-Anvil)
 * [Cooking Pot](Cooking-Pot)
+* [Steaming Mesh](Steaming-Mesh)
+* [Fish Oil](Fish-Oil)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -63,7 +65,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Cooking Prep](Cooking-Prep)
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
-* [Fish Oil](Fish-Oil)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
