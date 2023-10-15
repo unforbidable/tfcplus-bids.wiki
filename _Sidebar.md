@@ -59,8 +59,9 @@ Materials -
 [Kindling](Kindling),
 [Coarse Flour](Coarse-Flour),
 [Plug and Feather](Plug-and-Feather),
-[Unfinished Anvil](Unfinished-Anvil)
-
+[Unfinished Anvil](Unfinished-Anvil),
+[Steaming Mesh](Steaming-Mesh),
+[Fish Oil](Fish-Oil)
 
 World Gen -
 [Aquifer](Aquifer)
