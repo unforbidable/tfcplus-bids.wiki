@@ -27,7 +27,7 @@ By default a lit Clay Lamp consumes 1 mB of Olive Oil every 4 hours and produces
 ### Notes
 * A [Stone Press](Stone-Press) can be used to extract olive oil from crushed olives.
 * A Clay Lamp containing any fuel cannot stack. Empty Clay Lamps can stack up to 4 items.
-* A Clay Lamp can be filled up from a bowl of Olive when it contains 50 mB or less fuel, which is when the wick starts to show up at the bottom of the Clay Lamp.
+* A Clay Lamp can be filled up from a bowl of Olive oil when it contains 50 mB or less fuel, which is when the wick starts to show up at the bottom of the Clay Lamp.
 * Clay lamps accept [Fish Oil](Fish-Oil) as an alternative fuel.
 
 ### Future features
