@@ -16,7 +16,7 @@ Crafting items using the Cooking Prep is based on available recipes.
 
 #### Salads
 
-Salads are crafted when the special ingredient slot is empty, or when it contains a bowl. If the special ingredient slot is empty, a bowl must be present in one of the extra ingredient slots instead.
+Salads are crafted when the special ingredient slot is empty, or when it contains a bowl. If the special ingredient slot is empty, a bowl must be present in one of the extra input slots instead.
 
 |Output|Special Input|Ingredients|
 |---|---|---|
