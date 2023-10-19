@@ -1,6 +1,6 @@
 ### Description
 
-A Cooking Prep is a replacement of the Food Prep which can combine solid food items into sandwiches and salads and in addition combine solid food items with liquid substances using a [Cooking Pot](Cooking-Pot).
+A Cooking Prep is a replacement of the Food Prep which can combine solid food items into sandwiches and salads and in addition combine food items into cooking mixes that can be cooked in a [Cooking Pot](Cooking-Pot).
 
 ### Crafting
 
