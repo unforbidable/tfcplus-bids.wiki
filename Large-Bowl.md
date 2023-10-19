@@ -26,6 +26,16 @@ A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Hone
 |4500 mB of Milk|Large Bowl of Vinegar|5000 mB of Milk + Vinegar mix|
 |4500 mB of Fresh water|Large Bowl of Honey|5000 mB of Honey water|
 
+### Milking animals
+
+_coming soon_
+
+Large bowl can be used to milk animals, i.e. cows and goats. 
+
+Because using a large bowl to milk animals produces only 500 mB of milk at a time, animals can be milked twice as often. Cows can be milked twice a day and goats can be milked once every 2 and a half days.
+
+Milking goats using a large bowl produces [Goat Milk](Goat-Milk) instead of normal milk. If you don't care about [Goat Milk](Goat-Milk), use a bucket to milk goats instead.
+
 ### Notes
 
 * Large bowls is an alternative and replacement to [~~Fluid Mixing~~](Fluid-Mixing) which used bottles and buckets to allow production of Brine, Milk + Vinegar mix and Honey water before acquiring a saw and barrels.
