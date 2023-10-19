@@ -127,8 +127,8 @@ The process of fluid separation takes a substantial amount of time.
 
 | Top Output Liquid | Bottom Output Liquid | Input Liquid | Heat | Time |
 |---|---|---|---|---|
-| Fish Oil 50 mB | Fresh Water 950 mB | Oily Fish Water 1000 mB | n/a | 24 hours |
-| Cream 50 mB | Skimmed Milk 950 mB | Milk 1000 mB | n/a | 24 hours |
+| Fish Oil 50 mB | Fresh Water 950 mB | Oily Fish Water 1000 mB | n/a | 48 hours |
+| Cream 50 mB | Skimmed Milk 950 mB | Milk 1000 mB | n/a | 48 hours |
 
 #### Fluid Mixing
 
