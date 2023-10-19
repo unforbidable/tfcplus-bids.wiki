@@ -45,7 +45,7 @@ When a cooking pot is broken and picked up, any recipe progress is reset.
 
 Cooking recipes process the liquid content using heat without an input item for a period of time.
 
-Cooking pot mixes prepared with a [Cooking Prep](Cooking-Prep) surface will cooked this way.
+Cooking mixes prepared with a [Cooking Prep](Cooking-Prep) surface will be cooked this way.
 
 #### Resting
 
