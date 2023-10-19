@@ -33,17 +33,17 @@ Sandwiches are crafted when the special ingredient slot contains an item, usuall
 
 Sandwiches may require to be cooked in order to become an edible meal after crafting.
 
-#### Cooking Mixes
+#### Cooking mixes
 
 Cooking mixes are crafted when the special ingredient slot contains an empty [Large Bowl](Large-Bowl).
 
 |Output|Special Input|Main Ingredient|Subsidiary Ingredients|
 |---|---|---|---|
-| Fish + Vegetable Mix | Large Bowl | Fish | 1-3 vegetable items |
-| Meat + Vegetable Mix | Large Bowl | Non-fish meat | 1-3 vegetable items |
-| Beans + Vegetable Mix | Large Bowl | Beans (protein) | 1-3 vegetable or meat items |
-| Vegetable Mix | Large Bowl | Vegetable | 1-3 vegetable or meat items |
-| Porridge Mix | Large Bowl | Coarse flour | 1-3 vegetable or meat items |
+| Fish Cooking Mix | Large Bowl | Fish | 1-3 vegetable items |
+| Meat Cooking Mix | Large Bowl | Non-fish meat | 1-3 vegetable items |
+| Beans Cooking Mix | Large Bowl | Beans (protein) | 1-3 vegetable or meat items |
+| Vegetable Cooking Mix | Large Bowl | Vegetable | 1-3 vegetable or meat items |
+| Porridge Cooking Mix | Large Bowl | Coarse flour | 1-3 vegetable or meat items |
 
 Cooking mixes may first require being cooked inside the [Cooking Pot](Cooking-Pot) to become an edible meal and must be retrieved from the Cooking Pot with a bowl.
 
