@@ -16,9 +16,7 @@ Crafting items using the Cooking Prep is recipe based.
 
 #### Salads
 
-Salads are crafted when the special ingredient slot is empty, or when it contains a bowl. 
-
-If the special ingredient slot is empty, a bowl must be present in one of the extra ingredient slots instead. If the special ingredient slot contains a bowl, the bowl may contain a liquid. The liquid in the bowl will be used as an ingredient for the recipe.
+Salads are crafted when the special ingredient slot is empty, or when it contains a bowl. If the special ingredient slot is empty, a bowl must be present in one of the extra ingredient slots instead.
 
 |Output|Special Input|Ingredients|
 |---|---|---|
@@ -50,4 +48,3 @@ Cooking mixes are crafted when the special ingredient slot contains an empty [La
 Cooking mixes may first require being cooked inside the [Cooking Pot](Cooking-Pot) to become an edible meal and must be retrieved from the Cooking Pot with a bowl.
 
 Cooking mixes will decay, as will any other edible content of a [Cooking Pot](Cooking-Pot). The rate of decay depends on the ingredients used.
-
