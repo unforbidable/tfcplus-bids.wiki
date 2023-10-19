@@ -47,4 +47,4 @@ Cooking mixes are crafted when the special ingredient slot contains an empty [La
 
 Cooking mixes may first require being cooked inside the [Cooking Pot](Cooking-Pot) to become an edible meal and must be retrieved from the Cooking Pot with a bowl.
 
-Cooking mixes will decay, as will any other edible content of a [Cooking Pot](Cooking-Pot). The rate of decay depends on the ingredients used.
+Cooking mixes will decay inside the [Large Bowl](Large-Bowl) and in a [Cooking Pot](Cooking-Pot) as well. The rate of decay depends on the ingredients used.
