@@ -10,9 +10,9 @@ Carving?
 
 A Cooking Prep has 1 special input slot, 1 main ingredient slot, 3 subsidiary ingredient slots, 4 extra input slots and 1 output slot. The item in the special input slot determines what kind of output item will be crafted.
 
-Once valid ingredients are found in the ingredient slots, the output item will appear in the output slot for preview. Changes in the ingredients immediately reflect on the output item. Only once the output item is retrieved, the ingredients are consumed.
+Once valid ingredients are found in the ingredient slots, the output item will appear in the output slot for preview. Changes in the ingredients immediately reflect on the output item shown. Only once the output item is retrieved, the ingredients are consumed.
 
-Crafting items using the Cooking Prep is recipe based.
+Crafting items using the Cooking Prep is based on available recipes.
 
 #### Salads
 
