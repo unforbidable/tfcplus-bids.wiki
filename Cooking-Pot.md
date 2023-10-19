@@ -79,7 +79,9 @@ Steamed food will cool down after a while if they are kept in the cooking pot wi
 
 #### Soaking
 
-Soaking recipes process the input item while consuming some amount of the liquid.
+Soaking recipes process the input item while consuming some amount of the liquid. 
+
+If the recipe can be instantly completed, the output item is immediately returned to the player after they place the input item.
 
 | Output Item | Input Item| Input Liquid | Heat | Time |
 |---|---|---|---|---|
