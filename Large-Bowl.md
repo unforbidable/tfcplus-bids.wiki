@@ -28,7 +28,7 @@ A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Hone
 
 ### Milking animals
 
-_coming soon_
+_Coming soon!_
 
 Large bowl can be used to milk animals, i.e. cows and goats. 
 
