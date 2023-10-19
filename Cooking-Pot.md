@@ -156,6 +156,7 @@ As a temporary and ever so slightly hacky measure to distinguish steamed food it
 
 ### Notes
 
+- The amount of fluid consumed when boiling and steaming is rounded to 50 mB so that the entire amount of the remaining liquid can always be retrieved with a bottle.
 - Other addons can register their own recipes for the Cooking Pot.
 - Other addons can register extended food heat index which allows morphing boiled or steamed food item into another food item, similar to how dough can be baked into bread, or how [Coarse Flour](Coarse-Flour) can be boiled into [Porridge](Porridge).
 
