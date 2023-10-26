@@ -34,7 +34,7 @@ Large bowl can be used to milk animals, i.e. cows and goats.
 
 Because using a large bowl to milk animals produces only 500 mB of milk at a time, animals can be milked twice as often. Cows can be milked twice a day and goats can be milked once every 2 and a half days.
 
-Milking goats using a large bowl produces [Goat Milk](Goat-Milk) instead of normal milk. If you don't care about [Goat Milk](Goat-Milk), use a bucket to milk goats instead.
+Milking goats using a large bowl produces [Goat Milk](More-Milk) instead of normal milk. If you don't care about [Goat Milk](More-Milk), use a bucket to milk goats instead.
 
 ### Notes
 
