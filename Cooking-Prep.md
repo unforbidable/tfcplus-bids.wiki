@@ -4,11 +4,11 @@ A Cooking Prep is a replacement of the Food Prep which can combine solid food it
 
 ### Crafting
 
-Carving?
+Right click the top surface of a suitable solid block to create Cooking Prep surface.
 
 ### Usage
 
-A Cooking Prep has 1 special input slot, 1 main ingredient slot, 3 subsidiary ingredient slots, 4 extra input slots and 1 output slot. The item in the special input slot determines what kind of output item will be crafted.
+A Cooking Prep has 1 vessel input slot, 1 main ingredient slot, 3 subsidiary ingredient slots, 4 extra input slots and 1 output slot. The item in the special input slot determines what kind of output item will be crafted.
 
 Once valid ingredients are found in the ingredient slots, the output item will appear in the output slot for preview. Changes in the ingredients immediately reflect on the output item shown. Only once the output item is retrieved, the ingredients are consumed.
 
@@ -18,15 +18,17 @@ Crafting items using the Cooking Prep is based on available recipes.
 
 Salads are crafted when the special ingredient slot is empty, or when it contains a bowl. If the special ingredient slot is empty, a bowl must be present in one of the extra input slots instead.
 
-|Output|Special Input|Ingredients|
+The bowl used in the recipe is returned to the player when the meal is consumed.
+
+|Output|Vessel|Ingredients|
 |---|---|---|
 |Generic Salad|Bowl|2-4 any food items|
 
 #### Sandwiches
 
-Sandwiches are crafted when the special ingredient slot contains an item, usually edible, that can be filled up with other food items. This can be a kind of bread, or some hollowed out fruit or vegetable, or anything at all.
+Sandwiches are crafted when the special ingredient slot contains an item, typicaly edible, that can be filled up with other food items. This can be a kind of bread, or some hollowed out fruit or vegetable, or anything at all.
 
-|Output|Special Input|Ingredients|
+|Output|Vessel|Ingredients|
 |---|---|---|
 |Generic Sandwich|Bread|2-4 any food items|
 |Stuffed Pepper (Uncooked)|Pepper|1-4 any food items|
@@ -37,7 +39,7 @@ Sandwiches may require to be cooked in order to become an edible meal after craf
 
 Cooking mixes are crafted when the special ingredient slot contains an empty [Large Bowl](Large-Bowl).
 
-|Output|Special Input|Main Ingredient|Subsidiary Ingredients|
+|Output|Vessel|Main Ingredient|Subsidiary Ingredients|
 |---|---|---|---|
 | Fish Cooking Mix | Large Bowl | Fish | 1-3 vegetable items |
 | Meat Cooking Mix | Large Bowl | Non-fish meat | 1-3 vegetable items |
