@@ -4,7 +4,7 @@ A Cooking Prep is a replacement of the Food Prep which can combine solid food it
 
 ### Crafting
 
-Right click the top surface of a suitable solid block to create Cooking Prep surface.
+Right click the top surface of a suitable solid block while holding a [Large Bowl](Large-Bowl) to create Cooking Prep surface.
 
 ### Usage
 
