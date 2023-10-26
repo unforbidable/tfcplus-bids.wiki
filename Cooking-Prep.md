@@ -31,7 +31,7 @@ Sandwiches are crafted when the special ingredient slot contains an item, typica
 |Output|Vessel|Ingredients|
 |---|---|---|
 Classic Sandwich|Bread|2-4 any food items|
-|Stuffed Pepper (Uncooked)|Pepper|1-4 any food items|
+|Stuffed Pepper (Uncooked)|Pepper|2-4 any food items|
 
 Sandwiches may require to be cooked in order to become an edible meal after crafting.
 
