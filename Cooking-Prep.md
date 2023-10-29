@@ -58,4 +58,4 @@ Cooking mixes will decay inside the [Large Bowl](Large-Bowl) and in a [Cooking P
 ### Future features
 - Sandwiches may require to be cooked in order to become an edible meal after crafting.
 - More sandwiches such as cabbage rolls and stuffed squash will be added.
-- It will be possible to make salads with dressing to change the taste (salt water, vinegar, brine) and add nutrition group (milk).
+- It will be possible to make salads with dressing to change the taste and add a nutrition group.
