@@ -12,7 +12,9 @@ Equipment -
 [Birch Bark Shoes](Birch-Bark-Sheet)
 
 Food - 
-[Porridge](Porridge), [More Meals](Cooking-Prep#sandwiches)
+[Porridge](Porridge), 
+[More Meals](Cooking-Prep#sandwiches), 
+[Goat Cheese](More-Milk)
 
 Devices - 
 [Clay Crucible](Crucible),
@@ -29,7 +31,8 @@ Devices -
 [Stone Press](Stone-Press),
 [Clay Lamp](Clay-Lamp),
 [Wall Hook](Wall-Hook),
-[Cooking Pot](Cooking-Pot)
+[Cooking Pot](Cooking-Pot),
+[Cooking Prep](Cooking-Prep)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
@@ -61,7 +64,8 @@ Materials -
 [Plug and Feather](Plug-and-Feather),
 [Unfinished Anvil](Unfinished-Anvil),
 [Steaming Mesh](Steaming-Mesh),
-[Fish Oil](Fish-Oil)
+[Fish Oil](Fish-Oil),
+[Goat Milk](More-Milk)
 
 World Gen -
 [Aquifer](Aquifer)
