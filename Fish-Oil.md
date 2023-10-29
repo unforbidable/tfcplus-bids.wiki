@@ -4,7 +4,7 @@ Fish oil is a fluid with potential application in cooking and as fuel.
 
 ### Acquisition
 
-To extract Fish oil from fish, first steam the fish in a [Cooking Pot](Cooking-Pot). Steaming requires sufficient amount of fresh water a [Steaming Mesh](Steaming-Mesh) and a lid.
+To extract Fish oil from fish, first steam the fish in a [Cooking Pot](Cooking-Pot) to Well Done. Steaming requires sufficient amount of fresh water and a [Steaming Mesh](Steaming-Mesh) and a lid.
 
 Next place the steamed fish into a [Stone Press](Stone-Press) and activate it. Oily Fish Water fluid will be collected into a large vessel.
 
