@@ -13,7 +13,7 @@ Equipment -
 
 Food - 
 [Porridge](Porridge), 
-[More Meals](Cooking-Prep#sandwiches), 
+[More Sandwiches](Cooking-Prep#sandwiches), 
 [Goat Cheese](More-Milk)
 
 Devices - 
