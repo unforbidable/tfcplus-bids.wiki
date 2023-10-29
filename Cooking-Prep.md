@@ -20,26 +20,27 @@ Salads are crafted when the special ingredient slot is empty, or when it contain
 
 The bowl used in the recipe is returned to the player when the meal is consumed.
 
-|Output|Vessel|Ingredients|
+| Output | Vessel | Ingredients |
 |---|---|---|
-Classic Salad|Bowl|2-4 any food items|
+| Classic Salad |Bowl | 2-4 any food items |
 
 #### Sandwiches
 
-Sandwiches are crafted when the special ingredient slot contains an item, typicaly edible, that can be filled up with other food items. This can be a kind of bread, or some hollowed out fruit or vegetable, or anything at all.
+Sandwiches are crafted when the special ingredient slot contains an item, typically edible, that can be filled up with other food items. This can be a kind of bread, or some hollowed out fruit or vegetable, or anything at all.
 
-|Output|Vessel|Ingredients|
+| Output | Vessel | Ingredients |
 |---|---|---|
-Classic Sandwich|Bread|2-4 any food items|
-|Stuffed Pepper (Uncooked)|Pepper|2-4 any food items|
-
-Sandwiches may require to be cooked in order to become an edible meal after crafting.
+| Classic Sandwich | Any bread | 2-4 any food items |
+| Stuffed Pepper | Any ball pepper | 2-4 any food items |
+| Stuffed Mushroom | Brown Mushroom | 2-4 any food items |
 
 #### Cooking mixes
 
+_Coming soon!_
+
 Cooking mixes are crafted when the special ingredient slot contains an empty [Large Bowl](Large-Bowl).
 
-|Output|Vessel|Main Ingredient|Subsidiary Ingredients|
+| Output | Vessel | Main Ingredient | Subsidiary Ingredients |
 |---|---|---|---|
 | Fish Cooking Mix | Large Bowl | Fish | 1-3 vegetable items |
 | Meat Cooking Mix | Large Bowl | Non-fish meat | 1-3 vegetable items |
@@ -50,3 +51,11 @@ Cooking mixes are crafted when the special ingredient slot contains an empty [La
 Cooking mixes may first require being cooked inside the [Cooking Pot](Cooking-Pot) to become an edible meal and must be retrieved from the Cooking Pot with a bowl.
 
 Cooking mixes will decay inside the [Large Bowl](Large-Bowl) and in a [Cooking Pot](Cooking-Pot) as well. The rate of decay depends on the ingredients used.
+
+### Notes
+- Other addons can add new custom salads and sandwiches
+
+### Future features
+- Sandwiches may require to be cooked in order to become an edible meal after crafting.
+- More sandwiches such as cabbage rolls and stuffed squash will be added.
+- It will be possible to make salads with dressing to change the taste and add nutrition group.
