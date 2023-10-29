@@ -54,6 +54,7 @@ Resting recipes process the liquid content without using heat for a period of ti
 | Output Fluid | Input Liquid | Time |
 |---|---|---|
 | Curdled Milk 1 mB | Milk + Vinegar Mix 1 mB | 8 hours |
+| Curdled Goat Milk 1 mB | Goat Milk + Vinegar Mix 1 mB | 8 hours |
 
 #### Boiling
 
@@ -107,6 +108,7 @@ When making cheese, a non diary food item can be added for infusion as the input
 |---|---|---|---|
 | Salt 1x | Salt water 500 mB | LOW-HIGH | 3/4 hour |
 | Cheese 16oz | Curdled Milk 1000 mB | NONE | 8 hours |
+| Goat Cheese 16oz | Curdled Goat Milk 1000 mB | NONE | 8 hours |
 
 #### Melting
 
@@ -128,7 +130,7 @@ The process of fluid separation takes a substantial amount of time.
 | Top Output Liquid | Bottom Output Liquid | Input Liquid | Heat | Time |
 |---|---|---|---|---|
 | Fish Oil 50 mB | Fresh Water 950 mB | Oily Fish Water 1000 mB | n/a | 48 hours |
-| Cream 50 mB | Skimmed Milk 950 mB | Milk 1000 mB | n/a | 48 hours |
+| Cream 50 mB _(Coming soon!)_ | Skimmed Milk 950 mB | Milk 1000 mB | n/a | 48 hours |
 
 #### Fluid Mixing
 
@@ -143,6 +145,7 @@ Any amount of fluids can be mixed as long as the ratio is correct. For example, 
 | Honey Water 10 mB | Fresh Water 9 mB | Honey 1 mB | n/a | Instant |
 | Brine 10 mB | Salt Water 9 mB | Vinegar 1 mB | n/a | Instant |
 | Milk + Vinegar Mix 10 mB | Milk 9 mB | Vinegar 1 mB | n/a | Instant |
+| Goat Milk + Vinegar Mix 10 mB | Goat Milk 9 mB | Vinegar 1 mB | n/a | Instant |
 
 ### About boiled and steamed status
 
