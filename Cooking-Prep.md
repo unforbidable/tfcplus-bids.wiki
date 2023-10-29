@@ -8,15 +8,15 @@ Right click the top surface of a suitable solid block while holding a [Large Bow
 
 ### Usage
 
-A Cooking Prep has 1 vessel input slot, 1 main ingredient slot, 3 subsidiary ingredient slots, 4 extra input slots and 1 output slot. The item in the special input slot determines what kind of output item will be crafted.
+A Cooking Prep has 1 vessel slot, 1 main ingredient slot, 3 subsidiary ingredient slots, 4 storage slots and 1 output slot. The item in the vessel slot determines what kind of output item will be crafted.
 
-Once valid ingredients are found in the ingredient slots, the output item will appear in the output slot for preview. Changes in the ingredients immediately reflect on the output item shown. Only once the output item is retrieved, the ingredients are consumed.
+Once valid ingredients are found in the ingredient slots, the output item will appear in the output slot for preview. Changeing the ingredients immediately reflects on the output item shown. Only once the output item is retrieved, the ingredients are consumed.
 
 Crafting items using the Cooking Prep is based on available recipes.
 
 #### Salads
 
-Salads are crafted when the special ingredient slot is empty, or when it contains a bowl. If the special ingredient slot is empty, a bowl must be present in one of the extra input slots instead.
+Salads are crafted when the vessel slot is empty, or when it contains a bowl. If the vessel slot is empty, a bowl must be present in one of the storage  slots instead.
 
 The bowl used in the recipe is returned to the player when the meal is consumed.
 
@@ -26,7 +26,7 @@ The bowl used in the recipe is returned to the player when the meal is consumed.
 
 #### Sandwiches
 
-Sandwiches are crafted when the special ingredient slot contains an item, typically edible, that can be filled up with other food items. This can be a kind of bread, or some hollowed out fruit or vegetable, or anything at all.
+Sandwiches are crafted when the special ingredient slot contains an item, typically edible, that can be filled up with other food items. This can be a kind of bread, or a vegetable, or anything at all, depending on available recipes.
 
 | Output | Vessel | Ingredients |
 |---|---|---|
