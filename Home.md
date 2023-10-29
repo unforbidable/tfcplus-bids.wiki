@@ -52,6 +52,8 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Cooking Pot](Cooking-Pot)
 * [Steaming Mesh](Steaming-Mesh)
 * [Fish Oil](Fish-Oil)
+* [More Milk](More-Milk)
+* [Cooking Prep](Cooking-Prep)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -62,7 +64,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Ladder](Ladder)
 * [More Crops](Crops)
 * [More Fruit Trees](Fruit-Trees)
-* [Cooking Prep](Cooking-Prep)
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
 
