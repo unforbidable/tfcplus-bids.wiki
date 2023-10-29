@@ -22,7 +22,7 @@ The bowl used in the recipe is returned to the player when the meal is consumed.
 
 | Output | Vessel | Ingredients |
 |---|---|---|
-| Classic Salad |Bowl | 2-4 any food items |
+| Classic Salad (14-20oz) |Bowl | 2-4 any food items |
 
 #### Sandwiches
 
@@ -30,9 +30,9 @@ Sandwiches are crafted when the special ingredient slot contains an item, typica
 
 | Output | Vessel | Ingredients |
 |---|---|---|
-| Classic Sandwich | Any bread | 2-4 any food items |
-| Stuffed Pepper | Any ball pepper | 2-4 any food items |
-| Stuffed Mushroom | Brown Mushroom | 2-4 any food items |
+| Classic Sandwich (7-10oz) | Any bread | 2-4 any food items |
+| Stuffed Pepper (12-16oz) | Any ball pepper | 2-4 any food items |
+| Stuffed Mushroom (7-10oz) | Brown Mushroom | 2-4 any food items |
 
 #### Cooking mixes
 
