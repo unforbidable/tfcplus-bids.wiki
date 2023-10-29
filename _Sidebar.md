@@ -12,7 +12,7 @@ Equipment -
 [Birch Bark Shoes](Birch-Bark-Sheet)
 
 Food - 
-[Porridge](Porridge)
+[Porridge](Porridge), [More Meals](Cooking-Prep#sandwiches)
 
 Devices - 
 [Clay Crucible](Crucible),
