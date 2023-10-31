@@ -10,9 +10,9 @@ Right click the top surface of a suitable solid block while holding a [Large Bow
 
 A Cooking Prep has 1 vessel slot, 1 main ingredient slot, 3 subsidiary ingredient slots, 4 storage slots and 1 output slot. The item in the vessel slot determines what kind of output item will be crafted.
 
-Once valid ingredients are found in the ingredient slots, the output item will appear in the output slot for preview. Changeing the ingredients immediately reflects on the output item shown. Only once the output item is retrieved, the ingredients are consumed.
+Once valid ingredients are found in the ingredient slots, the output item will appear in the output slot for preview. Changing the ingredients immediately reflects on the output item shown. Only once the output item is retrieved, the ingredients are consumed.
 
-Crafting items using the Cooking Prep is based on available recipes.
+Crafting items using the Cooking Prep is based on available recipes. Ingredient weights shown above the ingredient slots in the GUI refer to the currently active recipe.
 
 #### Salads
 
