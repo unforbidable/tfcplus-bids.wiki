@@ -30,7 +30,7 @@ Sandwiches are crafted when the special ingredient slot contains an item, typica
 
 | Output | Vessel | Ingredients |
 |---|---|---|
-| Classic Sandwich (7-10oz) | Any bread | 2-4 any food items |
+| Classic Sandwich (7-10oz) | Any bread | 2-4 any non-grain food items |
 | Stuffed Pepper (12-16oz) | Any ball pepper | 2-4 any food items |
 | Stuffed Mushroom (7-10oz) | Brown Mushroom | 2-4 any food items |
 
