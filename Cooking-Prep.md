@@ -1,6 +1,6 @@
 ### Description
 
-A Cooking Prep is a replacement of the Food Prep which can combine solid food items into sandwiches and salads and in addition combine food items into cooking mixes that can be cooked in a [Cooking Pot](Cooking-Pot).
+A Cooking Prep is a replacement of the Food Prep which can combine solid food items into sandwiches and salads and in addition combine food items into cooking mixes that can be cooked in a [Cooking Pot](Cooking-Pot) and also to cut portions of food.
 
 ### Crafting
 
@@ -13,6 +13,10 @@ A Cooking Prep has 1 vessel slot, 1 main ingredient slot, 3 subsidiary ingredien
 Once valid ingredients are found in the ingredient slots, the output item will appear in the output slot for preview. Changing the ingredients immediately reflects on the output item shown. Only once the output item is retrieved, the ingredients are consumed.
 
 Crafting items using the Cooking Prep is based on available recipes. Ingredient weights shown above the ingredient slots in the GUI refer to the currently active recipe.
+
+#### Cutting portions
+
+Placing a single food item (except meal) in an ingredient slot allows cutting a portion of it. The weight of the produced portion depends on the slot.
 
 #### Salads
 
