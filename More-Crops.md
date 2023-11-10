@@ -36,15 +36,17 @@ There is a chance that harvesting new crops will yield a cultivated crop seed in
 | Wild crop | Cultivated crop(s) |
 |---|---|
 | Sea Beet | Sugar Beet, Beetroot |
+| Wild Beans | Broad Beans |
 
 ### New Crops
 
 | Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time| Food Group |
 |---|---|---|---|---|---|
-| Sea Beet | No | 3 | 5 | 24 | Vegetable |
-| Sugar Beet | No | 3 | 5 | 28 | Vegetable |
-| Beetroot | No | 2 | 3 | 20 | Vegetable |
-| Broad Beans | Yes | 4 | 1 | 20 | Protein |
+| Sea Beet | No | 4 | 5 | 18 | Vegetable |
+| Sugar Beet | Yes | 3 | 5 | 22 | Vegetable |
+| Beetroot | Yes | 3 | 5 | 22 | Vegetable |
+| Wild Beans | No | 4 | 5 | 20 | Protein |
+| Broad Beans | Yes | 4 | 5 | 24 | Protein |
 
 ### Notes
 
