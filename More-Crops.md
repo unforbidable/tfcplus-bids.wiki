@@ -4,11 +4,15 @@ New crops with additional mechanics such as crop cultivation.
 
 ### Acquisition
 
-Acquire new crop seeds by harvesting new wild crops. 
+Acquire new crop seeds by harvesting new wild crops.
+
+Acquire cultivated crop seeds by harvesting planted wild crops having a sufficient rank of agriculture skill.
 
 ### Overview
 
-New wild crops generate in the world much like TFC crops. Also much like TFC crops there is a chance they will regenerate each spring. 
+New wild crops generate in the world much like TFC crops. Also much like TFC crops there is a chance they will regenerate each spring.
+
+Cultivated seeds do not generate in the world.
 
 | Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time | Food Group | Generation | Note |
 |---|---|---|---|---|---|---|---|
