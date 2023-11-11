@@ -8,11 +8,13 @@ Acquire new crop seeds by harvesting new wild crops.
 
 Acquire cultivated crop seeds by harvesting planted crops of its ancestor while having a sufficient rank of agriculture skill.
 
-### Overview
+### Generation and planting
 
 New wild crops generate in the world much like TFC crops. Also much like TFC crops there is a chance they will regenerate each spring.
 
 Cultivated seeds do not generate in the world.
+
+New crops can be planted on TFC tilled farmland.
 
 | Name | Hardy | Min. Water Dist. | Growth Time | Food Group | Generation |
 |---|---|---|---|---|---|
