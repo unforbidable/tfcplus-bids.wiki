@@ -14,13 +14,13 @@ New wild crops generate in the world much like TFC crops. Also much like TFC cro
 
 Cultivated seeds do not generate in the world.
 
-| Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time | Food Group | Generation | Note |
-|---|---|---|---|---|---|---|---|
-| Sea Beet | No | 4 | 5 | 16 | Vegetable | Europe, Asia, Africa - Coast only | |
-| Beetroot | Yes | 3 | 5 | 24 | Vegetable | Cultivated from Sea Beet | |
-| Sugar Beet | Yes | 3 | 5 | 28 | Vegetable | Cultivated from Beetroot | |
-| Wild Beans | No | 4 | 5 | 18 | Protein | Asia, Africa - Inland only | |
-| Broad Beans | Yes | 4 | 5 | 24 | Protein | Cultivated from Wild Beans | Requires a pole |
+| Name | Hardy | Min. Water Dist. | Growth Time | Food Group | Generation | Note |
+|---|---|---|---|---|---|---|
+| Sea Beet | No | 4 | 16 | Vegetable | Europe, Asia, Africa (Coast) | |
+| Beetroot | Yes | 3 | 24 | Vegetable | Cultivated from Sea Beet | |
+| Sugar Beet | Yes | 3 | 28 | Vegetable | Cultivated from Beetroot | |
+| Wild Beans | No | 4 | 18 | Protein | Asia, Africa (Inland) | |
+| Broad Beans | Yes | 4 | 24 | Protein | Cultivated from Wild Beans | Requires a pole |
 
 #### Differences to classic TFC crops
 
