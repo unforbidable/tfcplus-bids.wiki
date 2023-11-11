@@ -1,32 +1,35 @@
 ### Description
 
-Existing and new crops with alternative behavior.
+New crops with additional mechanics such as crop cultivation.
 
 ### Acquisition
 
-Acquire new crop seeds by harvesting classic TFC wild or planted crops. Existing classic TFC seeds can be converted into new crop seeds by simply dropping them and picking them up again.
+Acquire new crop seeds by harvesting new wild crops. 
 
-### Differences to classic TFC crops
+### Overview
+
+New wild crops generate in the world much like TFC crops. Also much like TFC crops there is a chance they will regenerate each spring. 
+
+| Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time | Food Group | Generation | Note |
+|---|---|---|---|---|---|---|---|
+| Sea Beet | No | 4 | 5 | 16 | Vegetable | Europe, Asia, Africa - Coast only | |
+| Beetroot | Yes | 3 | 5 | 24 | Vegetable | Cultivated from Sea Beet | |
+| Sugar Beet | Yes | 3 | 5 | 28 | Vegetable | Cultivated from Beetroot | |
+| Wild Beans | No | 4 | 5 | 18 | Protein | Asia, Africa - Inland only | |
+| Broad Beans | Yes | 4 | 5 | 24 | Protein | Cultivated from Wild Beans | Requires a pole |
+
+#### Differences to classic TFC crops
 
 New crop seeds have the following features:
 
-- Variable growth time - crops planted at the same time will not all mature at the same time
-- Improved hardiness - hardy crops will more likely survive harsh weather fluctuation when still young
-- Early harvest - harvesting nearly mature crops will be possible, but with reduced yield
-- Winter crops - some crops will drop seeds of a hardy version of itself allowing autumn planting
+- Variable growth time - crops planted at the same time do not all mature at the very same time
+- Early harvest - harvesting mature crops is possible but the yield is reduced
 - Cultivated crops - some crops will drop seeds of a cultivated version of itself allowing growing a new plant
+- Winter crops - some crops will drop seeds of a hardy version of itself allowing autumn planting 
 
 New crops also fix the following outstanding crop related bugs:
 
 - The temperature of the current day of year is correctly calculated.
-
-### Winter crops
-
-There is a chance that harvesting new crops will yield a winter crop seed in addition to the regular seed. The chance depends on the average bio temperature and the player's agriculture skill:
-- The lower the average bio temperature, the greater the chance. 
-- The higher the player's agriculture skill, the greater the chance.
-
-The winter crops are winter oats, winter barley, winter wheat and winter rye.
 
 ### Cultivated crops
 
@@ -39,18 +42,23 @@ There is a chance that harvesting new crops will yield a cultivated crop seed in
 | Sugar Beet | Beetroot | Expert |
 | Broad Beans | Wild Beans | Adept |
 
-### New Crops
+A minimal agriculture skill rank is required.
 
-| Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time | Food Group | Generation |
-|---|---|---|---|---|---|---|
-| Sea Beet | No | 4 | 5 | 16 | Vegetable | Europe, Asia, Africa - Coast only |
-| Beetroot | Yes | 3 | 5 | 24 | Vegetable | Cultivated from Sea Beet |
-| Sugar Beet | Yes | 3 | 5 | 28 | Vegetable | Cultivated from Beetroot |
-| Wild Beans | No | 4 | 5 | 18 | Protein | Asia, Africa - Inland only |
-| Broad Beans | Yes | 4 | 5 | 24 | Protein | Cultivated from Wild Beans |
+### Winter crops
+
+_Coming soon!_
+
+There is a chance that harvesting new crops will yield a winter crop seed in addition to the regular seed. The chance depends on the average bio temperature and the player's agriculture skill:
+- The lower the average bio temperature, the greater the chance. 
+- The higher the player's agriculture skill, the greater the chance.
+
+The winter crops are winter oats, winter barley, winter wheat and winter rye.
+
+A minimal agriculture skill rank of Adept required.
 
 ### Notes
 
+- The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
 - Other addons can add their own crops that will benefit all the features of the new crops.
 
 ### Planned features
