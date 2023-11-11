@@ -6,7 +6,7 @@ New crops with additional mechanics such as crop cultivation.
 
 Acquire new crop seeds by harvesting new wild crops.
 
-Acquire cultivated crop seeds by harvesting planted wild crops having a sufficient rank of agriculture skill.
+Acquire cultivated crop seeds by harvesting planted crops of its ancestor while having a sufficient rank of agriculture skill.
 
 ### Overview
 
