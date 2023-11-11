@@ -60,7 +60,7 @@ There is a chance that harvesting new crops will yield a winter crop seed in add
 
 The winter crops are winter oats, winter barley, winter wheat and winter rye.
 
-A minimal agriculture skill rank of Adept is required.
+Minimal agriculture skill rank of Adept and maximum average bio temperature of 8C is required.
 
 ### Notes
 
