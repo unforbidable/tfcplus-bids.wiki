@@ -60,7 +60,7 @@ There is a chance that harvesting new crops will yield a winter crop seed in add
 
 The winter crops are winter oats, winter barley, winter wheat and winter rye.
 
-A minimal agriculture skill rank of Adept required.
+A minimal agriculture skill rank of Adept is required.
 
 ### Notes
 
