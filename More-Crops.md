@@ -42,7 +42,7 @@ There is a chance that harvesting new crops will yield a cultivated crop seed in
 ### New Crops
 
 | Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time| Food Group | Generation |
-|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | Sea Beet | No | 4 | 5 | 18 | Vegetable | Europe, Asia, Africa - Coast only |
 | Beetroot | Yes | 3 | 5 | 22 | Vegetable | Cultivated from Sea Beet |
 | Sugar Beet | Yes | 3 | 5 | 22 | Vegetable | Cultivated from Beetroot |
