@@ -26,7 +26,7 @@ New crops can be planted on TFC tilled farmland.
 
 Planting Broad Beans requires a pole.
 
-#### Differences to classic TFC crops
+### Differences to classic TFC crops
 
 New crop seeds have the following features:
 
