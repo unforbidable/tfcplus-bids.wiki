@@ -41,12 +41,12 @@ There is a chance that harvesting new crops will yield a cultivated crop seed in
 
 ### New Crops
 
-| Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time| Food Group | Generation |
+| Name | Hardy | Min. Water Dist. | Min. Growth Temp. | Growth Time | Food Group | Generation |
 |---|---|---|---|---|---|---|
-| Sea Beet | No | 4 | 5 | 18 | Vegetable | Europe, Asia, Africa - Coast only |
-| Beetroot | Yes | 3 | 5 | 22 | Vegetable | Cultivated from Sea Beet |
-| Sugar Beet | Yes | 3 | 5 | 22 | Vegetable | Cultivated from Beetroot |
-| Wild Beans | No | 4 | 5 | 20 | Protein | Asia, Africa - Inland only |
+| Sea Beet | No | 4 | 5 | 16 | Vegetable | Europe, Asia, Africa - Coast only |
+| Beetroot | Yes | 3 | 5 | 24 | Vegetable | Cultivated from Sea Beet |
+| Sugar Beet | Yes | 3 | 5 | 28 | Vegetable | Cultivated from Beetroot |
+| Wild Beans | No | 4 | 5 | 18 | Protein | Asia, Africa - Inland only |
 | Broad Beans | Yes | 4 | 5 | 24 | Protein | Cultivated from Wild Beans |
 
 ### Notes
