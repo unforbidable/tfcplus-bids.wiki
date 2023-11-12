@@ -6,7 +6,7 @@ New crops with additional mechanics such as crop cultivation.
 
 Acquire new crop seeds by harvesting new wild crops.
 
-Acquire cultivated crop seeds by harvesting planted crops of its ancestor while having a sufficient rank of agriculture skill.
+Acquire cultivated crop seeds by harvesting planted crops of its ancestor crop under certain conditions.
 
 ### Generation and planting
 
@@ -24,6 +24,8 @@ New crops can be planted on TFC tilled farmland.
 | Wild Beans | No | 4 | 18 | Protein | Asia, Africa (Inland) |
 | Broad Beans | Yes | 4 | 24 | Protein | Cultivated |
 
+See Beet found in the wild has reduced chance of dropping a seed and reduced chance of leveling the agriculture skill up. This due to the fact that Sea Beet is quite a bit more common than other crops.
+
 Planting Broad Beans requires a pole.
 
 ### Differences to classic TFC crops
@@ -38,6 +40,15 @@ New crop seeds have the following features:
 New crops also fix the following outstanding crop related bugs:
 
 - The temperature of the current day of year is correctly calculated.
+
+### Early harvest
+
+Crops that are in the stage that comes right before the final stage can be harvested with yield with the following drawbacks:
+
+- The yield is more or less half of the full harvest depending on how far the stage has progressed
+- No bonus seeds drop due to high agriculture skill
+- The chance of cultivated crop seed dropping is reduced
+- The agriculture skill is not leveled up
 
 ### Cultivated crops
 
@@ -67,7 +78,7 @@ Minimal agriculture skill rank of Adept and maximum average bio temperature of 8
 ### Notes
 
 - The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
-- Other addons can add their own crops that will benefit all the features of the new crops.
+- Other addons can quite easily add their own crops that will benefit all the features of the new crops.
 
 ### Planned features
 
