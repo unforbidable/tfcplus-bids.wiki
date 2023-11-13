@@ -59,7 +59,7 @@ There is a chance that harvesting new crops will yield a cultivated crop seed in
 |---|---|---|
 | Beetroot | Sea Beet | Adept |
 | Sugar Beet | Beetroot | Expert |
-| Broad Beans | Wild Beans | Adept |
+| Broad Beans | Wild Beans | Expert |
 
 A minimal agriculture skill rank is required.
 
