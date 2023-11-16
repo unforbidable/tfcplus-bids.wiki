@@ -80,7 +80,7 @@ Minimal agriculture skill rank of Adept and maximum average bio temperature of 8
 ### Notes
 
 - The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
-- Other addons can quite easily add their own crops that will benefit all the features of the new crops.
+- Wild Beans crop represents the currently unidentified wild ancestor of Broad Beans.
 
 ### Planned features
 
