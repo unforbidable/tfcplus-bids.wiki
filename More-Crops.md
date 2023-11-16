@@ -50,6 +50,8 @@ Crops that are in the stage that comes right before the final stage can be harve
 - The chance of cultivated crop seed dropping is reduced
 - The agriculture skill is not leveled up
 
+A hoe can be used to determine whether or not a crop can be harvested early. Hover over the crop with a hoe with the harvest mode activated. Yellow highlight indicates that a crop can be harvested early.
+
 ### Cultivated crops
 
 There is a chance that harvesting new crops will yield a cultivated crop seed in addition to the regular seed. The chance depends on the player's agriculture skill:
