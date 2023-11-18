@@ -79,6 +79,7 @@ Minimal agriculture skill rank of Adept and maximum average bio temperature of 8
 
 ### Notes
 
+- Hardy crops are considered young based on growth instead of stage when their survivalbim frost is determined.
 - The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
 - Wild Beans crop represents the currently unidentified wild ancestor of Broad Beans.
 
