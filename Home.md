@@ -54,6 +54,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Fish Oil](Fish-Oil)
 * [More Milk](More-Milk)
 * [Cooking Prep](Cooking-Prep)
+* [More Crops](More-Crops)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -62,7 +63,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Stick Fence](Stick-Fence)
 * [Well Water](Well-Water)
 * [Ladder](Ladder)
-* [More Crops](More-Crops)
 * [More Fruit Trees](Fruit-Trees)
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
