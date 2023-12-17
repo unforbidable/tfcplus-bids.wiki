@@ -29,4 +29,4 @@ Pemmican sealed in a rawhide stays fresh and will not decay at all for 6 months 
 * The decay rate of tallow is reduced so it is able to last a long time.
 * Suet from an average goat and sheep butchered by a player with no butchering skill will yield about 24oz of solid tallow.
 * Suet from an average cow butchered by a player with no butchering skill will yield about 160oz of solid tallow.
-* To make one tallow candle 200mB of liquid tallow is needed, which is 3.2oz of solid tallow.
+* To make one tallow candle, 200mB of liquid tallow is needed, which translates to 3.2oz of solid tallow.
