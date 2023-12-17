@@ -22,7 +22,7 @@ Solidified tallow can be used as an ingredient in making Pemmican on a [Cooking 
 
 The rawhide serves as a wrapping and is returned when the Pemmican is entirely consumed. If the Pemmican spoils, the rawhide is ruined however.
 
-Pemmican sealed in a rawhide stays fresh and will not decay at all for 6 months after crafting but it will start to slowly decay after 6 month. Once eaten of the first time the Pemmican will decay at a slightly higher rate, whether 6 months have passed or not.
+Pemmican sealed in a rawhide stays fresh and will not decay at all for 6 months after crafting but it will start to slowly decay after 6 month. Once eaten for the first time the Pemmican will decay at a slightly higher rate, whether 6 months have passed or not.
 
 ### Notes
 
