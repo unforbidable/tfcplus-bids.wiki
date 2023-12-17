@@ -89,6 +89,7 @@ If the recipe can be instantly completed, the output item is immediately returne
 | Torch | Stick | Pitch 50 mB | n/a | Instant |
 | Unfinished Waterskin | Leather Bag | Pitch 250 mB | n/a | 1/10 hour |
 | Candle | String | Wax 200 mB | n/a | Instant |
+| Candle | String | Tallow 200 mB | n/a | Instant |
 
 #### Dissolving
 
@@ -109,6 +110,7 @@ When making cheese, a non diary food item can be added for infusion as the input
 | Salt 1x | Salt water 500 mB | LOW-HIGH | 3/4 hour |
 | Cheese 16oz | Curdled Milk 1000 mB | NONE | 8 hours |
 | Goat Cheese 16oz | Curdled Goat Milk 1000 mB | NONE | 8 hours |
+| Tallow 16oz | Tallow 1000 mB | NONE | 1 hour |
 
 #### Melting
 
@@ -120,6 +122,8 @@ Melting recipes consume solid input items to craft a new liquid.
 | Wax 300 mB | Empty honeycomn 1x | LOW-HIGH | 3/4 hour |
 | Fresh water 200 mB | Snowball 1x | LOW-HIGH | 1/5 hour |
 | Fresh water 200 mB | Snowball 1x | NONE | 1 hour |
+| Tallow 5000 mB | Suet 100 oz | LOW | 4 hours |
+| Tallow 5000 mB | Tallow 80 oz | LOW-HIGH | 1/4 hours |
 
 #### Fluid Separation
 
