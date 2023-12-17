@@ -55,6 +55,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [More Milk](More-Milk)
 * [Cooking Prep](Cooking-Prep)
 * [More Crops](More-Crops)
+* [Tallow](Tallow)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
