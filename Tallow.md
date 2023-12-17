@@ -1,6 +1,6 @@
 ### Description
 
-Tallow is rendered suet and is available as a liquid when heated and food item when cooled.
+Tallow is rendered suet and is available as a liquid when warm and a food item when cool.
 
 ### Recipe
 
@@ -8,7 +8,7 @@ Suet is acquired by butchering a Cow, Goat or Sheep. The amount of suet dropped 
 
 Suet is then rendered in a [Cooking Pot](Cooking-Pot) with a lid on. LOW heat is required. Rendered suet becomes liquid Tallow.
 
-Liquid Tallow will solidify in a [Cooking Pot](Cooking-Pot) with no heat. Solidifed tallow can be melted again in a [Cooking Pot](Cooking-Pot) with heat.
+Liquid Tallow will solidify in a [Cooking Pot](Cooking-Pot) with no heat. Solidified tallow can be melted again in a [Cooking Pot](Cooking-Pot) with heat.
 
 ### Usage
 
@@ -20,7 +20,9 @@ Solidified tallow can be consumed as is for protein or used in meals as an ingre
 
 Solidified tallow can be used as an ingredient in making Pemmican on a [Cooking Prep](Cooking-Prep) surface together with a rawhide, meat and optionally berries. 
 
-The rawhide serves as a wrapping that allows the meal to stay fresh for a long time and is returned when the Pemmican is entirely consumed.
+The rawhide serves as a wrapping and is returned when the Pemmican is entirely consumed.
+
+Pemmican sealed in a rawhide stays fresh for 6 months after crafting but it will start to slowly decay after 6 month, or when eaten for the first time.
 
 ### Notes
 
