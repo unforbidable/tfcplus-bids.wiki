@@ -20,10 +20,13 @@ Solidified tallow can be consumed as is for protein or used in meals as an ingre
 
 Solidified tallow can be used as an ingredient in making Pemmican on a [Cooking Prep](Cooking-Prep) surface together with a rawhide, meat and optionally berries. 
 
-The rawhide serves as a wrapping and is returned when the Pemmican is entirely consumed.
+The rawhide serves as a wrapping and is returned when the Pemmican is entirely consumed. If the Pemmican spoils, the rawhide is ruined however.
 
-Pemmican sealed in a rawhide stays fresh for 6 months after crafting but it will start to slowly decay after 6 month, or when eaten for the first time.
+Pemmican sealed in a rawhide stays fresh and will not decay at all for 6 months after crafting but it will start to slowly decay after 6 month. Once eaten of the first time the Pemmican will decay at a slightly higher rate, whether 6 months have passed or not.
 
 ### Notes
 
 * The decay rate of tallow is reduced so it is able to last a long time.
+* Suet from an average goat and sheep butchered by a player with no butchering skill will yield about 24oz of solid tallow.
+* Suet from an average cow butchered by a player with no butchering skill will yield about 160oz of solid tallow.
+* To make one tallow candle 200mB of liquid tallow is needed, which is 3.2oz of solid tallow.
