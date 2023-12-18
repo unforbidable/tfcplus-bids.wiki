@@ -14,7 +14,8 @@ Equipment -
 Food - 
 [Porridge](Porridge), 
 [More Sandwiches](Cooking-Prep#sandwiches), 
-[Goat Cheese](More-Milk)
+[Goat Cheese](More-Milk),
+[Tallow](Tallow)
 
 Devices - 
 [Clay Crucible](Crucible),
