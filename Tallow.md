@@ -20,7 +20,7 @@ Solidified tallow can be consumed as is for protein or used in meals as an ingre
 
 Solidified tallow can be used as an ingredient in making Pemmican on a [Cooking Prep](Cooking-Prep) surface together with a rawhide, lean meat (beef, mutton, venison and horse meat) and optionally berries and flour or [crushed](Saddle-Quern) grain. 
 
-The rawhide serves as a wrapping and is returned when the Pemmican is entirely consumed. If the Pemmican spoils, the rawhide is ruined however.
+The rawhide serves as a wrapping and is returned when the Pemmican is entirely consumed. If the Pemmican somehow manages to spoils, the rawhide is ruined however.
 
 Pemmican sealed in a rawhide stays fresh and will not decay at all for 6 months after crafting but it will start to slowly decay after that. Once eaten the Pemmican will decay at a slightly higher rate, whether 6 months have passed or not.
 
