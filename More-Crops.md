@@ -12,7 +12,7 @@ Acquire cultivated crop seeds by harvesting planted crops of its ancestor crop u
 
 New wild crops generate in the world much like TFC crops. Also much like TFC crops there is a chance they will regenerate each spring.
 
-Cultivated seeds do not generate in the world.
+Cultivated crops do not generate in the world.
 
 New crops can be planted on TFC tilled farmland.
 
