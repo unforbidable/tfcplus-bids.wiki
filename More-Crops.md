@@ -75,11 +75,11 @@ There is a chance that harvesting new crops will yield a winter crop seed in add
 
 The winter crops are winter oats, winter barley, winter wheat and winter rye.
 
-Minimal agriculture skill rank of Adept and maximum average bio temperature of 8C is required.
+Agriculture skill rank of Adept or higher and average bio temperature of 8C or lower is required.
 
 ### Notes
 
-- Hardy crops are considered young based on growth instead of stage when their survival in frost is determined.
+- Hardy crops are considered young based on growth percentage instead of stage when their survival in frost is determined.
 - The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
 - Wild Beans crop represents the currently unidentified wild ancestor of Broad Beans.
 
