@@ -74,9 +74,14 @@ There is a chance that harvesting new crops will yield a winter crop seed in add
 - The lower the average bio temperature, the greater the chance. 
 - The higher the player's agriculture skill, the greater the chance.
 
-The winter crops are winter oats, winter barley, winter wheat and winter rye.
+A minimum agriculture skill rank and a maximum average bio temperature is required.
 
-Agriculture skill rank of Adept or higher and average bio temperature of 10C or lower is required.
+| Cultivated winter crop | Regular crop | Minimal Skill | Minimal Temp |
+|---|---|---|---|
+| Winter Barley | Spring Barley | Adept | 10C |
+| Winter Oat | Spring Oat | Expert | 10C |
+| Winter Rye | Spring Rye | Adept | 10C |
+| Winter Wheat | Spring Wheat | Adept | 10C |
 
 ### Autumn sowing
 
