@@ -83,6 +83,8 @@ A minimum agriculture skill rank and a maximum average bio temperature is requir
 | Winter Rye | Spring Rye | Adept | 10C |
 | Winter Wheat | Spring Wheat | Adept | 10C |
 
+Regular seeds of Barley, Oat, Rye and Wheat are automatically converted to a Spring seed when the player picks them up of the ground. This can happen after harvesting regular cereal crops either planted or found in the wild, or after simply dropping them down. Seeds can also be converted using the crafting grid, including reversing the conversion.
+
 ### Autumn sowing
 
 _Coming soon!_
@@ -93,12 +95,13 @@ Hardy crops much more likely survive winter even with rather harsh daily tempera
 - Hardy crops will stay dormant even during a streak of warm days in the middle of winter.
 - Hardy crops planted in autumn get a slight growth boost after a long winter.
 
-It is still possible to plant hardy crops a bit too ealry in the autumn for them to die in winter. The autumn sowing window depends on the climate and also the weather of the current year, and finding it may take some experimenting.
+It is still possible to plant hardy crops a bit too early in the autumn for them to die in winter. The autumn sowing window depends on the climate and also the weather of the current year, and finding it may take some experimenting.
 
 ### Notes
 
 - The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
 - Wild Beans crop represents the currently unidentified wild ancestor of Broad Beans.
+- Automatic conversion of regular seeds to new (spring) seeds can be disabled by setting `enableCerealSeedAutoConversion` to `false`.
 
 ### Planned features
 
