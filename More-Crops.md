@@ -1,6 +1,6 @@
 ### Description
 
-New crops with additional mechanics such as crop cultivation.
+New crops with additional mechanics such as crop cultivation and improved hardiness.
 
 ### Acquisition
 
