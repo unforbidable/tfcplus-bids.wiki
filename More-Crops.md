@@ -79,11 +79,15 @@ A minimum agriculture skill rank and a maximum average bio temperature is requir
 | Cultivated winter crop | Regular crop | Minimal Skill | Minimal Temp |
 |---|---|---|---|
 | Winter Barley | Spring Barley | Adept | 10C |
-| Winter Oat | Spring Oat | Expert | 10C |
+| Winter Oat | Spring Oat | Adept | 10C |
 | Winter Rye | Spring Rye | Adept | 10C |
 | Winter Wheat | Spring Wheat | Adept | 10C |
 
-Regular seeds of Barley, Oat, Rye and Wheat are automatically converted to a Spring seed when the player picks them up of the ground. This can happen after harvesting regular cereal crops either planted or found in the wild, or after simply dropping them down. Seeds can also be converted using the crafting grid, including reversing the conversion.
+For the winter crop cultivation to take place, a Spring crop seed needs to be planted. Planting a regular TFC seed will only grow a regular TFC crop.
+
+Regular seeds of Barley, Oat, Rye and Wheat are automatically converted to a Spring seed when the player picks them up off the ground. This can happen after harvesting regular cereal crops either planted or found in the wild, or after the seeds are dropped on the ground from the inventory. Seeds can also be converted using the crafting grid, including reversing the conversion.
+
+Spring crop seeds are Spring Barley Seeds, Spring Oat Seeds, Spring Rye Seed and Spring Wheat Seed.
 
 ### Autumn sowing
 
