@@ -58,7 +58,7 @@ A hoe can be used to determine whether or not a crop can be harvested early. Hov
 There is a chance that harvesting new crops will yield a cultivated crop seed in addition to the regular seed. The chance depends on the player's agriculture skill:
 - The higher the player's agriculture skill, the greater the chance.
 
-| Cultivated crop | Original crop | Minimal Skill |
+| Cultivated crop | Ancestor crop | Minimal Skill |
 |---|---|---|
 | Beetroot | Sea Beet | Adept |
 | Sugar Beet | Beetroot | Expert |
