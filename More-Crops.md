@@ -36,6 +36,7 @@ New crop seeds have the following features:
 - Early harvest - harvesting mature crops is possible but the yield is reduced
 - Cultivated crops - some crops will drop seeds of a cultivated version of itself allowing growing a new plant
 - Winter crops - some crops will drop seeds of a hardy version of itself allowing autumn planting 
+- Autumn sowing - more hardy crops allow autumn sowing
 
 New crops also fix the following outstanding crop related bugs:
 
@@ -75,11 +76,22 @@ There is a chance that harvesting new crops will yield a winter crop seed in add
 
 The winter crops are winter oats, winter barley, winter wheat and winter rye.
 
-Agriculture skill rank of Adept or higher and average bio temperature of 8C or lower is required.
+Agriculture skill rank of Adept or higher and average bio temperature of 10C or lower is required.
+
+### Autumn sowing
+
+_Coming soon!_
+
+Hardy crops much more likely survive winter even with rather harsh daily temperature fluctuation which is well known to TFC+ players. This allows sowing hardy crops in autumn.
+
+- Hardy crops are considered young based on growth percentage instead of stage when their survival in frost is determined.
+- Hardy crops will stay dormant even during a streak of warm days in the middle of winter.
+- Hardy crops planted in autumn get a slight growth boost after a long winter.
+
+It is still possible to plant hardy crops a bit too ealry in the autumn for them to die in winter. The autumn sowing window depends on the climate and also the weather of the current year, and finding it may take some experimenting.
 
 ### Notes
 
-- Hardy crops are considered young based on growth percentage instead of stage when their survival in frost is determined.
 - The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
 - Wild Beans crop represents the currently unidentified wild ancestor of Broad Beans.
 
