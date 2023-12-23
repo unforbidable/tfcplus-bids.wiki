@@ -83,9 +83,9 @@ A minimum agriculture skill rank and a maximum average bio temperature is requir
 | Winter Rye | Spring Rye | Adept | 10C |
 | Winter Wheat | Spring Wheat | Adept | 10C |
 
-For the winter crop cultivation to take place, a Spring crop seed needs to be planted. Planting a regular TFC seed will only grow a regular TFC crop.
+For the winter crop cultivation to take place, a Spring cereal crop seed needs to be planted. Planting a regular TFC seed will only grow a regular TFC crop. See below for information about [Seed Conversion](#Seed-conversion).
 
-Spring crop seeds are Spring Barley Seeds, Spring Oat Seeds, Spring Rye Seed and Spring Wheat Seed.
+Spring cereal crop seeds are Spring Barley Seeds, Spring Oat Seeds, Spring Rye Seed and Spring Wheat Seed.
 
 ### Autumn sowing
 
