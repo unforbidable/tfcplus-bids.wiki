@@ -76,7 +76,7 @@ There is a chance that harvesting new crops will yield a winter crop seed in add
 
 A minimum agriculture skill rank and a maximum average bio temperature is required.
 
-| Cultivated winter crop | Regular crop | Minimal Skill | Minimal Temp |
+| Cultivated winter crop | Regular crop | Minimal Skill | Maximum Temp |
 |---|---|---|---|
 | Winter Barley | Spring Barley | Adept | 10C |
 | Winter Oat | Spring Oat | Adept | 10C |
@@ -84,8 +84,6 @@ A minimum agriculture skill rank and a maximum average bio temperature is requir
 | Winter Wheat | Spring Wheat | Adept | 10C |
 
 For the winter crop cultivation to take place, a Spring crop seed needs to be planted. Planting a regular TFC seed will only grow a regular TFC crop.
-
-Regular seeds of Barley, Oat, Rye and Wheat are automatically converted to a Spring seed when the player picks them up off the ground. This can happen after harvesting regular cereal crops either planted or found in the wild, or after the seeds are dropped on the ground from the inventory. Seeds can also be converted using the crafting grid, including reversing the conversion.
 
 Spring crop seeds are Spring Barley Seeds, Spring Oat Seeds, Spring Rye Seed and Spring Wheat Seed.
 
@@ -99,13 +97,25 @@ Hardy crops much more likely survive winter even with rather harsh daily tempera
 - Hardy crops will stay dormant even during a streak of warm days in the middle of winter.
 - Hardy crops planted in autumn get a slight growth boost after a long winter.
 
+New hardy crops are Beetroot, Sugar Beet and Broad Beans.
+
 It is still possible to plant hardy crops a bit too early in the autumn for them to die in winter. The autumn sowing window depends on the climate and also the weather of the current year, and finding it may take some experimenting.
+
+### Seed conversion
+
+Regular seeds of Barley, Oat, Rye and Wheat are automatically converted to a Spring seed when the player picks them up off the ground. This can happen after harvesting regular cereal crops either planted or found in the wild, or after the seeds are dropped on the ground from the inventory. Seeds can also be converted using the crafting grid. Recipes to reverse the conversion are also available.
+
+Automatic conversion of regular seeds of cereal crops to new (spring) seeds can be disabled by setting `enableCerealSeedAutoConversion` to `false` in the config file.
+
+Regular seeds of hardy TFC hardy crops (i.e. Onion, Cabbage, Garlic and Carrot) are automatically converted to a new hardy crop seed when the player picks them up off the ground. This can happen after harvesting these regular crops either planted or found in the wild, or after the seeds are dropped on the ground from the inventory. Seeds can also be converted using the crafting grid. Recipes to reverse the conversion are also available.
+
+Automatic conversion of regular seeds of hardy crops to new seeds can be disabled by setting `enableHardySeedAutoConversion` to `false` in the config file.
 
 ### Notes
 
 - The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
 - Wild Beans crop represents the currently unidentified wild ancestor of Broad Beans.
-- Automatic conversion of regular seeds to new (spring) seeds can be disabled by setting `enableCerealSeedAutoConversion` to `false`.
+- Items of new seeds show additional help information. This can be used to easily distinguish new seeds from original TFC seeds.
 
 ### Planned features
 
