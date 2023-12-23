@@ -97,7 +97,7 @@ Hardy crops much more likely survive winter even with rather harsh daily tempera
 - Hardy crops will stay dormant even during a streak of warm days in the middle of winter.
 - Hardy crops planted in autumn get a slight growth boost after a long winter.
 
-New hardy crops are Beetroot, Sugar Beet and Broad Beans.
+New hardy crops are Beetroot, Sugar Beet and Broad Beans. Original TFC hardy crops need to be converted before they benefit from this feature. See below for information about [Seed Conversion](#Seed-conversion).
 
 It is still possible to plant hardy crops a bit too early in the autumn for them to die in winter. The autumn sowing window depends on the climate and also the weather of the current year, and finding it may take some experimenting.
 
