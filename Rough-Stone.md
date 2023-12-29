@@ -14,13 +14,11 @@ Combine a Rough Stone block with an [Adze](Adze) on either side in the crafting 
 
 ![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/d27b7435-f52a-46b4-b93f-598284a76978)
 
-Combine 4 Loose Rough Stone Bricks to make 2 Rough Stone Brick blocks. Reverse recipe is also available.
+Combine 2 Loose Rough Stone Bricks to make a Rough Stone Brick blocks. Reverse recipe is also available.
 
-![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/342b39df-557f-4fc8-9fab-540df1d354c4)
 
-Combine 4 Loose Rough Stone Tiles to make 2 Rough Stone Tile blocks. Reverse recipe is also available.
+Combine 2 Loose Rough Stone Tiles to make a Rough Stone Tile blocks. Reverse recipe is also available.
 
-![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/14253560-5001-4899-9142-b8ebd1e12894)
 
 Combine a Rough Stone block with a chisel in the crafting grid to make 2 smooth stone blocks.
 
@@ -39,16 +37,19 @@ Rough stone blocks are subject to gravity and will fall down when not supported 
 
 ![RoughStoneBuild](https://user-images.githubusercontent.com/14938119/179731075-1182ef29-ab97-4d24-bbaa-15f30317f002.png)
 
-Rough Stone Brick blocks do not fall. 
+Rough Stone Brick and Tile blocks do not fall. 
 
 ![RoughStoneBrickBuild](https://user-images.githubusercontent.com/14938119/179731117-9095ca8a-34b4-4e87-bb44-4f5770cd0f3d.png)
 
 ### Notes
 
-* When chiseling a Rough Stone Brick block up to 2 Loose Rough Stone Bricks can be harvested.
+Stone Tiles can be harvested.
 * TFC wooden supports can be used to keep Rough Stone blocks from falling.
-* Rough Stone and Rough Stone Brick blocks can be [Carved](Carving) using an [Adze](Adze) into arbitrary shapes.
+* Rough Stone, Rough Stone Brick and Rough Stone Tile blocks can be [Carved](Carving) using an [Adze](Adze) into arbitrary shapes.
+* Up to 2 Loose Rough Stone Bricks or Tiles can be harvested when carving Rough Stone Brick or Tile blocks.
 * Rough Stone blocks will not fall and destroy a [Carved](Carving) block that is directly under them.
+* Quarrying a Rough Stone block and chiseling it yields 2 regular smooth stone blocks.
+* Quarrying a Slate Rough Stone block, splitting it into Loose Rough Stone Bricks or Tiles and chiseling them yields 4 slate bricks. These can be further chiseled into 8 slate shingles total. Mining the block with a pickaxe only yields 2.5 slate shingles total on average.
 
 ### Future Features
 
