@@ -6,10 +6,10 @@ A Plug and Feather is a three-piece tool set used to split stone.
 
 A wooden Plug and Feather can be created by crafting a [Seasoned](Wood-Pile) [Peeled Log](Peeled-Log) with an [Adze](Adze).
 
+8 metal Plug and Feathers can be crafted on an anvil from Copper, Bronze, Bismuth Bronze and Black Bronze ingot.
+
 ### Usage
 
 Plug and Feathers are used as wedges when [Quarrying](Quarry) using the drill and wedge method. They get automatically consumed from the hot bar after a hole has been drilled with a [Drill](Drill).
 
-### Future Features
-
-* Plug and Feathers made from other materials will be available and required to split harder rock types.
+There is a chance that a Plug and Feather breaks and will not be dropped when the [Quarry](Quarry) is complete. The better the material, the lesser is the chance of them breaking.
