@@ -4,7 +4,7 @@ A Plug and Feather is a three-piece tool set used to split stone.
 
 ### Recipe
 
-8 wooden Plug and Feathers can be created by crafting a [Seasoned](Wood-Pile) [Peeled Log](Peeled-Log) with an [Adze](Adze).
+8 wooden Plug and Feathers can be created by crafting a hard wood [Seasoned](Wood-Pile) [Peeled Log](Peeled-Log) with an [Adze](Adze).
 
 8 metal Plug and Feathers can be crafted on an anvil from Copper, Bronze, Bismuth Bronze and Black Bronze ingot.
 
