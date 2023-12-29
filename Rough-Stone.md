@@ -6,15 +6,32 @@ Rough Stone is a form of Raw Stone that has been removed from the world by [Ston
 
 Harvest a Rough Stone block from a Raw Stone block by [Stone Quarrying](Quarry) using the method of drilling and wedging.
 
-Combine a Rough Stone block with an [Adze](Adze) in the crafting grid to make 4 Loose Rough Stone Bricks.
+Combine a Rough Stone block with an [Adze](Adze) below or above in the crafting grid to make 4 Loose Rough Stone Bricks.
 
-![LooseRoughStoneBricks](https://user-images.githubusercontent.com/14938119/180669044-b42f51d3-2d27-4e79-bfab-5d456708ac0e.png)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/82c4cdbf-b640-4991-97d8-7b8534d8aa6c)
 
-Combine 4 Loose Rough Stone Bricks to make 2 Rough Stone Brick blocks.
+Combine a Rough Stone block with an [Adze](Adze) on either side in the crafting grid to make 4 Loose Rough Stone Tiles.
 
-![RoughStoneBricks](https://user-images.githubusercontent.com/14938119/180669062-7d0446f9-9879-4e83-a396-3eb2fcf243c7.png)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/d27b7435-f52a-46b4-b93f-598284a76978)
 
-Only Sedimentary Rough Stone blocks are available currently.
+Combine 4 Loose Rough Stone Bricks to make 2 Rough Stone Brick blocks. Reverse recipe is also available.
+
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/342b39df-557f-4fc8-9fab-540df1d354c4)
+
+Combine 4 Loose Rough Stone Tiles to make 2 Rough Stone Tile blocks. Reverse recipe is also available.
+
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/14253560-5001-4899-9142-b8ebd1e12894)
+
+Combine a Rough Stone block with a chisel in the crafting grid to make 2 smooth stone blocks.
+
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/79d97d97-f72e-4ad9-b2b0-368680413f80)
+
+Combine a Loose Rough Stone Brick or Tile with a chisel in the crafting grid to make a regular stone brick.
+
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/e3f34400-0df0-4ae0-b020-0255c40d2cb7)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/bd78e9d7-9252-4b4d-9209-b17fa6caeab8)
+
+A stone [Adze](Adze) can be used to craft Sedimentary Rough Stone. A metal [Adze](Adze) is required to craft other rock types.
 
 ### Usage
 
@@ -36,4 +53,3 @@ Rough Stone Brick blocks do not fall.
 ### Future Features
 
 * Rough Stone blocks are intended to entirely replace Raw Stone blocks once mined out
-* Rough Stone blocks for other types of rocks will be added when better drills that can mine harder rocks become available
