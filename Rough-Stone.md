@@ -35,6 +35,10 @@ Combine a Loose Rough Stone Brick or Tile with a chisel in the crafting grid to 
 
 A stone [Adze](Adze) can be used to craft Sedimentary Rough Stone. A metal [Adze](Adze) is required to craft other rock types.
 
+The graph below shows how different kinds blocks and items of Stone can be crafted, starting with Raw Stone at the top.
+
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/aaa9a77e-775d-4d81-a0ca-c7a86afe3f80)
+
 ### Usage
 
 Rough stone blocks are subject to gravity and will fall down when not supported from bellow. They will not fall sideways like dirt would for example. This means they can be used to construct walls, but not roofs and ceilings.
