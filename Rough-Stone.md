@@ -16,9 +16,13 @@ Combine a Rough Stone block with an [Adze](Adze) on either side in the crafting 
 
 Combine 2 Loose Rough Stone Bricks to make a Rough Stone Brick blocks. Reverse recipe is also available.
 
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/7cf1af31-a2c8-4624-a7a7-d9e41a84fd64)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/b07694a5-280a-4173-b435-c81cad3706a8)
 
 Combine 2 Loose Rough Stone Tiles to make a Rough Stone Tile blocks. Reverse recipe is also available.
 
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/7fe39c60-54b5-4ba8-b29f-b2406a006fc3)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/55db6fef-2c49-4c34-8034-7e3153739100)
 
 Combine a Rough Stone block with a chisel in the crafting grid to make 2 smooth stone blocks.
 
