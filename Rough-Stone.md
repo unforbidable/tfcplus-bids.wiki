@@ -47,7 +47,6 @@ Rough Stone Brick and Tile blocks do not fall.
 
 ### Notes
 
-Stone Tiles can be harvested.
 * TFC wooden supports can be used to keep Rough Stone blocks from falling.
 * Rough Stone, Rough Stone Brick and Rough Stone Tile blocks can be [Carved](Carving) using an [Adze](Adze) into arbitrary shapes.
 * Up to 2 Loose Rough Stone Bricks or Tiles can be harvested when carving Rough Stone Brick or Tile blocks.
