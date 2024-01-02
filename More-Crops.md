@@ -115,7 +115,7 @@ Automatic conversion of regular seeds of hardy crops to new seeds can be disable
 
 - The chance of crop regeneration in spring is properly seeded and cannot be save-scammed, unlike TFC crops.
 - Wild Beans crop represents the currently unidentified wild ancestor of Broad Beans.
-- Items of new seeds show additional help information. This can be used to easily distinguish new seeds from original TFC seeds.
+- Items of new seeds show additional help information which may help to distinguish new seeds from original TFC seeds.
 
 ### Planned features
 
