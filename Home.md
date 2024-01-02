@@ -56,7 +56,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Cooking Prep](Cooking-Prep)
 * [More Crops](More-Crops)
 * [Tallow](Tallow)
-* [Axle Wall Bearing][Axle-Wall-Bearing]
+* [Axle Wall Bearing](Axle-Wall-Bearing)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
