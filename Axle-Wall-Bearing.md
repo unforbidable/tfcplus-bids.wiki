@@ -16,6 +16,8 @@ The purple edges of the placement preview ghost block indicate the side or side 
 
 Axles, gears and other mechanisms can be attached normally.
 
+#### Covers
+
 Axle Wall Bearing can be covered with another solid block, making its axle appear to pass through the wall almost seamlessly.
 
 Currently Axle Wall Bearings can be covered with the following blocks: 
