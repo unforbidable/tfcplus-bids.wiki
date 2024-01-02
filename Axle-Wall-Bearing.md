@@ -10,7 +10,11 @@ Craft Wooden Axle Wall Bearing as follows:
 
 ### Usage
 
-Place Axle Wall Bearing much like normal Axle Bearing is placed on top of a solid block or between two solid blocks. Axle Wall Bearing will occupy the whole block. Axles, gears and other devices can be attached as normal.
+Place Axle Wall Bearing much like normal Axle Bearing is placed on top of a solid block or between two solid blocks. Axle Wall Bearing will occupy the whole block.
+
+The purple edges of the placement preview ghost block indicate the side or side of the Axle Wall Bearing that will attach to the neighboring blocks. 
+
+Axles, gears and other mechanisms can be attached normally.
 
 Axle Wall Bearing can be covered with another solid block, making the axle pass through the wall almost seamlessly.
 
