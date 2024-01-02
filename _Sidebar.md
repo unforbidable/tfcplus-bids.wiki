@@ -15,7 +15,6 @@ Food -
 [Porridge](Porridge), 
 [More Sandwiches](Cooking-Prep#sandwiches), 
 [Goat Cheese](More-Milk),
-[More Crops](More-Crops),
 [Tallow](Tallow)
 
 Devices - 
@@ -71,4 +70,5 @@ Materials -
 [Goat Milk](More-Milk)
 
 World Gen -
-[Aquifer](Aquifer)
+[Aquifer](Aquifer),
+[More Crops](More-Crops)
