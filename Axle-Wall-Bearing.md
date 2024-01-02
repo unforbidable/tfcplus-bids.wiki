@@ -14,7 +14,14 @@ Place Axle Wall Bearing much like normal Axle Bearing is placed on top of a soli
 
 Axle Wall Bearing can be covered with another solid block, making the axle pass through the wall almost seamlessly.
 
-Currently Axle Wall Bearings can be covered with the following blocks: Planks, Smooth Stone, Stone Bricks, Stone Large Bricks, Rough Stone Bricks and Rough Stone Tiles.
+Currently Axle Wall Bearings can be covered with the following blocks: 
+
+* Planks
+* Smooth Stone
+* Stone Bricks
+* Stone Large Bricks
+* Rough Stone Bricks
+* Rough Stone Tiles
 
 To cover an Axle Wall Bearing simply right click it while holding the block. The current cover block can be removed by right clicking an Axle Wall Bearing with an empty hand while sleeping. If the Axle Wall Bearing has a gear attached to the site that is clicked, the gear is first removed. Repeat the action to remove the cover, or right click a side Axle Wall Bearing block without a gear attached.
 
