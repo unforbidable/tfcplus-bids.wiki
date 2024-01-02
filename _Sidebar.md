@@ -34,7 +34,8 @@ Devices -
 [Clay Lamp](Clay-Lamp),
 [Wall Hook](Wall-Hook),
 [Cooking Pot](Cooking-Pot),
-[Cooking Prep](Cooking-Prep)
+[Cooking Prep](Cooking-Prep),
+[Axle Wall Bearing](Axle-Wall-Bearing)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
