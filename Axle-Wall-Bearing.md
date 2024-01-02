@@ -1,6 +1,6 @@
 ### Description
 
-Axle Wall Bearing, which is functionally identical to an Axle Bearing, is suitable for passing axle through walls, floors and ceilings.
+Axle Wall Bearing, which is functionally identical to an Axle Bearing, allows almost seamless passage of axles through walls, floors and ceilings.
 
 ### Recipe
 
