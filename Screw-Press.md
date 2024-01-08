@@ -20,13 +20,13 @@ Output fluid is collected into the Basin under the Basket over time as the input
 
 ### Manual operation
 
-A pole needs to be attached to the Screw for the press to be operated manually. Attaching an axle to the top of the Screw disables manual operation.
+A pole needs to be attached to the bottom of the Screw for the press to be operated manually. Attaching an axle to the top of the Screw disables manual operation.
 
 Right click the Screw with a pole attached once to operate the press. The screw will complete one turn each time it is clicked.
 
 ### Automatic operation
 
-An axle needs to be attached to the top of the Screw. Powering the axle and rotating the screw operates the press. 
+An axle needs to be attached to the top of the Screw. Powering the axle and in turn rotating the screw operates the press. 
 
 While the axle (and the screw) is powered (rotating), the Pressing Disk and the input material cannot be manipulated. Therefore it is recommended to use axle coupling which allows turning the power on and off easily.
 
