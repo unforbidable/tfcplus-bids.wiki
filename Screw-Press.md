@@ -34,4 +34,4 @@ The screw press adds a great deal of load to the mechanism system and several ge
 
 ### Notes
 
-* Some of the parts require 3x3 crafting grid, the Screw requires a saw and chisel to craft and the Basket requires a tool metal plate therefore at least Copper Age is required.
+* Crafting the parts requires 3x3 crafting grid, the Screw requires a saw and chisel to craft and the Basket requires a tool metal plate therefore at least Copper Age is required.
