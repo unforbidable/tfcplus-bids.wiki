@@ -1,6 +1,6 @@
 ### Description
 
-A wooden press that uses a lever driven by a screw to generate a great pressing force. The screw can be turned manually or by using mechanisms.
+A wooden press that uses a lever driven by a screw to generate a great pressing force. The screw can be turned manually or attaching a powered axle.
 
 ### Construction
 
