@@ -6,3 +6,6 @@ A wooden press that uses a lever driven by a screw to generate pressing force. T
 
 Screw Press is a 1x2x5 multiblock made up of 1 Screw, 2 Racks, 1 Basin with Basket, 1 Pressing Disk, 1 Lever.
 
+### Notes
+
+* Some of the parts require 3x3 crafting grid, the Screw requires a saw and chisel to craft and the Basket requires a tool metal plate therefore at least Copper Age is required.
