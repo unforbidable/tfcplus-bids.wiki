@@ -26,7 +26,7 @@ Right click the Screw with a pole attached once to operate the press. The screw 
 
 ### Automatic operation
 
-An axle needs to be attached to the top of the Screw. Powering (turning) the axle operates the press. 
+An axle needs to be attached to the top of the Screw. Powering the axle and rotating the screw operates the press. 
 
 While the axle (and the screw) is powered (rotating), the Pressing Disk and the input material cannot be manipulated. Therefore it is recommended to use axle coupling which allows turning the power on and off easily.
 
