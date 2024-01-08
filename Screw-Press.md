@@ -1,14 +1,16 @@
 ### Description
 
-A wooden press that uses a lever driven by a screw to generate a great pressing force. The screw can be turned manually or attaching a powered axle.
+A wooden press that uses a lever driven by a screw to generate a great pressing force. The screw can be turned manually or by powering the attached axle.
 
 ### Construction
 
-Screw Press is a 1x2x5 multiblock structure made up of 1 Screw, 1 Screw Anchor, 2 Racks, 1 Basin with Basket, 1 Pressing Disk, 1 Lever.
+Screw Press is a 1x2x5 multiblock structure made up of 1 Screw, 2 Racks, 1 Basin with Basket, 1 Pressing Disk, 1 Lever.
 
-Place Pivot Rack, Basin with Basket and Center Rack in a row next to one another. Than place Screw Anchor two tiles away from the Center rack. The square between Central Rack and Screw Anchor can be left empty or used freely as needed. Right click the Pivot Rack while holding 8 seasoned peeled logs to place the lever. Right click the Screw Anchor while holding a Screw to place it. Finally, right click the Basin with Basket while holding Pressing Disk to place it.
+Place Pivot Rack, Basin with Basket and Center Rack in a row next to one another. Right click the Pivot Rack while holding 8 seasoned peeled logs to place the lever. The lever will extend two tiles away from the Center Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions.
 
-To enable manual operation, right click the Screw while holding a pole to attach it. For automatic operation, connect an axle to the top of the anchor.
+Finally, right click the Basin with Basket while holding Pressing Disk to place it.
+
+To enable manual operation, right click the Screw while holding a pole to attach it. For automatic operation, power the attached axle.
 
 ### Usage
 
@@ -20,15 +22,15 @@ Output fluid is collected into the Basin under the Basket over time as the input
 
 ### Manual operation
 
-A pole needs to be attached to the bottom of the Screw for the press to be operated manually. Attaching an axle to the top of the Screw disables manual operation.
+A pole needs to be attached to the bottom of the Screw for the press to be operated manually. Connecting the attached Axle to a system of mechanisms disables manual operation.
 
 Right click the Screw with a pole attached once to operate the press. The screw will complete one turn each time it is clicked.
 
 ### Automatic operation
 
-An axle needs to be attached to the top of the Screw. Powering the axle and in turn rotating the screw operates the press. 
+Powering the axle above or below causes the Screw to rotate and operate the press. 
 
-While the axle (and the screw) is powered (rotating), the Pressing Disk and the input material cannot be manipulated. Therefore it is recommended to use axle coupling which allows turning the power on and off easily.
+While the attached axle (and the screw) is powered (rotating), the Pressing Disk and the input material cannot be manipulated. Therefore it is recommended to use axle coupling which allows turning the power on and off easily.
 
 The screw press adds a great deal of load to the mechanism system and several gears may be needed to speed down the axle rotation and to reduce the power needed for the operation. The more power is provided, the faster the press can operate.
 
