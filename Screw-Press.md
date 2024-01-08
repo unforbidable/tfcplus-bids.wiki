@@ -6,7 +6,7 @@ A wooden press that uses a lever driven by a screw to generate a great pressing 
 
 Screw Press is a 1x2x5 multiblock structure made up of 1 Screw, 2 Racks, 1 Basin with Basket, 1 Pressing Disk, 1 Lever.
 
-Place Pivot Rack, Basin with Basket and Center Rack in a row next to one another. Right click the Pivot Rack while holding 8 seasoned peeled logs to place the lever. The lever will extend two tiles away from the Center Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions.
+Place Pivot Rack, Basin with Basket and Center Rack in a row next to one another. Right click the Pivot Rack while holding 8 seasoned peeled logs to place the lever. The lever will extend two tiles away from the Center Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
 
 Finally, right click the Basin with Basket while holding Pressing Disk to place it.
 
