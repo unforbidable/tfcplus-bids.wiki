@@ -8,7 +8,7 @@ Screw Press is a 5x3x1 multiblock structure made up of Screw (2x), Bottom Rack (
 
 Place a Bottom Rack, a Basin with Basket and another Bottom Rack in a row next to one another. Place a Top Rack on top of the Bottom Racks. 
 
-Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. The 1st tile above the ground can be any block, or an Axle with Handle, which will allow manual operation.
+Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. The 1st tile above the ground can be an Axle, or an Axle with Handle, which will allow manual operation. The tile above the screw should also be an Axle, or air, to avoid clipping.
 
 Place a Pressing Disk on top of the Basin with Basket. Then place the lever on the side of a rack and it will extend 1 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
 
