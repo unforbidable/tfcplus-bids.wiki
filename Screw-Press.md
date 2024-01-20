@@ -4,21 +4,21 @@ A wooden press that uses a lever driven by a screw to generate a great pressing 
 
 ### Construction
 
-Screw Press is a 5x3x1 multiblock structure made up of Screw (2x), Bottom Rack (2x), Top Rack, Basin with Basket, Pressing Disk with Lever.
+Screw Press is a 5x3x1 multiblock structure made up of Screw (2x), Bottom Rack (2x), Top Rack, Basin with Basket, Pressing Disk and Lever.
 
 Place a Bottom Rack, a Basin with Basket and another Bottom Rack in a row next to one another. Place a Top Rack on top of the Bottom Racks. 
 
 Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. The 1st tile above the ground can be any block, or an Axle with Handle, which will allow manual operation.
 
-Then place a Pressing Disk with Lever on top of the Basin with Basket. The lever will extend two tiles away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
+Place a Pressing Disk on top of the Basin with Basket. Then place the lever on the side of a rack and it will extend 1 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
 
 ### Usage
 
 Up to 5 stacks of input material can be places into the basket however the stacks are processed one by one.
 
-Input material can be placed into and removed from the Basket when Pressing Disk retracted via GUI. Retract the Pressing Disk by right clicking it with an empty hand. The lever is moved to idle position and secured, and pressing operation is paused.
+Input material can be placed into and removed from the Basket when Pressing Disk retracted via GUI. Remove the Pressing Disk by right clicking it with an empty hand while sneaking, or by breaking the block. The lever is moved to idle position and secured, and pressing operation is paused.
 
-When the Pressing Disk is down, the lever angle will adjust to press on the disk according to the input material volume. The lever will be in its highest position if all the input slots are taken and the stacks are full or if the weight of the food items is at the maximum of 160 oz. If there is no item, the lever will fall to its lowest position.
+When the Pressing Disk amd the lever are placed, the lever angle will adjust to press on the disk according to the input material volume. The lever will be in its highest position if all the input slots are taken and the stacks are full or if the weight of the food items is at the maximum of 160 oz. If there is no item, the lever will fall to its lowest position.
 
 Output fluid is collected into the Basin under the Basket over time as the input item is consumed during operation. The maximum capacity is 5000mB. The fluid can be collected any time by right clicking it while holding a compatible empty container, a large vessel or a barrel. The operation will automatically pause when the basin is full.
 
