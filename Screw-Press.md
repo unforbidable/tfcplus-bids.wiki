@@ -28,7 +28,7 @@ If applicable, output solids are placed into the output material slots in the Ba
 
 An Axle with Handle needs to be placed below the Screw for the press to be operated manually. Connecting the attached Axle to a system of mechanisms disables manual operation.
 
-Right click the Screw with a pole attached once to operate the press. The screw will complete one turn each time it is clicked.
+Right click the Axle with Handle right below the Screw to turn it and operate the press. The screw will complete one revolution each time it is clicked.
 
 ### Automatic operation
 
