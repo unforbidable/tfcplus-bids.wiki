@@ -22,7 +22,7 @@ When the Pressing Disk and the Lever are placed, the lever angle will adjust to 
 
 Output fluid is collected into the Basin under the Basket over time as the input items are consumed during the operation. The maximum capacity is 5000mB. The fluid can be collected any time by right clicking it while holding a compatible empty container, a large vessel or a barrel. The operation will automatically pause when the basin is full.
 
-If applicable, output solids are placed into output material slots in the Basket, and can be removed when the Pressing Disk is retracted using the GUI. The operation will automatically pause when the output slots are full.
+If applicable, output solids are placed into the output material slots in the Basket, and can be removed via the GUI when the Pressing Disk is removed. The operation will automatically pause when the output slots are full.
 
 ### Manual operation
 
