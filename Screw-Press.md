@@ -10,7 +10,7 @@ Place a Bottom Rack, a Basin with Basket and another Bottom Rack in a row next t
 
 Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. The 1st tile above the ground can be an Axle, or an Axle with Handle, which will allow manual operation. The tile above the screw should also be an Axle, or air, to avoid clipping.
 
-Place a Pressing Disk on top of the Basin with Basket. Then place the lever on the side of a rack and it will extend 1 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
+Place a Pressing Disk on top of the Basin with Basket. Then place the lever on the side of a rack and it will extend 2 tiles inside, and 1 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
 
 ### Usage
 
@@ -36,7 +36,11 @@ Powering the axle above or below causes the Screw to rotate and operate the pres
 
 The screw press adds a great deal of load to the mechanism system and several gears may be needed to speed down the axle rotation and to reduce the power needed for the operation. The more power is provided, the faster the press can operate.
 
+The load depends on the firmness of the input material. For example grapes can be pressed more easily than apples, add less load, and can be pressed at higher speed with the same amount power.
+
 ### Notes
 
 * Crafting the parts requires 3x3 crafting grid, the Screw requires a saw and chisel to craft and the Basket requires a tool metal plate therefore at least Copper Age is required.
 * The screw nut and the lever always move down during the operation, no matter the direction the axle and the screw is turning, for the player's covenience.
+* Other devices can attach to the screw via an API.
+
