@@ -1,16 +1,20 @@
 ### Description
 
-A wooden press that uses a lever driven by a screw to generate a great pressing force. The screw can be turned manually or by powering the attached axle.
+A wooden press that uses a lever driven by a screw to generate a great pressing force. The screw can be turned by powering the attached axle.
 
 ### Construction
 
-Screw Press is a 5x3x1 multiblock structure made up of Screw (2x), Bottom Rack (2x), Top Rack, Basin with Basket, Pressing Disk and Lever. For manual operation, an Axle with Handle is needed too.
+Screw Press is a 5x3x1 multiblock structure made up of Screw (2x), Bottom Rack (2x), Top Rack, Basin with Basket, Pressing Disk and Lever.
 
 Place a Bottom Rack, a Basin with Basket and another Bottom Rack in a row next to one another. Place a Top Rack on top of the Bottom Racks. 
 
-Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. The 1st tile above the ground can be an Axle, or an Axle with Handle, which will allow manual operation. The tile above the screw should also be an Axle, or air, to avoid clipping.
+Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. 
 
-Place a Pressing Disk on top of the Basin with Basket. Then place the lever on the side of a rack and it will extend 2 tiles inside, and 1 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
+The tiles above and below the screw can be any block, however it is recommended to place Axles or leave empty to avoid clipping.
+
+Place the lever on the side of a rack and it will extend 2 tiles inside, and 1 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
+
+At least place a Pressing Disk on top of the Basin with Basket. 
 
 ### Usage
 
@@ -24,12 +28,6 @@ Output fluid is collected into the Basin under the Basket over time as the input
 
 If applicable, output solids are placed into the output material slots in the Basket, and can be removed via the GUI when the Pressing Disk is removed. The operation will automatically pause when the output slots are full.
 
-### Manual operation
-
-An Axle with Handle needs to be placed below the Screw for the press to be operated manually. Connecting the attached Axle to a system of mechanisms disables manual operation.
-
-Right click the Axle with Handle right below the Screw to turn it and operate the press. The screw will complete one revolution each time it is clicked.
-
 ### Automatic operation
 
 Powering the axle above or below causes the Screw to rotate and operate the press. 
@@ -38,9 +36,14 @@ The screw press adds a great deal of load to the mechanism system and several ge
 
 The load depends on the firmness of the input material. For example grapes can be pressed more easily than apples, add less load, and can be pressed at higher speed with the same amount power.
 
+Compared to TFC "Hopper Press", using a single waterwheel with minimal water column, pressing Grapes can be about 1/4 faster, but pressing Apples will be about 1/4 slower.
+
 ### Notes
 
 * Crafting the parts requires 3x3 crafting grid, the Screw requires a saw and chisel to craft and the Basket requires a tool metal plate therefore at least Copper Age is required.
 * The screw nut and the lever always move down during the operation, no matter the direction the axle and the screw is turning, for the player's covenience.
 * Other devices can attach to the screw via an API.
+
+### Future features
+* It will be possible to operate the Screw Press manually.
 
