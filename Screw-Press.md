@@ -6,13 +6,11 @@ A wooden press that uses a lever driven by a screw to generate a great pressing 
 
 Screw Press is a 5x3x1 multiblock structure made up of Screw (2x), Bottom Rack (2x), Top Rack, Basin with Basket, Pressing Disk and Lever.
 
-Place a Bottom Rack, a Basin with Basket and another Bottom Rack in a row next to one another. Place a Top Rack on top of the Bottom Racks. 
-
-Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. 
-
-The tiles above and below the screw can be any block, however it is recommended to place Axles or leave empty to avoid clipping.
+Place a Bottom Rack, a Basin with Basket and another Bottom Rack in a row next to one another. Then place a Top Rack on top of the Bottom Racks. 
 
 Place the lever on the side of a rack and it will extend 2 tiles inside, and 1 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
+
+Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. The tiles above and below the screw can be any block, however it is recommended to place Axles or leave empty to avoid clipping.
 
 At least place a Pressing Disk on top of the Basin with Basket. 
 
@@ -35,6 +33,8 @@ Powering the axle above or below causes the Screw to rotate and operate the pres
 The screw press adds a great deal of load to the mechanism system and several gears may be needed to speed down the axle rotation and to reduce the power needed for the operation. The more power is provided, the faster the press can operate.
 
 The load depends on the firmness of the input material. For example grapes can be pressed more easily than apples, add less load, and can be pressed at higher speed with the same amount power.
+
+When all input material is pressed the Pressing Disc drops as low as in goes and the mechanism system will become blocked. To unblock the mechanism system, remove the Pressing Disc to release the screw nut.
 
 ### Notes
 
