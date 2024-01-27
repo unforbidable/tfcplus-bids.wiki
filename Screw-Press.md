@@ -36,11 +36,13 @@ The screw press adds a great deal of load to the mechanism system and several ge
 
 The load depends on the firmness of the input material. For example grapes can be pressed more easily than apples, add less load, and can be pressed at higher speed with the same amount power.
 
-Compared to TFC "Hopper Press", using a single waterwheel with minimal water column, pressing Grapes can be about 1/4 faster, but pressing Apples will be about 1/4 slower.
-
 ### Notes
 
 * Crafting the parts requires 3x3 crafting grid, the Screw requires a saw and chisel to craft and the Basket requires a tool metal plate therefore at least Copper Age is required.
+* Screw Press continues to press when the player sleeps or leaves the area, much unlike the classic TFC Stone Hopper press.
+* Compared to the classic TFC hopper press, using a single waterwheel with minimal water column, pressing Grapes can be about 1/4 faster, but pressing Apples will be about 1/4 slower.
+* Compared to the classic TFC hopper press, the Screw Press is 120% as efficient, which means less input is consumed to produce 1 unit of liquid. The efficiency can be changed in the configuration.
+* The Screw Press will accept food stuffs that have been cooked, but not if they have been processed in other ways (such as brined or pickled).
 * The screw nut and the lever always move down during the operation, no matter the direction the axle and the screw is turning, for the player's covenience.
 * Other devices can attach to the screw via an API.
 
