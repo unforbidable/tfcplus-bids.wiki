@@ -4,13 +4,21 @@ A wooden press that uses a lever driven by a screw to generate a great pressing 
 
 ### Construction
 
-Screw Press is a 5x3x1 multiblock structure made up of Screw (2x), Bottom Rack (2x), Top Rack, Basin with Basket, Pressing Disk and Lever.
+Screw Press is a 5x3x1 multiblock structure made up of Basin with Basket, Bottom Rack (2x), Top Rack, Pressing Disk, Lever and Screw (2x).
+
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/4aa6ed48-ae2a-4b66-b105-7ccf7158d067)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/ad127f83-20a0-4d51-8357-a52af8a82211)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/b0bd595a-4c7c-4d10-8914-600e9a299a2e)
+
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/ebf8f591-c286-4bf2-af99-1939a62fc13c)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/c4be3830-d97a-4cb5-b02c-d4f69c9d74b1)
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/fac1c6ad-f9f8-488d-92cb-76898744e0d6)
 
 Place a Bottom Rack, a Basin with Basket and another Bottom Rack in a row next to one another. Then place a Top Rack on top of the Bottom Racks. 
 
-Place the lever on the side of a rack and it will extend 2 tiles inside, and 1 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
+Place the Lever on the side of a rack and it will extend 2 tile away from the Rack, where the Screw needs to be placed vertically and attached to an Axle bellow, above or both directions if desirable.
 
-Place a bearing so that the Screw can be placed two tiles away from a Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. The tiles above and below the screw can be any block, however it is recommended to place Axles or leave empty to avoid clipping.
+Place a bearing so that the Screw can be placed two tiles away from the Screw Press Rack. Screw needs to be the 2nd and the 3rd tile above the ground. The tiles below (1st tile above ground) and above the screw (4th tile above ground) can be any block, however it is recommended to place Axles or leave empty to avoid clipping when the Lever rotates to its extreme positions.
 
 At least place a Pressing Disk on top of the Basin with Basket. 
 
@@ -22,7 +30,7 @@ Input material can be placed into and removed from the Basket via GUI when the P
 
 When the Pressing Disk and the Lever are placed, the lever angle will adjust to press on the disk according to the input material volume. The lever will be in its highest position if all the input slots are taken and the stacks are full or if the weight of the food items is at the maximum of 160 oz. If there is no item, the lever will fall to its lowest position.
 
-Output fluid is collected into the Basin under the Basket over time as the input items are consumed during the operation. The maximum capacity is 5000mB. The fluid can be collected any time by right clicking it while holding a compatible empty container, a large vessel or a barrel. The operation will automatically pause when the basin is full.
+Output fluid is collected into the Basin under the Basket over time as the input items are consumed during the operation. The maximum capacity is 8000mB. The fluid can be collected any time by right clicking it while holding a compatible empty container, a large vessel or a barrel. The operation will automatically pause when the basin is full.
 
 If applicable, output solids are placed into the output material slots in the Basket, and can be removed via the GUI when the Pressing Disk is removed. The operation will automatically pause when the output slots are full.
 
