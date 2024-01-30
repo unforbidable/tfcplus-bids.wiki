@@ -51,8 +51,9 @@ When all input material is pressed the Pressing Disc drops as low as in goes and
 * Compared to the classic TFC hopper press, using a single waterwheel with minimal water column, pressing Grapes can be about 1/4 faster, but pressing Apples will be about 1/4 slower.
 * Compared to the classic TFC hopper press, the Screw Press is 120% as efficient, which means less input is consumed to produce 1 unit of liquid. The efficiency can be changed in the configuration.
 * The Screw Press will accept food stuffs that have been cooked, but not if they have been processed in other ways (such as brined or pickled).
-* The screw nut and the lever always move down during the operation, no matter the direction the axle and the screw is turning, for the player's covenience.
+* The screw nut and the lever always move down during the operation, no matter the direction the axle and the screw is turning, for the player's convenience.
 * Other devices can attach to the screw via an API.
+* Given that the screw lead is 1/8 of block and its diameter is 0.3 of a block, the screw provides roughly 7.5 (ideal) mechanical advantage. The lever provides mechanical advantage of 3. This is on top any mechanical advantage provided by the gears.
 
 ### Future features
 * It will be possible to operate the Screw Press manually.
