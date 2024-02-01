@@ -57,6 +57,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [More Crops](More-Crops)
 * [Tallow](Tallow)
 * [Axle Wall Bearing](Axle-Wall-Bearing)
+* [Screw Press](Screw-Press)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -68,7 +69,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [More Fruit Trees](Fruit-Trees)
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
-* [Screw Press](Screw-Press)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
