@@ -38,9 +38,11 @@ There are currently 3 carving modes:
 * Corner (2x2x2)
 * Side (4x4x1)
 
-Current carving mode can be changed by pressing 'N' (key binding can be confugured), also during the carving of a single block.
+Current carving mode can be changed by pressing 'N' (key binding can be configured), also during the carving of a single block.
 
 The selected carving mode is shown in the GUI just right of the tool bar, but only during carving - while looking at an unlocked carving block and holding an [Adze](Adze).
+
+Selected bit or section is highlighted yellow when it can be carved out, and red when it can't.
 
 ### Notes
 
