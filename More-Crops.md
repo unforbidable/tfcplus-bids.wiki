@@ -103,13 +103,13 @@ It is still possible to plant hardy crops a bit too early in the autumn for them
 
 ### Seed conversion
 
-Regular seeds of Barley, Oat, Rye and Wheat are automatically converted to a Spring seed when the player picks them up off the ground. This can happen after harvesting regular cereal crops either planted or found in the wild, or after the seeds are dropped on the ground from the inventory. Seeds can also be converted using the crafting grid. Recipes to reverse the conversion are also available.
+Regular seeds of Barley, Oat, Rye and Wheat can be automatically converted to a Spring seed when the player picks them up off the ground. This can happen after harvesting regular cereal crops either planted or found in the wild, or after the seeds are dropped on the ground from the inventory. Seeds can also be converted using the crafting grid. Recipes to reverse the conversion are also available.
 
-Automatic conversion of regular seeds of cereal crops to new (spring) seeds can be disabled by setting `enableCerealSeedAutoConversion` to `false` in the config file.
+Automatic conversion of regular seeds of cereal crops to new (spring) seeds can be enabled by setting `enableCerealSeedAutoConversion` to `true` in the config file.
 
-Regular seeds of hardy TFC hardy crops (i.e. Onion, Cabbage, Garlic and Carrot) are automatically converted to a new hardy crop seed when the player picks them up off the ground. This can happen after harvesting these regular crops either planted or found in the wild, or after the seeds are dropped on the ground from the inventory. Seeds can also be converted using the crafting grid. Recipes to reverse the conversion are also available.
+Regular seeds of hardy TFC hardy crops (i.e. Onion, Cabbage, Garlic and Carrot) can be automatically converted to a new hardy crop seed when the player picks them up off the ground. This can happen after harvesting these regular crops either planted or found in the wild, or after the seeds are dropped on the ground from the inventory. Seeds can also be converted using the crafting grid. Recipes to reverse the conversion are also available.
 
-Automatic conversion of regular seeds of hardy crops to new seeds can be disabled by setting `enableHardySeedAutoConversion` to `false` in the config file.
+Automatic conversion of regular seeds of hardy crops to new seeds can be enabled by setting `enableHardySeedAutoConversion` to `true` in the config file.
 
 ### Notes
 
