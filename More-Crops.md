@@ -68,8 +68,6 @@ A minimal agriculture skill rank is required.
 
 ### Winter crops
 
-_Coming soon!_
-
 There is a chance that harvesting new crops will yield a winter crop seed in addition to the regular seed. The chance depends on the average bio temperature and the player's agriculture skill:
 - The lower the average bio temperature, the greater the chance. 
 - The higher the player's agriculture skill, the greater the chance.
@@ -88,8 +86,6 @@ For the winter crop cultivation to take place, a Spring cereal crop seed needs t
 Spring cereal crop seeds are Spring Barley Seeds, Spring Oat Seeds, Spring Rye Seed and Spring Wheat Seed.
 
 ### Autumn sowing
-
-_Coming soon!_
 
 Hardy crops much more likely survive winter even with rather harsh daily temperature fluctuation which is well known to TFC+ players. This allows sowing hardy crops in autumn.
 
