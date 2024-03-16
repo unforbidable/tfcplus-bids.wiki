@@ -46,13 +46,15 @@ Cooking mixes are crafted when the special ingredient slot contains an empty [La
 |---|---|---|---|
 | Fish Cooking Mix | Large Bowl | Fish | 1-3 vegetable, dairy, or meat items  |
 | Meat Cooking Mix | Large Bowl | Non-fish meat | 1-3 vegetable, dairy or meat items  |
-| Beans Cooking Mix | Large Bowl | Beans (protein) | 1-3 vegetable, dairy or meat items |
+| Bean Cooking Mix | Large Bowl | Beans (protein) | 1-3 vegetable, dairy or meat items |
 | Vegetable Cooking Mix | Large Bowl | Vegetable | 1-3 vegetable, dairy or meat items |
-| Porridge Cooking Mix | Large Bowl | Maize, Rice, or any ground grain | 1-3 vegetable, fruit or meat items |
+| Cereal Cooking Mix | Large Bowl | Maize, Rice, or any ground grain | 1-3 vegetable, fruit or meat items |
 
 Cooking mixes may first require being cooked inside the [Cooking Pot](Cooking-Pot) to become an edible meal and must be retrieved from the Cooking Pot with a bowl.
 
 Cooking mixes will decay inside the [Large Bowl](Large-Bowl) and in a [Cooking Pot](Cooking-Pot) as well. The rate of decay depends on the ingredients used.
+
+The distinct types of Cooking Mixes determine the fluid color and what recipes are available for them, and they are automatically named by the main ingredient, for example Beef Mix or Cabbage Mix.
 
 ### Notes
 - Other addons can add new custom salads and sandwiches
