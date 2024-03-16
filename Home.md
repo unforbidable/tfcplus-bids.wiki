@@ -40,7 +40,6 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Trapping Pit](Trapping-Pit)
 * [Saddle Quern](Saddle-Quern)
 * [Coarse Flour](Coarse-Flour)
-* [Porridge](Porridge)
 * [Plug and Feather](Plug-and-Feather)
 * [Stone Press](Stone-Press)
 * [Clay Lamp](Clay-Lamp)
@@ -72,3 +71,4 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
+* [~~Porridge~~](Porridge)
