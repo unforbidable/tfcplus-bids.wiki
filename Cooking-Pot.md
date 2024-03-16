@@ -45,7 +45,15 @@ When a cooking pot is broken and picked up, any recipe progress is reset.
 
 Cooking recipes process the liquid content using heat without an input item for a period of time.
 
-Cooking mixes prepared with a [Cooking Prep](Cooking-Prep) surface will be cooked this way.
+Cooking mixes prepared with a [Cooking Prep](Cooking-Prep) surface can be cooked this way.
+
+Cooking mixes can be added to a cooking pot when it is empty. Cooking mixes up 2 large bowls can be combined into a cooking pot as long as the ingredients used to make them are the same.
+
+Cooking mixes can be merged with liquids such as water or milk.
+
+Cooked cooking mixes typically become finished meals, that can be retrieved using ceramic bowls, consuming 250 mB at a time. A bowl of cooked meal weighs 20 oz.
+
+Cooked meals remain fresh for 18 hours after which they begin to rapidly decay.
 
 #### Resting
 
