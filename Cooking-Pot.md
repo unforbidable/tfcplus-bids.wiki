@@ -53,27 +53,27 @@ Cooking mixes can be merged with liquids such as water or milk.
 
 | Output | Input | Added Fluid |
 |---|---|---|
-| Fish + Water Cooking Mix | Fish Cooking Mix | Fresh Water |
-| Meat + Water Cooking Mix | Meat Cooking Mix | Fresh Water |
-| Bean + Water Cooking Mix | Bean Cooking Mix | Fresh Water |
-| Vegetable + Water Cooking Mix | Vegetable Cooking Mix | Fresh Water |
-| Cereal + Water Cooking Mix | Cereal Cooking Mix | Fresh Water |
-| Cereal + Milk Cooking Mix | Cereal Cooking Mix | Milk |
+| Fish + Water Mix | Fish Mix | Fresh Water |
+| Meat + Water Mix | Meat Mix | Fresh Water |
+| Bean + Water Mix | Bean Mix | Fresh Water |
+| Vegetable + Water Mix | Vegetable Mix | Fresh Water |
+| Cereal + Water Mix | Cereal Mix | Fresh Water |
+| Cereal + Milk Mix | Cereal Mix | Milk |
 
 Cooked cooking mixes typically become finished meals, that can be retrieved using ceramic bowls, consuming 250 mB at a time. A bowl of cooked meal weighs 20 oz.
 
 | Cooked Meal | Cooking Mix | Heat | Lid |
 |---|---|---|---|
-| Fish Stew | Fish Cooking Mix | LOW | Yes |
-| Fish Soup | Fish + Water Cooking Mix | LOW-MED | Yes |
-| Meat Stew | Meat Cooking Mix | LOW | Yes |
-| Meat Soup | Meat + Water Cooking Mix | LOW-MED | Yes |
-| Bean Stew | Bean Cooking Mix | LOW | Yes |
-| Bean Soup | Bean + Water Cooking Mix | LOW-MED | Yes |
-| Vegetable Stew | Vegetable Cooking Mix | LOW | Yes |
-| Vegetable Soup | Vegetable + Water Cooking Mix | LOW-MED | Yes |
-| Porridge | Cereal + Water Cooking Mix | LOW | Yes |
-| Porridge (Milk) | Cereal + Milk Cooking Mix | LOW | Yes |
+| Fish Stew | Fish Mix | LOW | Yes |
+| Fish Soup | Fish + Water Mix | LOW-MED | Yes |
+| Meat Stew | Meat Mix | LOW | Yes |
+| Meat Soup | Meat + Water Mix | LOW-MED | Yes |
+| Bean Stew | Bean Mix | LOW | Yes |
+| Bean Soup | Bean + Water Mix | LOW-MED | Yes |
+| Vegetable Stew | Vegetable Mix | LOW | Yes |
+| Vegetable Soup | Vegetable + Water Mix | LOW-MED | Yes |
+| Porridge | Cereal + Water Mix | LOW | Yes |
+| Porridge (Milk) | Cereal + Milk Mix | LOW | Yes |
 
 Cooked meals remain fresh for 18 hours after which they begin to rapidly decay.
 
