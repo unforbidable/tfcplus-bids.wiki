@@ -57,7 +57,7 @@ Cooking mixes will decay inside the [Large Bowl](Large-Bowl) and in a [Cooking P
 The distinct types of Cooking Mixes determine the fluid color and what recipes are available for them, and they are automatically named by the main ingredient, for example Beef Cooking Mix or Cabbage Cooking Mix.
 
 ### Notes
-- Other addons can add new custom salads and sandwiches
+- Other addons can add new custom salads, sandwiches and cooking mixes
 
 ### Future features
 - Sandwiches may require to be cooked in order to become an edible meal after crafting.
