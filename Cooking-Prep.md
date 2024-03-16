@@ -54,7 +54,7 @@ Cooking mixes may first require being cooked inside the [Cooking Pot](Cooking-Po
 
 Cooking mixes will decay inside the [Large Bowl](Large-Bowl) and in a [Cooking Pot](Cooking-Pot) as well. The rate of decay depends on the ingredients used.
 
-The distinct types of Cooking Mixes determine the fluid color and what recipes are available for them, and they are automatically named by the main ingredient, for example Beef Mix or Cabbage Mix.
+The distinct types of Cooking Mixes determine the fluid color and what recipes are available for them, and they are automatically named by the main ingredient, for example Beef Cooking Mix or Cabbage Cooking Mix.
 
 ### Notes
 - Other addons can add new custom salads and sandwiches
