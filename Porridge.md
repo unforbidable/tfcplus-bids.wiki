@@ -2,6 +2,8 @@
 
 Porridge is simple food that enables consuming grain without the loss of nutrition in the early game.
 
+Please consider making porridge meals from Cereal Mixes created at a [Cooking Prep](Cooking-Prep) that can be mixed with Fresh Water or Milk and cooked in a [Cooking Pot](Cooking-Pot). The ability to cook crushed grain into porridge meal directly may be removed in the future.
+
 ### Recipe
 
 First crush any grain type into [Coarse Flour](Coarse-Flour) using the [Saddle Quern](Saddle-Quern).
@@ -15,7 +17,3 @@ Consume Porridge to restore hunger. Crushing and cooking grain allows the Porrid
 ### Notes
 
 * Porridge can be used as an ingredient for a salad, which currently simulates a porridge meal.
-
-### Future Features
-
-* It will be possible to make porridge with milk and to mix it with some fruits, meat and root vegetables to create more fulfilling meals.
