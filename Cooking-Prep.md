@@ -44,11 +44,11 @@ Cooking mixes are crafted when the special ingredient slot contains an empty [La
 
 | Output | Vessel | Main Ingredient | Subsidiary Ingredients |
 |---|---|---|---|
-| Fish Cooking Mix | Large Bowl | Fish | 1-3 vegetable items or meat items  |
-| Meat Cooking Mix | Large Bowl | Non-fish meat | 1-3 vegetable items or meat items  |
-| Beans Cooking Mix | Large Bowl | Beans (protein) | 1-3 vegetable or meat items |
-| Vegetable Cooking Mix | Large Bowl | Vegetable | 1-3 vegetable or meat items |
-| Porridge Cooking Mix | Large Bowl | Any grain or flour | 1-3 vegetable, fruit or meat items |
+| Fish Cooking Mix | Large Bowl | Fish | 1-3 vegetable, dairy, or meat items  |
+| Meat Cooking Mix | Large Bowl | Non-fish meat | 1-3 vegetable, dairy or meat items  |
+| Beans Cooking Mix | Large Bowl | Beans (protein) | 1-3 vegetable, dairy or meat items |
+| Vegetable Cooking Mix | Large Bowl | Vegetable | 1-3 vegetable, dairy or meat items |
+| Porridge Cooking Mix | Large Bowl | Maize, Rice, or any ground grain | 1-3 vegetable, fruit or meat items |
 
 Cooking mixes may first require being cooked inside the [Cooking Pot](Cooking-Pot) to become an edible meal and must be retrieved from the Cooking Pot with a bowl.
 
