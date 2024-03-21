@@ -15,7 +15,8 @@ Food -
 [Porridge](Porridge), 
 [More Sandwiches](Cooking-Prep#sandwiches), 
 [Goat Cheese](More-Milk),
-[Tallow](Tallow)
+[Tallow](Tallow),
+[Bamboo Shoots](Bamboo-Shoots)
 
 Devices - 
 [Clay Crucible](Crucible),
