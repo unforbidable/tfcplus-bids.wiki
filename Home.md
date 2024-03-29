@@ -63,6 +63,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Seedling Tray](Seedling-Tray)
 * [Lantern](Lantern)
 * [Stick Fence](Stick-Fence)
+* [Log Fence](Log-Fence)
 * [Well Water](Well-Water)
 * [Ladder](Ladder)
 * [More Fruit Trees](Fruit-Trees)
