@@ -10,7 +10,7 @@ Refine Bamboo Sapling using a knife.
 
 ### Usage
 
-Raw Bamboo Shoots should be cooked before they are consumed.
+Raw Bamboo Shoots are poisonous and should be cooked before they are consumed.
 
 ### Notes
 
