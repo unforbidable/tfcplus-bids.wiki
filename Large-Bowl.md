@@ -28,8 +28,6 @@ A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Hone
 
 #### Milking animals
 
-_Coming soon!_
-
 Large bowl can be used to milk animals, i.e. cows and goats. 
 
 Because using a large bowl to milk animals produces only 500 mB of milk at a time, animals can be milked twice as often. Cows can be milked twice a day and goats can be milked once every 2 and a half days.
