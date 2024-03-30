@@ -16,7 +16,7 @@ Palisade blocks will connect together to create a seamless wall with corners and
 
 Instead of connecting to adjacent solid blocks a continuous palisade wall will try to fill in the gaps. This allows the construction of walkways that attach to the palisade, terrace walls and so on.
 
-The posts of a palisade wall have uneven height at random, unless they connect to gates and solid blocks, or a solid block is placed on top of them.
+The posts of a palisade wall have uneven height at random, unless they connect to gates and solid blocks, and unless a solid block is placed on top of them.
 
 The collision height of a palisade block is set to 1.5 blocks with the following exceptions:
 
