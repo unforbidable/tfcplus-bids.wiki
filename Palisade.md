@@ -4,7 +4,7 @@ A wall-like structure made out of logs standing upright.
 
 ### Recipe
 
-Craft two logs place vertically with an axe  beside them.
+Craft an axe with two logs placed vertically.
 
 ### Placement
 
@@ -22,4 +22,3 @@ The collision height of a palisade block is set to 1.5 blocks with the following
 
 * The outlying post at the end of a palisade wall has height of 0.5 blocks
 * Palisade that fills gaps with solid blocks has height of 1 block
-
