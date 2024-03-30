@@ -1,6 +1,6 @@
 ### Description
 
-A wall structure made out of logs standing upright.
+A wall-like structure made out of logs standing upright.
 
 ### Recipe
 
