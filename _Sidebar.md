@@ -35,7 +35,8 @@ Devices -
 [Wall Hook](Wall-Hook),
 [Cooking Pot](Cooking-Pot),
 [Cooking Prep](Cooking-Prep),
-[Axle Wall Bearing](Axle-Wall-Bearing)
+[Axle Wall Bearing](Axle-Wall-Bearing),
+[Straw Nest](Straw-Nest)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
@@ -49,7 +50,9 @@ Building Blocks -
 [Rough Stone](Rough-Stone),
 [Rough Stone Bricks](Rough-Stone),
 [Log Walls](Log-Wall),
-[Wattle Trapdoor](Wattle-Trapdoor)
+[Wattle Trapdoor](Wattle-Trapdoor),
+[Wattle Gate](Wattle-Gate),
+[Palisade](Palisade)
 
 Materials - 
 [Ore Bits](Ore-Bits),
