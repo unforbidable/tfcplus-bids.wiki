@@ -21,7 +21,7 @@ The posts of a palisade wall have uneven height at random, unless they connect t
 The collision height of a palisade block is set to 1.5 blocks with the following exceptions:
 
 * The outlying post at the end of a palisade wall has collision height of 0.5 blocks
-* Palisade that fills gaps with solid blocks has collision height of 1 block
+* Palisade walls that fill gaps with solid blocks have collision height of 1 block
 
 ### Notes
 
