@@ -62,6 +62,7 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Lantern](Lantern)
+* [Straw Nest](Straw-Nest)
 * [Wattle Gate](Wattle-Gate)
 * [Palisade](Palisade)
 * [Well Water](Well-Water)
