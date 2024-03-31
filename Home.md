@@ -57,14 +57,14 @@ As such you won't find huge conceptual changes here, or anything that upsets the
 * [Tallow](Tallow)
 * [Axle Wall Bearing](Axle-Wall-Bearing)
 * [Screw Press](Screw-Press)
+* [Wattle Gate](Wattle-Gate)
+* [Palisade](Palisade)
+* [Straw Nest](Straw-Nest)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
 * [Seedling Tray](Seedling-Tray)
 * [Lantern](Lantern)
-* [Straw Nest](Straw-Nest)
-* [Wattle Gate](Wattle-Gate)
-* [Palisade](Palisade)
 * [Well Water](Well-Water)
 * [Ladder](Ladder)
 * [More Fruit Trees](Fruit-Trees)
