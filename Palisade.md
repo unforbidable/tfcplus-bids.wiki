@@ -22,3 +22,7 @@ The collision height of a palisade block is set to 1.5 blocks with the following
 
 * The outlying post at the end of a palisade wall has height of 0.5 blocks
 * Palisade that fills gaps with solid blocks has height of 1 block
+
+### Notes
+
+* Non-player entities observe extended collision boundaries in hopes to prevent animals from escaping by glitching through them.
