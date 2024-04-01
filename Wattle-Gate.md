@@ -10,8 +10,8 @@ Combine a pole and a wattle panel in the crafting grid.
 
 ### Placement
 
-Wattle, stone walls and [Palisade](Palisade) will connect to a Wattle Gate. Wooden fences will not.
+Wattle, stone walls and [Palisade](Palisade) will connect to a Wattle Gate while wooden fences will not.
 
 ### Notes
 
-* Wattle gate cannot be operated with redstone.
+* Wattle gate cannot be operated with redstone signals.
