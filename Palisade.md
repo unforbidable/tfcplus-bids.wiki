@@ -6,9 +6,13 @@ A wall-like structure made out of logs standing upright.
 
 Craft an axe with two logs placed vertically.
 
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/9dbcfee9-66b1-4804-adb3-e7e772e09257)
+
+Only Palisade from true wood logs (logs that can be peeled) is available, however fresh, non-peeled logs can be used to craft it. There is no palisade from Bamboo, Palm and Yoshua currently.
+
 ### Placement
 
-Placed Palisade blocks will connect to one another, stone walls, wattle, [Wattle Gate](Wattle-Gate) and fence gates. Stone walls and wattle will in turn connect to Palisade. Palisade and wooded fences will not currently connect to one other.
+Placed Palisade blocks will connect to stone walls, wattle, [Wattle Gate](Wattle-Gate) and fence gates. Stone walls and wattle will in turn connect to Palisade. Palisade and wooded fences will not connect to one other.
 
 A single palisade block will render as a single post on which a torch or [Clay Lamp](Clay-Lamp) can be placed.
 
