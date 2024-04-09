@@ -6,7 +6,7 @@ Any addition is designed in a way that fits into the world of TFC, and especiall
 
 As such you won't find huge conceptual changes here, or anything that upsets the progression and balance... much. To the contrary, many features simply add things to do in the lower tech levels, perhaps even lessening the urge to progress, although with limited scope and function, so that the reasons to progress are not entirely removed.
 
-Specifically, among other things, this mod expands the Stone Age period of the game by adding means to quarry and carve stone and create simple stone based machines for grinding and pressing, and allows rough stone and logs as material for buildings and fences, all quite appropriate for the Neolithic period.
+Specifically, among other things, this mod expands the Stone Age period of the game by adding means to quarry and carve stone and create simple stone machines for grinding and pressing, and allows rough stone and logs as material for buildings and fences, all quite appropriate for the Neolithic period.
 
 [Getting Started](How-To-Play)
 
