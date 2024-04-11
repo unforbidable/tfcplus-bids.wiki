@@ -10,7 +10,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 
 [Getting Started](How-To-Play)
 
-[Achievements](Achievements) (Planned)
+[Achievements](Achievements)
 
 ### Features
 * [Clay and Fireclay Crucible](Crucible)
