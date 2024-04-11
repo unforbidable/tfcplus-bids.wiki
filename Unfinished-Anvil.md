@@ -18,6 +18,8 @@ Weld an unfinished anvil with another double ingot and flux to advance it to the
 
 After 7 double ingots are welded together, the last stage (6) unfinished anvil needs to be placed in the anvil work slot, where it can be finished using 3 hits.
 
+![image](https://github.com/unforbidable/tfcplus-bids/assets/14938119/59258a66-ed1f-439a-83f6-1574c4abd1ee)
+
 Double ingots and unfinished anvil need to be heated up to welding temperature. The usual welding requirement regarding the tier of the anvil used applies.
 
 It is possible to weld together an anvil in this fashion from following metals: Copper, Bronze, Bismuth Bronze, Black Bronze, Rose Gold, Wrought Iron, Steel, Black Steel, Blue Steel and Red Steel.
