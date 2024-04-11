@@ -24,7 +24,7 @@ It is possible to weld together an anvil in this fashion from following metals: 
 
 ### Notes
 
-* The Bronze Age achievement will be granted in the last step of the process of making an appropriate anvil.
+* The Bronze Age achievement will be granted after the last step of the process of making an appropriate anvil.
 * Unfinished anvil presents a more involved way to make anvils, however the ability to craft anvils in the crafting grid is still available.
 * Unfinished anvil can be melted in TFC crucible and the new [Fire Clay Crucible](Crucible).
 * When an unfinished anvil melts in the forge, it turns into an appropriate number of unshaped metal molds. Due to the lack of support for blocks melting in a forge, empty molds are neither required not consumed in such an event, and the unshaped metal molds appear in a single stack. You may dispose of these extra molds for fair play after retrieving the metal.
