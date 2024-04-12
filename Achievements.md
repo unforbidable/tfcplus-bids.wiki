@@ -11,3 +11,4 @@ The mod also tracks the following Stats:
 * Blocks quarried
 * Meals cooked
 * Saddle quern used
+* Firewood chopped
