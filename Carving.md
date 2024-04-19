@@ -47,5 +47,7 @@ Selected bit or section is highlighted yellow when it can be carved out, and red
 ### Notes
 
 * Unlike chiseled blocks, a carved block displays the proper texture of the original block for each side, with the exception of sandstone dynamic layer colors.
+* Unlike chiseled blocks, the material of a carved plank or log block remains as "wood".
 * Carving can produce blocks and items matching a 4x4x4 recipe.
 * Carving recipe including carving patterns can be viewed in game when **Not Enough Items (NEI)** mod is installed.
+
