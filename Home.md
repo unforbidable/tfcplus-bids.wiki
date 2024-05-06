@@ -72,6 +72,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [More Fruit Trees](Fruit-Trees)
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
+* [Horse Mill](Horse-Mill)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
