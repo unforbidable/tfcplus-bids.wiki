@@ -34,4 +34,4 @@ The effective power ratio is also adjusted using the genetic disposition of each
 
 ### Notes
 
-* Power ratio contribution of an animal simulates its ability as well ass its willingness to pull the Horse Mill.
+* Power ratio contribution of an animal simulates its ability as well as its willingness to pull the Horse Mill.
