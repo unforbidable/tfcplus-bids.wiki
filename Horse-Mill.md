@@ -14,7 +14,7 @@ Up to two eligible animals brought underneath the Horse Mill will get automatica
 
 Animals attached to the arms will pull the arms as long as they have been fed. Horse Mill always rotates at a constant speed, which is 1/16 of that of a waterwheel. The power provided by the Horse Mill depends on the number and the kinds of the animals.
 
-### Eligible Animals
+### Power
 
 The following table lists animals which are eligible to pull the arms of a Horse Mill, as well as how much power they generate.
 
