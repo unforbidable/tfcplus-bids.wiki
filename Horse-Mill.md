@@ -26,7 +26,7 @@ The following table lists animals which are eligible to pull the arms of a Horse
 
 Animals need to be adults and need to have familiarity at least 25%.
 
-The power ratio listed is for animals which have familiarity 100%. If an animal has lower familiarity than 100% the power is reduced up to 25% of the value. This means a captured wild horse (first generation) can only contribute about 0.1 effective power ratio.
+The power ratio listed is for animals which have familiarity 100%. If an animal has lower familiarity than 100% the power is reduced up to 25% of the value. This means a captured wild horse (first generation) can only contribute about 0.16 effective power ratio.
 
 The effective power ratio is also adjusted using the genetic disposition of each individual animal.
 
