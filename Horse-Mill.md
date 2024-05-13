@@ -8,7 +8,7 @@ Crafting a Horse Mill requires 6 plank blocks, 2 ropes and 1 iron plate.
 
 ### Usage
 
-Place a Horse Mill between two vertical Axles. Two blocks of air underneath the arms are needed for valid placement.
+Place a Horse Mill between two vertical Axles. One block of air underneath the arms are needed for valid placement.
 
 Up to two eligible animals brought underneath the Horse Mill get automatically attached to a arm. Animals attached to the arms will turn the Horse Mill as long as they have been fed. Powered Horse Mill always rotates at a constant speed, which is 1/16 of that of a waterwheel. The power provided by the Horse Mill is variable and it depends on the number and the kinds of attached animals.
 
