@@ -4,17 +4,17 @@ Horse Mill is a device which can provide power for TFC+ mechanisms using horse p
 
 ### Recipe
 
-Crafting a Horse Mill requires 6 plank blocks, 2 ropes and 1 iron plate.
+Crafting a Horse Mill requires 4 plank blocks, 4 ropes and 1 iron plate.
 
 ### Usage
 
-Place a Horse Mill between two vertical Axles. Two blocks of air underneath the arms are needed for valid placement.
+Place a Horse Mill between two vertical Axles. Two blocks of air underneath are needed for valid placement.
 
-Up to two eligible animals brought underneath the Horse Mill get automatically attached to a arm. Animals attached to the arms will turn the Horse Mill as long as they have been fed. Powered Horse Mill always rotates at a constant speed, which is 1/16 of that of a waterwheel. The power provided by the Horse Mill is variable and it depends on the number and the kinds of attached animals.
+An eligible animal brought underneath the Horse Mill gets automatically attached and  will turn the Horse Mill as long as they have been fed. Powered Horse Mill always rotates at a constant speed, which is 1/16 of that of a waterwheel. The power provided by the Horse Mill is variable and it depends on the kind of attached animal.
 
 ### Generated Power
 
-The following table lists animals which are eligible to pull the arms of a Horse Mill, as well as how much power they generate.
+The following table lists animals which are eligible to pull a Horse Mill, as well as how much power they generate.
 
 | Name | Power |
 |---|---|
@@ -35,3 +35,7 @@ The power is also adjusted using the genetic disposition of each individual anim
 
 * Power ratio contribution of an animal simulates its ability as well as its willingness to pull the Horse Mill.
 * A captured wild horse (first generation) can only contribute about 0.5 * 0.34 = 0.17 effective power.
+
+### Known Issues
+
+* Attached animal may decided to sleep during the night and a storm, however this has no effect on power generation.
