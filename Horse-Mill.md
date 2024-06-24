@@ -12,7 +12,9 @@ Place a Horse Mill between two vertical Axles. Two blocks of air underneath are 
 
 An eligible animal brought underneath the Horse Mill gets automatically attached and  will turn the Horse Mill as long as they have been fed. Powered Horse Mill always rotates at a constant speed, which is 1/16 of that of a waterwheel. The power provided by the Horse Mill is variable and it depends on the kind of attached animal.
 
-### Generated Power
+By default a powered Horse Mill rotates in right-handed direction. The direction can be changed by right clicking the Horse Mill using a hammer if needed.
+
+### Power genration
 
 The following table lists animals which are eligible to pull a Horse Mill, as well as how much power they generate.
 
@@ -34,7 +36,7 @@ The power is also adjusted using the genetic disposition of each individual anim
 ### Notes
 
 * Power ratio contribution of an animal simulates its ability as well as its willingness to pull the Horse Mill.
-* A captured wild horse (first generation) can only contribute about 0.5 * 0.34 = 0.17 effective power.
+* A captured wild horse (first generation) can only contribute about 0.5 * 0.34 = 0.17 effective power. This should be enough for welding iron.
 
 ### Known Issues
 
