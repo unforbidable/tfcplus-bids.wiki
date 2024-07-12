@@ -44,6 +44,34 @@ The process of making charcoal is similar to making charcoal using classic TFC l
 
 Pitch isn't currently being collected into hoppers.
 
+### Flamability
+
+_Coming soon!_
+
+Wood piles burn over time instead of instantly, if they are left exposed after being set on fire.
+
+The burning time depends on the kind of wood items burning, and how much the Wood Pile is exposed. The kind of wood items burning also affects how much heat is produced.
+
+Burning wood piles has the following applications:
+
+* Pyres - light and heat source
+* Kilns - pottery firing
+* Fire-Setting - cracking raw stone for mining
+
+### Fire-setting
+
+_Coming soon!_
+
+Fire-setting is a process of heating raw stone (including ore) until it cracks due to temperature difference.
+
+Cracked raw stone can be mined for the same drops as mining the original raw stone with the following benefits:
+
+* Mining is faster
+* No cave-ins
+* Adzes can be used
+
+Only sedimentary and metamorphic rocks can be cracked using fire-setting.
+
 ### Notes
 
 * A wood pile can accept items by other mods and can also season them if desired, via the API.
