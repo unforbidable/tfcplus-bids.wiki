@@ -68,7 +68,7 @@ Fire-setting is a process of heating raw stone until it cracks due to temperatur
 
 Begin the process by placing a wood pile containing seasoned firewood in the designated area, then set it on fire. As the firewood burns, the surrounding raw stone will crack.
 
-Sufficient amount of heat can propagate deeper into the rock and causes raw stone that is further away to crack as well.
+Sufficient amount of heat can propagate deeper into the rock and causes raw stone that is further away to crack as well, however it is more efficient to set up multiple smaller wood piles.
 
 Cracked raw stone can be mined for the same drops as mining the original raw stone (including any ore chunks and minerals) with the following benefits:
 
