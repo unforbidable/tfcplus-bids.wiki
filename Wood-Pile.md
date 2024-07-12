@@ -64,19 +64,21 @@ A wood pile can be set on fire by throwing a lit torch on top of it, or lighting
 
 _Coming soon!_
 
-Fire-setting is a process of heating raw stone (including ore) until it cracks due to temperature difference.
+Fire-setting is a process of heating raw stone until it cracks due to temperature difference.
 
 Begin the process by placing a wood pile containing seasoned firewood in the designated area, then set it on fire. As the firewood burns, the surrounding raw stone will crack.
 
 Sufficient amount of heat can propagate deeper into the rock and causes raw stone that is further away to crack as well.
 
-Cracked raw stone can be mined for the same drops as mining the original raw stone with the following benefits:
+Cracked raw stone can be mined for the same drops as mining the original raw stone (including any ore chunks and minerals) with the following benefits:
 
 * Faster mining
 * No cave-ins
 * Adzes can be used
 
 Only sedimentary and metamorphic rocks can be cracked using fire-setting.
+
+As a special case, fire-setting cannot be used to crack coal deposits.
 
 ### Notes
 
