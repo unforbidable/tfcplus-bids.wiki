@@ -58,15 +58,19 @@ Burning wood piles has the following applications:
 * Kilns - pottery firing
 * Fire-Setting - cracking raw stone for mining
 
+A wood pile can be set on fire by throwing a lit torch on top of it, or lighting a firepit next to it. The firepit needs to be touching the wood pile on one side, and exposed only on one other side (inside a hole or a tunnel).
+
 ### Fire-setting
 
 _Coming soon!_
 
 Fire-setting is a process of heating raw stone (including ore) until it cracks due to temperature difference.
 
+Begin the process by placing a wood pile containing seasoned firewood in the designated area, then set it on fire. As the firewood burns, the surrounding raw stone will crack.
+
 Cracked raw stone can be mined for the same drops as mining the original raw stone with the following benefits:
 
-* Mining is faster
+* Faster mining
 * No cave-ins
 * Adzes can be used
 
