@@ -87,6 +87,7 @@ As a special case, fire-setting cannot be used to crack coal deposits.
 * Chopped logs take advantage of Log Wall textures and render differently than they do in a TFC log pile.
 * Wood Pile can be oriented in all 4 horizontal directions.
 * TFC log pile and unseasoned TFC logs are still required to run a beehive kiln.
+* Fire-setting is event driven which allows other mods to initiate it and consume it.
 
 ### Future Features
 
