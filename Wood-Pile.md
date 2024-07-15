@@ -76,9 +76,7 @@ Cracked raw stone can be mined for the same drops as mining the original raw sto
 * No cave-ins
 * Adzes can be used
 
-Only sedimentary and metamorphic rocks can be cracked using fire-setting.
-
-As a special case, fire-setting cannot be used to crack coal deposits.
+Any raw stone and ore blocks can be cracked using fire-setting, with the notable exception of coal deposits.
 
 ### Notes
 
