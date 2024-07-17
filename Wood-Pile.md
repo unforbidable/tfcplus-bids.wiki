@@ -44,11 +44,14 @@ The process of making charcoal is similar to making charcoal using classic TFC l
 
 Pitch isn't currently being collected into hoppers.
 
-### Flamability
-
-_Coming soon!_
+### Flammability
 
 Wood piles burn over time instead of instantly, if they are left exposed after being set on fire.
+
+Only items which are a valid fuel for a firepit will burn in a wood pile which by default is the following:
+
+* [Seasoned Firewood](Firewood)
+* [Tied Bundle of Sticks](Stick-Bundle)
 
 The burning time depends on the kind of wood items burning, and how much the Wood Pile is exposed. The kind of wood items burning also affects how much heat is produced.
 
@@ -61,8 +64,6 @@ Burning wood piles has the following applications:
 A wood pile can be set on fire by throwing a lit torch on top of it, or lighting a firepit next to it. The firepit needs to be touching the wood pile on one side, and exposed only on one other side (inside a hole or a tunnel).
 
 ### Fire-setting
-
-_Coming soon!_
 
 Fire-setting is a process of heating raw stone until it cracks due to temperature difference.
 
