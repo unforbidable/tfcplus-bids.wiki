@@ -48,7 +48,7 @@ Pitch isn't currently being collected into hoppers.
 
 Wood piles burn over time instead of instantly, if they are left exposed after being set on fire.
 
-Only items which are a valid fuel for a firepit will burn in a wood pile which by default is the following:
+Only items which are a valid fuel for the new [Firepit](Firepit) can burn in a wood pile, which by default is the following:
 
 * [Seasoned Firewood](Firewood)
 * [Tied Bundle of Sticks](Stick-Bundle)
