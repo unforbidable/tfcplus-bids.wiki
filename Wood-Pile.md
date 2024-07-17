@@ -58,7 +58,7 @@ The burning time depends on the kind of wood items burning, and how much the Woo
 Burning wood piles has the following applications:
 
 * Pyres - light and heat source
-* Kilns - pottery firing
+* Kilns - pottery firing (coming soon)
 * Fire-Setting - cracking raw stone for mining
 
 A wood pile can be set on fire by throwing a lit torch on top of it, or lighting a firepit next to it. The firepit needs to be touching the wood pile on one side, and exposed only on one other side (inside a hole or a tunnel).
