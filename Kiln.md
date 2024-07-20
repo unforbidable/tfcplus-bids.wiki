@@ -13,7 +13,7 @@ There are 3 variations of kilns available: Beehive kiln, Tunnel kiln and Square 
 | Square | 4 | 0 | - |
 | Beehive | 8 | 1 | Adapted from TFC+ |
 
-Tunnel kiln and Square kiln differ only in shape, and they can be built with a [Mud Brick Chimney](Mud-Brick-Chimney), which makes the available before acquiring a saw and a chisel. Beehive kiln requires a stone brick chimney to build.
+Tunnel kiln and Square kiln differ only in shape, and they can be built with a [Mud Brick Chimney](Mud-Brick-Chimney), which means they can be constructed before acquiring a saw and a chisel. Beehive kiln requires a stone brick chimney to build.
 
 ### Heat source
 
