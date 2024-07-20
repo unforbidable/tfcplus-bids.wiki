@@ -38,4 +38,5 @@ If there is more fuel left after the process is complete, the heat source will r
 
 ### Notes
 
-* 
+* More kiln heat sources can be added via the API.
+* More kiln chamber types can be added via the API.
