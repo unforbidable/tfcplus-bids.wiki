@@ -1,0 +1,41 @@
+
+### Description
+
+Kiln is a multi block structure used for firing pottery that consists of a heat source and a chamber with a chimney.
+
+### Variations
+
+There are 3 variations of kilns available: Beehive kiln, Tunnel kiln and Square kiln.
+
+| Shape | Pottery slots | Minimal chimney tier | Notes |
+|---|---|---|---|
+| Beehive | 8 | 1 | Adapted from TFC+ |
+| Tunnel | 4 | 0 | - |
+| Square | 4 | 0 | - |
+
+Tunnel kiln and Square kiln differ only in shape, and they can be built with a mudbrick chimney, which makes the available before acquiring a saw and a chisel. Beehive kiln requires a stone brick chimney to build.
+
+### Heat source
+
+Burning [Wood Pile](Wood-Pile) is currently the only heat source. 
+
+It is recommended to leave at most 2 sides exposed. Exposing no more than 2 sides makes the wood pile burn faster.
+
+For the kiln firing process to finish, the wood pile needs to be burning for a certain period of time and a certain amount of heat needs to accumulate. 
+
+This means depending on the type of wood the process can finish sooner (or later) having burned less (or more) than 16 items.
+
+Baobab firewood is used as the baseline and when used as fuel the process will finish in 18 hours consuming 16 items. 
+As a contrast, when Oak firewood is used as fuel the process will finish in about 15 hours consuming only 7 items.
+
+### Process
+
+As soon as the heat source is lit and the kiln chamber structure is valid the process will start. Removing the heat source or breaking the kiln chamber structure interrupts and resets any progress.
+
+Fire particles will appear on top of the chimney and stay until either the process is interrupted or completed.
+
+If there is more fuel left after the process is complete, the heat source will remain lit. In case of wood pile, any excess items can be removed to save fuel.
+
+### Notes
+
+
