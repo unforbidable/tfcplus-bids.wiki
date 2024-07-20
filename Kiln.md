@@ -3,11 +3,11 @@
 
 Kiln is a multi block structure used for firing pottery that consists of a heat source and a chamber with a chimney.
 
-### Chamber shapes
+### Chamber types
 
 There are 3 variations of kilns available: Beehive kiln, Tunnel kiln and Square kiln.
 
-| Shape | Pottery slots | Minimal chimney tier | Notes |
+| Type | Pottery slots | Minimal chimney tier | Notes |
 |---|---|---|---|
 | Tunnel | 4 | 0 | - |
 | Square | 4 | 0 | - |
@@ -19,7 +19,7 @@ Tunnel kiln and Square kiln differ only in shape, and they can be built with a [
 
 Burning [Wood Pile](Wood-Pile) is currently the only heat source. 
 
-It is recommended to leave no more than 2 sides of the burning wood pile exposed. Exposing no more than 2 sides makes the wood pile burn faster. Faster burning can speed up the process, especially for wood types that burn at lower temperature, however more items will need to be consumed, and that may require refilling the wood pile during the process.
+It is recommended to leave no more than 2 sides of the burning wood pile exposed. Exposing more than 2 sides causes the wood pile to burn faster. Faster burning means the heat will accumulate faster and that can speed up the process, especially for wood types that burn at lower temperature, however more items will need to be consumed, which may require refilling the wood pile during the process.
 
 For the kiln firing process to finish, the wood pile needs to be burning for a certain period of time and a certain amount of heat needs to accumulate. 
 
@@ -38,4 +38,4 @@ If there is more fuel left after the process is complete, the heat source will r
 
 ### Notes
 
-
+* 
