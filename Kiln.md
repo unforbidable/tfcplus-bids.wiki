@@ -23,7 +23,7 @@ It is recommended to leave at most 2 sides exposed. Exposing no more than 2 side
 
 For the kiln firing process to finish, the wood pile needs to be burning for a certain period of time and a certain amount of heat needs to accumulate. 
 
-This means depending on the type of wood the process can finish sooner (or later) having burned less (or more) than 16 items.
+This means depending on the type of wood the process can finish sooner (or later) having burned less (or more) items.
 
 Baobab firewood is used as the baseline and when used as fuel the process will finish in 18 hours consuming 16 items. 
 As a contrast, when Oak firewood is used as fuel the process will finish in about 15 hours consuming only 7 items.
