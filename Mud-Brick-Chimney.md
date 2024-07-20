@@ -18,7 +18,7 @@ Other than esthetical use, a mud brick chimney allows the construction of the [F
 
 For progression and balance reasons, mud brick chimney blocks are not considered valid chimney blocks in a TFC+ beehive kiln structure.
 
-Mud brick chimney can be used as a chimney in a Tunnel [Kiln](Kiln) and a Square [Kiln](Kiln).
+Mud brick chimney is a valid chimney block in a basic [Kiln](Kiln) chamber structure such as Tunnel kiln and Square kiln.
 
 ### Notes
 
