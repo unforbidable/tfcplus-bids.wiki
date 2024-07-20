@@ -18,6 +18,8 @@ Other than esthetical use, a mud brick chimney allows the construction of the [F
 
 For progression and balance reasons, mud brick chimney blocks are not considered valid chimney blocks in a TFC+ beehive kiln structure.
 
+Mud brick chimney can be used as a chimney in a Tunnel [Kiln](Kiln) and a Square [Kiln](Kiln).
+
 ### Notes
 
 * Mud brick chimney is considered tier 0, a chiseled brick chimney is considered tier 1, and fire brick chimney, currently not implemented, tier 2 chimney block.
