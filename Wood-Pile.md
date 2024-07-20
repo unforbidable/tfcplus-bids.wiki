@@ -81,7 +81,7 @@ Any raw stone and ore blocks can be cracked using fire-setting, with the notable
 
 ### Kiln heat source
 
-Burning wood pile can act as a heat source for a [Kiln chamber](Kiln).
+Burning wood pile can act as a heat source for a [Kiln](Kiln) chamber.
 
 ### Notes
 
