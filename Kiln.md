@@ -19,7 +19,7 @@ Tunnel kiln and Square kiln differ only in shape, and they can be built with a [
 
 Burning [Wood Pile](Wood-Pile) is currently the only heat source. 
 
-It is recommended to leave at most 2 sides exposed. Exposing no more than 2 sides makes the wood pile burn faster. Faster burning can speed up the process, especially for wood types that burn at lower temperature, however more items will need to be consumed, and that may require refilling the wood pile during the process.
+It is recommended to leave no more than 2 sides of the burning wood pile exposed. Exposing no more than 2 sides makes the wood pile burn faster. Faster burning can speed up the process, especially for wood types that burn at lower temperature, however more items will need to be consumed, and that may require refilling the wood pile during the process.
 
 For the kiln firing process to finish, the wood pile needs to be burning for a certain period of time and a certain amount of heat needs to accumulate. 
 
