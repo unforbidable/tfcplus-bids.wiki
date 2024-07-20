@@ -3,7 +3,7 @@
 
 Kiln is a multi block structure used for firing pottery that consists of a heat source and a chamber with a chimney.
 
-### Variations
+### Chamber shapes
 
 There are 3 variations of kilns available: Beehive kiln, Tunnel kiln and Square kiln.
 
