@@ -26,7 +26,7 @@ For the kiln firing process to finish, the wood pile needs to be burning for a c
 This means depending on the type of wood the process can finish sooner (or later) having burned less (or more) items.
 
 Baobab firewood is used as the baseline and when used as fuel the process will finish in 18 hours consuming 16 items. 
-As a contrast, when Oak firewood is used as fuel the process will finish in about 15 hours consuming only 7 items.
+As a contrast, when Oak firewood is used as fuel the process will finish in about 15 hours consuming only 6 items.
 
 ### Process
 
