@@ -40,4 +40,4 @@ If there is more fuel left after the process is complete, the wood pile will rem
 
 * More kiln heat sources can be added via the API.
 * More kiln chamber types can be added via the API.
-* Technically, [Tied Bundles of Sticks](Stick-Bundle) can be used to heat a kiln chamber sufficiently, but the process will take 20 hours and consume 22 items (998 sticks).
+* Technically, [Tied Bundles of Sticks](Stick-Bundle) can be used to heat a kiln chamber sufficiently, but the process will take 20 hours and consume 22 items (198 sticks).
