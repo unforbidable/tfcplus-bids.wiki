@@ -94,5 +94,4 @@ Burning wood pile can act as a heat source for a [Kiln](Kiln) chamber.
 
 ### Future Features
 
-* It will be possible to use a Wood Pile containing [Seasoned Firewood](Firewood) to run a beehive kiln.
 * Felled trees will spawn in the world that would produce Seasoned Logs when harvested.
