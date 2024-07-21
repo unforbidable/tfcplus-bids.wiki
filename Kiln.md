@@ -34,7 +34,9 @@ As soon as the heat source is lit and the kiln chamber structure is valid the pr
 
 Fire particles will appear on top of the chimney and stay until either the process is interrupted or completed.
 
-If there is more fuel left after the process is complete, the wood pile will remain lit. Any excess items can be removed to save fuel, or used for the next run.
+If there is more fuel left after the process is complete, the wood pile will continue to burn. Any excess items can be removed to save fuel, or used for the next run.
+
+Keeping the wood pile burning after the process completes will ensure that any metal in small vessels in the kiln chamber remains liquid as long as the chamber structure is not broken.
 
 ### Notes
 
