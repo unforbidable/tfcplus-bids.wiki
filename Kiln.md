@@ -1,7 +1,7 @@
 
 ### Description
 
-Kiln is a multi block structure used for firing pottery that consists of a heat source and a chamber with a chimney.
+Kiln is a multi block structure mainly used for firing pottery that consists of a heat source and a chamber with a chimney.
 
 ### Chamber types
 
@@ -34,7 +34,7 @@ As soon as the heat source is lit and the kiln chamber structure is valid the pr
 
 Fire particles will appear on top of the chimney and stay until either the process is interrupted or completed.
 
-If there is more fuel left after the process is complete, the heat source will remain lit. In case of wood pile, any excess items can be removed to save fuel.
+If there is more fuel left after the process is complete, the wood pile will remain lit. Any excess items can be removed to save fuel, or used for the next run.
 
 ### Notes
 
