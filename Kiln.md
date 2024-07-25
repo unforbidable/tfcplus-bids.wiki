@@ -39,7 +39,7 @@ If there is more fuel left after the process is complete, the wood pile will con
 
 Keeping the wood pile burning after the process completes will ensure that any metal in small vessels in the kiln chamber remains liquid as long as the chamber structure is not broken.
 
-Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config. Then, depending on the type of wood, you might need to add more firewood during to process, which is more realistic.
+Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config. Then, depending on the type of wood, you might need to add more firewood during to process, making it more involved and more realistic.
 
 To decrease the burning time of firewood in a wood pile set the value of `woodpile.burnTimeMultiplier` to less zero.
 
