@@ -26,6 +26,7 @@ For the kiln firing process to finish, the wood pile needs to be burning for a c
 This means depending on the type of wood the process can finish sooner (or later) having burned less (or more) items.
 
 Baobab firewood is used as the baseline and when used as fuel the process will finish in 18 hours consuming 16 items, which corresponds to the TFC+ beehive kiln behavior. 
+
 As a contrast, when Oak firewood is used as fuel the process will finish in about 15 hours consuming only 6 items.
 
 ### Process
@@ -38,8 +39,16 @@ If there is more fuel left after the process is complete, the wood pile will con
 
 Keeping the wood pile burning after the process completes will ensure that any metal in small vessels in the kiln chamber remains liquid as long as the chamber structure is not broken.
 
+Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config. Then, depending on the type of wood, you might need to add more firewood during to process, which is more realistic.
+
+To decrease the burning time of firewood in a wood pile set the value of `woodpile.burnTimeMultiplier` to less zero.
+
 ### Notes
 
 * More kiln heat sources can be added via the API.
 * More kiln chamber types can be added via the API.
 * Technically, [Tied Bundles of Sticks](Stick-Bundle) can be used to heat a kiln chamber sufficiently, but the process will take 20 hours and consume 22 items (198 sticks).
+
+### Future enhancements
+
+* There will be a Climbing kiln available, simulating a Dragon sort of kiln, as an upgrade to the Beehive kiln, with more pottery slots and requiring a fire brick chimney.
