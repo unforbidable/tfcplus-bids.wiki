@@ -41,14 +41,14 @@ Keeping the wood pile burning after the process completes will ensure that any m
 
 Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config. Then, depending on the type of wood, you might need to add more firewood during to process, making it more involved and more realistic.
 
-To decrease the burning time of firewood in a wood pile set the value of `woodpile.burnTimeMultiplier` to less zero.
+To decrease the burning time of firewood in a wood pile set the value of `woodpile.burnTimeMultiplier` to less than 1.
 
 ### Notes
 
 * More kiln heat sources can be added via the API.
 * More kiln chamber types can be added via the API.
-* Technically, [Tied Bundles of Sticks](Stick-Bundle) can be used to heat a kiln chamber sufficiently, but the process will take 20 hours and consume 22 items (198 sticks).
+* Technically, [Tied Bundles of Sticks](Stick-Bundle) can be used to heat a kiln chamber sufficiently, but the process will take 24 hours and consume 28 items (252 sticks).
 
 ### Future enhancements
 
-* There will be a Climbing kiln available, simulating a Dragon sort of kiln, as an upgrade to the Beehive kiln, with more pottery slots and requiring a fire brick chimney.
+* There will be a Climbing kiln available, simulating an Anagama sort of kiln, as an upgrade to the Beehive kiln, with more pottery slots and requiring a number of fire bricks and a fire brick chimney.
