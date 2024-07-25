@@ -89,7 +89,6 @@ Burning wood pile can act as a heat source for a [Kiln](Kiln) chamber.
 * By default odd rows are rotated similar to TFC log pile but this can be disabled in the options.
 * Chopped logs take advantage of Log Wall textures and render differently than they do in a TFC log pile.
 * Wood Pile can be oriented in all 4 horizontal directions.
-* TFC log pile and unseasoned TFC logs are still required to run a TFC beehive kiln.
 * Fire-setting is event driven which allows other mods to initiate it and consume it.
 
 ### Future Features
