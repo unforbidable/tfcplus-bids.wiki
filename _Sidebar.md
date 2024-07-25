@@ -36,7 +36,8 @@ Devices -
 [Cooking Pot](Cooking-Pot),
 [Cooking Prep](Cooking-Prep),
 [Axle Wall Bearing](Axle-Wall-Bearing),
-[Straw Nest](Straw-Nest)
+[Straw Nest](Straw-Nest),
+[More Kilns](Kiln)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
