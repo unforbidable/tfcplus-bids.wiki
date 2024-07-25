@@ -62,6 +62,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Wattle Gate](Wattle-Gate)
 * [Palisade](Palisade)
 * [Straw Nest](Straw-Nest)
+* [More Kilns](Kiln)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -73,7 +74,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
 * [Horse Mill](Horse-Mill)
-* [Kiln](Kiln)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
