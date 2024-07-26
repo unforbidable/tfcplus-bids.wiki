@@ -38,7 +38,7 @@ Baobab firewood is used as the baseline and when used as fuel the process will f
 
 As a contrast, when Oak firewood is used as fuel the process will finish in about 15 hours consuming only 6 items.
 
-Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config. Then, depending on the type of wood, you might need to add more firewood during to process, making it more involved and more realistic.
+Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config, thus making the firewood burn faster. Then, depending on the type of wood, you might need to add more firewood during to process. This will make using the kiln more involved and simulate the need for tending the kiln during the process as in the real world.
 
 To decrease the burning time of firewood in a wood pile set the value of `woodpile.burnTimeMultiplier` to less than 1.
 
