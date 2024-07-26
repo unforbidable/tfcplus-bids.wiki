@@ -7,11 +7,11 @@ Kiln is a multi block structure mainly used for firing pottery that consists of 
 
 There are 3 variations of kilns available: Beehive kiln, Tunnel kiln and Square kiln.
 
-| Type | Pottery slots | Minimal chimney tier | Notes |
+| Type | Pottery slots | Chimney material | Notes |
 |---|---|---|---|
-| Tunnel | 4 | 0 | - |
-| Square | 4 | 0 | - |
-| Beehive | 8 | 1 | Adapted from TFC+ |
+| Tunnel | 4 | Mudbrick | - |
+| Square | 4 | Mudbrick | - |
+| Beehive | 8 | Stone | Adapted from TFC+ |
 
 Tunnel kiln and Square kiln can be built with a [Mud Brick Chimney](Mud-Brick-Chimney), which means they can be constructed before acquiring a saw and a chisel. Beehive kiln requires a stone brick chimney to build.
 
