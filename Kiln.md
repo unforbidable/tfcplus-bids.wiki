@@ -36,6 +36,10 @@ Baobab firewood is used as the baseline and when used as fuel the process will f
 
 As a contrast, when Oak firewood is used as fuel the process will finish in about 15 hours consuming only 6 items.
 
+Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config. Then, depending on the type of wood, you might need to add more firewood during to process, making it more involved and more realistic.
+
+To decrease the burning time of firewood in a wood pile set the value of `woodpile.burnTimeMultiplier` to less than 1.
+
 ### Process
 
 As soon as the heat source is lit and the kiln chamber structure is valid the process will start. Removing the heat source or breaking the kiln chamber structure interrupts and resets any progress.
@@ -45,10 +49,6 @@ Fire particles will appear on top of the chimney and stay until either the proce
 If there is more fuel left after the process is complete, the wood pile will continue to burn. Any excess items can be removed to save fuel, or used for the next run.
 
 Keeping the wood pile burning after the process completes will ensure that any metal in small vessels in the kiln chamber remains liquid as long as the chamber structure is not broken.
-
-Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config. Then, depending on the type of wood, you might need to add more firewood during to process, making it more involved and more realistic.
-
-To decrease the burning time of firewood in a wood pile set the value of `woodpile.burnTimeMultiplier` to less than 1.
 
 ### Notes
 
