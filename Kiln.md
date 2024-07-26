@@ -19,6 +19,7 @@ Tunnel kiln and Square kiln differ only in shape and their chamber can be either
 
 <img src="https://github.com/user-attachments/assets/f1e68769-5ed9-47ed-a8fb-b3dedb9645d5" width="250"/>
 <img src="https://github.com/user-attachments/assets/14d23a0a-e774-42cd-8124-36c3a48362bc" width="250"/>
+
 <img src="https://github.com/user-attachments/assets/24713d92-f47c-42e8-ba35-04297674b2c7" width="250"/>
 <img src="https://github.com/user-attachments/assets/6512ff95-a9aa-45c9-a2c1-d58cb4e70c04" width="250"/>
 
