@@ -30,6 +30,8 @@ It is recommended to leave no more than 2 sides of the burning wood pile exposed
 
 For the kiln firing process to finish, the wood pile needs to be burning for a certain period of time and a certain amount of heat needs to accumulate. 
 
+If there is more fuel left after the process is complete, the wood pile will continue to burn. Any excess items can be removed to save fuel, or used for the next run.
+
 This means depending on the type of wood the process can finish sooner (or later) having burned less (or more) items.
 
 Baobab firewood is used as the baseline and when used as fuel the process will finish in 18 hours consuming 16 items, which corresponds to the TFC+ beehive kiln behavior. 
@@ -46,9 +48,7 @@ As soon as the heat source is lit and the kiln chamber structure is valid the pr
 
 Fire particles will appear on top of the chimney and stay until either the process is interrupted or completed.
 
-If there is more fuel left after the process is complete, the wood pile will continue to burn. Any excess items can be removed to save fuel, or used for the next run.
-
-Keeping the wood pile burning after the process completes will ensure that any metal in small vessels in the kiln chamber remains liquid as long as the chamber structure is not broken.
+Keeping the heat source active after the process completes will ensure that any metal in small vessels in the kiln chamber remains liquid as long as the chamber structure is not broken.
 
 ### Notes
 
