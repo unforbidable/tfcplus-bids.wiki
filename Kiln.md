@@ -30,7 +30,11 @@ The following kiln heat sources are available:
 
 ### Wood pile as a Kiln heat source
 
-It is recommended to leave no more than 2 sides of the burning wood pile exposed. Exposing more than 2 sides causes the wood pile to burn faster. Faster burning means the heat will accumulate faster and that can speed up the process, especially for wood types that burn at lower temperature, however more items will need to be consumed, which may require refilling the wood pile during the process.
+It is recommended to leave no more and no less than 2 sides of the burning wood pile exposed. 
+
+Exposing more than 2 sides causes the wood pile to burn faster. Faster burning means the heat will accumulate faster and that can speed up the process, especially for wood types that burn at lower temperature, however more items will need to be consumed, which may require refilling the wood pile during the process.
+
+At the other hand, if only 1 side of the burning wood pile is exposed, the firewood will burn slower and produce less heat, and it may be very difficult to heat up the kiln chamber sufficiently.
 
 For the kiln firing process to finish, the wood pile needs to be burning for a certain period of time and a certain amount of heat needs to accumulate. 
 
