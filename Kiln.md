@@ -22,15 +22,7 @@ Tunnel kiln and Square kiln differ only in shape and their chamber can be either
 <img src="https://github.com/user-attachments/assets/24713d92-f47c-42e8-ba35-04297674b2c7" width="250"/>
 <img src="https://github.com/user-attachments/assets/6512ff95-a9aa-45c9-a2c1-d58cb4e70c04" width="250"/>
 
-### Process
-
-As soon as the heat source is lit and the kiln chamber structure is valid the process will start. Removing the heat source or breaking the kiln chamber structure interrupts and resets any progress.
-
-Fire particles will appear on top of the chimney and stay until either the process is interrupted or completed.
-
-Keeping the heat source active after the process completes will ensure that any metal in small vessels in the kiln chamber remains liquid as long as the chamber structure is not broken.
-
-### Heat source
+### Heat sources
 
 The following kiln heat sources are available:
 
@@ -53,6 +45,14 @@ As a contrast, when Oak firewood is used as fuel the process will finish in abou
 Because less firewood is consumed for the majority of types of wood, and because firewood is consumed over time, it is recommended to decrease the burning time in the config, thus making the firewood burn faster. Then, depending on the type of wood, you might need to add more firewood during to process. This will make using the kiln more involved and simulate the need for tending the kiln during the process as in the real world.
 
 To decrease the burning time of firewood in a wood pile set the value of `woodpile.burnTimeMultiplier` to less than 1.
+
+### Process
+
+As soon as the heat source is lit and the kiln chamber structure is valid the process will start. Removing the heat source or breaking the kiln chamber structure interrupts and resets any progress.
+
+Fire particles will appear on top of the chimney and stay until either the process is interrupted or completed.
+
+Keeping the heat source active after the process completes will ensure that any metal in small vessels in the kiln chamber remains liquid as long as the chamber structure is not broken.
 
 ### Notes
 
