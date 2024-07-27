@@ -12,6 +12,8 @@ A bamboo log can be used in place of a [Ceramic Pipe](Ceramic-Pipe) if available
 
 ![MudbrickChimney2](https://user-images.githubusercontent.com/14938119/178533775-c105af21-a732-4e8c-a8df-348ce6a3a478.png)
 
+Alternatively, carve a mud brick block with an [Adze](Adze).
+
 ### Usage
 
 Other than esthetical use, a mud brick chimney allows the construction of the [Furnace](Furnace) structure, and thus making glass in a crucible, without first acquiring metal tools.
