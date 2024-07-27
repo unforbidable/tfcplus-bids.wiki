@@ -9,9 +9,10 @@ There are 3 variations of kilns available: Beehive kiln, Tunnel kiln and Square 
 
 | Type | Pottery slots | Chimney material | Notes |
 |---|---|---|---|
-| Tunnel | 4 | Mudbrick | - |
-| Square | 4 | Mudbrick | - |
-| Beehive | 8 | Stone | Adapted from TFC+ |
+| Tunnel | 4 | Mud Brick | - |
+| Square | 4 | Mud Brick | - |
+| Beehive | 8 | Stone Brick | Adapted from TFC+ |
+| Climbing | 12 - 24 | Fire Brick | - |
 
 Tunnel kiln and Square kiln can be built with a [Mud Brick Chimney](Mud-Brick-Chimney), which means they can be constructed before acquiring a saw and a chisel. Beehive kiln requires a stone brick chimney to build.
 
@@ -24,6 +25,8 @@ In case of Square kiln, please note that the chimney must be placed in the corne
 
 <img src="https://github.com/user-attachments/assets/24713d92-f47c-42e8-ba35-04297674b2c7" width="250"/>
 <img src="https://github.com/user-attachments/assets/6512ff95-a9aa-45c9-a2c1-d58cb4e70c04" width="250"/>
+
+Climbing kiln requires the chamber floor and ceiling to be made from fire brick blocks. A minimum size Climbing kiln requires 24 fire brick blocks. It can be expanded up to two times with each expansion requiring 12 more fire brick blocks. At least one fire brick chimney block is needed for the kiln chimney.
 
 ### Heat sources
 
