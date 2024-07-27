@@ -24,4 +24,4 @@ Mud brick chimney is a valid chimney block in a basic [Kiln](Kiln) chamber struc
 
 ### Notes
 
-* Mud brick chimney is considered tier 0, a chiseled brick chimney is considered tier 1, and [fire brick chimney](Fire-Brick-Chimney) tier 2 chimney block.
+* Mud brick chimney is considered tier 0, a chiseled brick chimney is considered tier 1, and [Fire brick chimney](Fire-Brick-Chimney) tier 2 chimney block.
