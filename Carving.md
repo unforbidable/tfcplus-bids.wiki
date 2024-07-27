@@ -31,7 +31,7 @@ The table bellow shows blocks than can be carved, and the amount of material dro
 |Mud Brick|2 mud bricks||[Mud Brick Chimney](Mud-Brick-Chimney)|
 |Stone Brick|1 stone brick||Brick chimney|
 |Large Stone Brick|1 smooth stone||Large brick chimney|
-|Fire Brick|1 fire brick||[Fire brick chimney](Fire-Brick-Chimney)|
+|Fire Brick|1 fire brick||[Fire Brick Chimney](Fire-Brick-Chimney)|
 
 The smallest piece that can be carved is 1/4 of the block's size, compared to 1/8 when a chisel is used. ~~Also, it is possible to carve only shallow, 1 piece deep, holes.~~
 
