@@ -29,7 +29,7 @@ The table bellow shows blocks than can be carved, and the amount of material dro
 |Stacked Logs|4 logs|||
 |Vertical Thick Log||Top side must be exposed|[Chopping Block](Chopping-Block)|
 
-The smallest piece that can be carved is 1/4 of the block's size, compared to 1/8 when a chisel is used. Also, it is possible to carve only shallow, 1 piece deep, holes.
+The smallest piece that can be carved is 1/4 of the block's size, compared to 1/8 when a chisel is used. ~~Also, it is possible to carve only shallow, 1 piece deep, holes.~~
 
 ### Carving modes
 
