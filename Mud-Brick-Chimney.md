@@ -12,7 +12,9 @@ A bamboo log can be used in place of a [Ceramic Pipe](Ceramic-Pipe) if available
 
 ![MudbrickChimney2](https://user-images.githubusercontent.com/14938119/178533775-c105af21-a732-4e8c-a8df-348ce6a3a478.png)
 
-Alternatively, [carve](Carving) a mud brick block with an [Adze](Adze).
+Alternatively, [carve](Carving) a mud brick block with an [Adze](Adze), removing the inner bits:
+
+![image](https://github.com/user-attachments/assets/74cfbc8b-7150-4fb0-b8b1-6f55a5f5d860)
 
 ### Usage
 
