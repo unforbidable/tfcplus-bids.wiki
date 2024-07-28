@@ -70,7 +70,9 @@ Burning time and temperature is also modified by the amount of exposure.
 |2|1|1|Kilns|
 |3+|2|1.8|Fire-setting|
 
-A wood pile can be set on fire by throwing a lit torch on top of it, or lighting a firepit next to it. The firepit needs to be touching the wood pile on one side, and exposed only on one other side (inside a hole or a tunnel).
+The base burning time is based on TFC+ values and how long a log pile lasts in the TFC+ Beehive kiln and is quite generous. For a more balanced experience, it is recommended to adjust the `woodpile.burnTimeMultiplier` value in the config to `0.5` or lower.
+
+A wood pile can be set on fire by throwing a lit torch on top of it, or lighting a firepit next to it. The firepit needs to be touching the wood pile on one side, and exposed only on one other side (inside a hole or a tunnel). A wood pile will also catch fire from a nearby fire block.
 
 ### Fire-setting
 
