@@ -63,6 +63,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Palisade](Palisade)
 * [Straw Nest](Straw-Nest)
 * [More Kilns](Kiln)
+* [Fire Brick Chimney](Fire-Brick-Chimney)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -74,7 +75,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
 * [Horse Mill](Horse-Mill)
-* [Fire Brick Chimney](Fire-Brick-Chimney)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
