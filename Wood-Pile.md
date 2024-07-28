@@ -53,13 +53,22 @@ Only items which are a valid fuel for the new [Firepit](Firepit) can burn in a w
 * [Seasoned Firewood](Firewood)
 * [Tied Bundle of Sticks](Stick-Bundle)
 
-The burning time depends on the kind of wood items burning, and how much the Wood Pile is exposed. The kind of wood items burning also affects how much heat is produced.
-
 Burning wood piles has the following applications:
 
 * Pyres - light and heat source
-* Kilns - pottery firing (coming soon)
+* Kilns - pottery firing
 * Fire-Setting - cracking raw stone for mining
+
+The kind of item currently burning in a wood pile determines how long the item will burn and how much temperature is produced.
+
+Burning time and temperature is also modified by the amount of exposure.
+
+|Sides exposed|Burning time|Burning temp|Notes|
+|---|---|---|---|
+|0|n/a|n/a|Making charcoal|
+|1|0.5|0.25|Long lasting heat and light source|
+|2|1|1|Kilns|
+|3+|2|1.8|Fire-setting|
 
 A wood pile can be set on fire by throwing a lit torch on top of it, or lighting a firepit next to it. The firepit needs to be touching the wood pile on one side, and exposed only on one other side (inside a hole or a tunnel).
 
