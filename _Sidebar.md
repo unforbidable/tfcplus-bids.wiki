@@ -53,7 +53,8 @@ Building Blocks -
 [Log Walls](Log-Wall),
 [Wattle Trapdoor](Wattle-Trapdoor),
 [Wattle Gate](Wattle-Gate),
-[Palisade](Palisade)
+[Palisade](Palisade),
+[Fire Brick Chimney](Fire-Brick-Chimney)
 
 Materials - 
 [Ore Bits](Ore-Bits),
