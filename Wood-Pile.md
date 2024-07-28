@@ -63,7 +63,7 @@ The kind of item currently burning in a wood pile determines how long the item w
 
 Burning time and temperature is also modified by the amount of exposure.
 
-|Sides exposed|Burning time|Burning temp|Notes|
+|Sides exposed|Burning time|Burning temp|Suitable application|
 |---|---|---|---|
 |0|n/a|n/a|Making charcoal|
 |1|0.5|0.25|Long lasting heat and light source|
