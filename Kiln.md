@@ -28,6 +28,8 @@ In case of Square kiln, please note that the chimney must be placed in the corne
 
 Beehive kiln is constructed very much like the TFC+ Beehive kiln and requires a stone brick chimney to build.
 
+<img src="https://github.com/user-attachments/assets/20dd2aa2-290d-4fdd-9238-cd17ee685087" width="200"/>
+
 Climbing kiln requires the chamber floor and ceiling to be made from fire brick blocks. A minimum size Climbing kiln requires 24 fire brick blocks. It can be expanded up to two times with each expansion requiring 12 more fire brick blocks. At least one [Fire Brick Chimney](Fire-Brick-Chimney) block is needed for the kiln chimney.
 
 <img src="https://github.com/user-attachments/assets/bba315e8-a607-4a20-9db9-183d535f0f27" width="400"/>
