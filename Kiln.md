@@ -76,7 +76,4 @@ Keeping the heat source active after the process completes will ensure that any 
 * More kiln heat sources can be added via the API.
 * More kiln chamber types can be added via the API.
 * Technically, [Tied Bundles of Sticks](Stick-Bundle) can be used to heat a kiln chamber sufficiently, but the process will take 24 hours and consume 28 items (252 sticks).
-
-### Future enhancements
-
-* There will be a Climbing kiln available, simulating an Anagama sort of kiln, as an upgrade to the Beehive kiln, with more pottery slots and requiring a number of fire bricks and a fire brick chimney.
+* Climbing kiln simulates an Anagama sort of kiln, as an upgrade to the Beehive kiln, with more pottery slots and requiring a number of fire bricks and a fire brick chimney.
