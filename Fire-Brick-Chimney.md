@@ -6,8 +6,6 @@ Fire brick chimney block is a chimney block made from fire bricks.
 
 Combine 4 fire bricks and 2 pieces of mortar to craft 2 fire brick chimney blocks.
 
-Alternatively, [carve](Carving) a fire brick block with an [Adze](Adze).
-
 ### Usage
 
 Other than decoration, a fire brick chimney block is required for the construction of a [Climbing kiln](Kiln).
