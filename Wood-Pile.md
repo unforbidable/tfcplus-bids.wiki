@@ -63,12 +63,12 @@ The kind of item currently burning in a wood pile determines how long the item w
 
 Burning time and temperature is also modified by the amount of exposure.
 
-|Sides exposed|Burning time|Burning temp|Suitable application|
+|Sides exposed|Burning time|Burning temp|Usual application|
 |---|---|---|---|
 |0|n/a|n/a|Making charcoal|
-|1|0.5|0.25|Long lasting heat and light source|
-|2|1|1|Kilns|
-|3+|2|1.8|Fire-setting|
+|1|2x|0.25x|Long lasting heat and light source|
+|2|1x|1x|Kilns|
+|3+|0.5x|1.8x|Fire-setting|
 
 The default burning time is based on TFC+ values and how long a log pile lasts in the TFC+ Beehive kiln and it is quite generous. For a more balanced experience, it is recommended to adjust the `woodpile.burnTimeMultiplier` value in the config to `0.5` or lower.
 
