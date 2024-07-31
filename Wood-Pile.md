@@ -42,7 +42,22 @@ The process of making charcoal is similar to making charcoal using classic TFC l
 
 [Firewood](Firewood) from better quality wood types (in terms of hardness) produces more charcoal.
 
-Pitch isn't currently being collected into hoppers.
+### Pitch extraction
+
+Pitch is created as a by product of making charcoal. Pitch can be colected into a barrel using TFC hoppers.
+
+Pitch created in a wood pile is transfered to a wood pile below, until it finds a hopper below that is connected to a barrel. Pitch can also be transfered to another wood pile sideways, as long as it can then be transfered below from there. This means that in order to collect pitch from every wood pile, the charcoal pit needs to be in a shape of a funnel, or enough hoppers needs to be placed underneath.
+
+The amount of pitch produced depends on the type of wood in the charcoal pit. Any wood type generates at least 8 mB of pitch per item processed, which is about as much as the amount a TFC+ charcoal pit generates. However, resinuous wood types are able to produce more that that.
+
+|Wood|Multiplier|
+|---|---|
+|Pine|4x|
+|Douglas Fir, Sequoia, Spruce, White Cedar|3x|
+
+The config value of `woodPile.pitchYieldMultiplier` can be changed to reduce or increase the overall yield of pitch.
+
+Setting the config value of `woodpile.pitchOnlyResinousWoodType` to `true` prevents pitch creation from non-resious woods.
 
 ### Flammability
 
@@ -101,6 +116,7 @@ Burning wood pile can act as a heat source for a [Kiln](Kiln) chamber.
 * Chopped logs take advantage of Log Wall textures and render differently than they do in a TFC log pile.
 * Wood Pile can be oriented in all 4 horizontal directions.
 * Fire-setting is event driven which allows other mods to initiate it and consume it.
+* Unlike TFC+ charcoal pit, a charcoal pit using wood piles produces pitch over time, without the need for the chunks to be loaded.
 
 ### Future Features
 
