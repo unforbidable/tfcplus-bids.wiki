@@ -52,12 +52,9 @@ Pitch created in a wood pile is transferred to a wood pile below, until it finds
 
 ![image](https://github.com/user-attachments/assets/3633a7e6-ab2f-4664-93bb-c8c17f690d5b)
 
-The amount of pitch produced depends on the type of wood in the charcoal pit. Any wood type generates at least 8 mB of pitch per item processed, which is about as much as the amount a TFC+ charcoal pit generates. However, resinuous wood types are able to produce more that that.
+The amount of pitch produced depends on the type of wood in the charcoal pit. Non-resinous wood generates at 5 mB of pitch per item processed, which is slightly less than what a TFC+ charcoal pit generates to encourage the use of resinous wood, which produces 20 mB of pitch per item processed.
 
-|Wood|Multiplier|
-|---|---|
-|Pine|4x|
-|Douglas Fir, Sequoia, Spruce, White Cedar|3x|
+Resinous wood types are Douglas Fir, Pine, Sequoia, Spruce, White Cedar.
 
 The config value of `woodPile.pitchYieldMultiplier` can be changed to reduce or increase the overall production of pitch.
 
