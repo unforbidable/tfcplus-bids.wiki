@@ -46,9 +46,11 @@ The process of making charcoal is similar to making charcoal using classic TFC l
 
 __Coming soon!__
 
-Pitch is created as a by product of making charcoal. Pitch can be colected into a barrel using TFC hoppers.
+Pitch is created as a by product of making charcoal. Pitch can be collected into a barrel using TFC hoppers.
 
-Pitch created in a wood pile is transfered to a wood pile below, until it finds a hopper below that is connected to a barrel. Pitch can also be transfered to another wood pile sideways, as long as it can then be transfered below from there. This means that in order to collect pitch from every wood pile, the charcoal pit needs to be in a shape of a funnel, or enough hoppers needs to be placed underneath.
+Pitch created in a wood pile is transferred to a wood pile below, until it finds a hopper below that is connected to a barrel. Alternatively, pitch can also be transferred to neighbor wood pile horizontally, as long as it can then be transferred below from there. This means that in order to collect pitch from every wood pile, the charcoal pit needs to be in a shape of a funnel, or a sufficient number of hoppers needs to be placed underneath.
+
+![image](https://github.com/user-attachments/assets/3633a7e6-ab2f-4664-93bb-c8c17f690d5b)
 
 The amount of pitch produced depends on the type of wood in the charcoal pit. Any wood type generates at least 8 mB of pitch per item processed, which is about as much as the amount a TFC+ charcoal pit generates. However, resinuous wood types are able to produce more that that.
 
@@ -57,9 +59,9 @@ The amount of pitch produced depends on the type of wood in the charcoal pit. An
 |Pine|4x|
 |Douglas Fir, Sequoia, Spruce, White Cedar|3x|
 
-The config value of `woodPile.pitchYieldMultiplier` can be changed to reduce or increase the overall yield of pitch.
+The config value of `woodPile.pitchYieldMultiplier` can be changed to reduce or increase the overall production of pitch.
 
-Setting the config value of `woodpile.pitchOnlyResinousWoodType` to `true` prevents pitch creation from non-resious woods.
+Changing the config value of `woodpile.pitchResinousWoodOnly` to `true` disables pitch production from non-resinous woods.
 
 ### Flammability
 
