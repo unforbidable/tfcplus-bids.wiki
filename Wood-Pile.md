@@ -44,8 +44,6 @@ The process of making charcoal is similar to making charcoal using classic TFC l
 
 ### Pitch extraction
 
-__Coming soon!__
-
 Pitch is created as a by product of making charcoal. Pitch can be collected into a barrel using TFC hoppers.
 
 Pitch created in a wood pile is transferred to a wood pile below, until it finds a hopper below that is connected to a barrel. Alternatively, pitch can also be transferred to neighbor wood pile horizontally, as long as it can then be transferred below from there. This means that in order to collect pitch from every wood pile, the charcoal pit needs to be in a shape of a funnel, or a sufficient number of hoppers needs to be placed underneath.
