@@ -7,3 +7,5 @@ The default settings tries to render the experience as close to the default TFC 
 The vanilla settings brings the experience even closer, with some key features of the mod disabled.
 
 The recommended setting takes full advantage of all the features of the mod, for more involved and fulfilling gameplay.
+
+However, a player is advised to tailor each setting to their own needs and expectations.
