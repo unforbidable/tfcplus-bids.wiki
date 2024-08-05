@@ -10,6 +10,7 @@ The recommended setting takes full advantage of all the features of the mod, for
 
 However, a player is advised to tailor each setting to their own needs and expectations.
 
-|Group|Description|Default|Vanilla|Recommended|
-|---|---|---|---|---|
+|Group|Name|Description|Default|Vanilla|Recommended|
+|---|---|---|---|---|---|
+|||||||
 
