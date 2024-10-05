@@ -40,3 +40,6 @@ Hardtack dough becomes Hardtack when baked.
 
 Hartack decay very slowly, but it cannot be used to make any kind of sandwiches. It can however be used as an ingredient in Cooking Mixes for Stews and Soups.
 
+### Notes
+
+* Because Unshaped dough items are in fact food, and thus they cannot be implemented as usual knapping material, NEI is unfortunately not able to list available Unshaped dough knapping recipes.
