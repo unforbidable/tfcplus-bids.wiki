@@ -18,7 +18,7 @@ If the original bread dough are desired, change the value of `overrideDoughMixin
 
 Unshaped dough can be formed into the following products using the knapping interface:
 
-* Dough (bread)
+* Dough (TFC)
 * Flatbread dough
 * Hardtack dough
 
