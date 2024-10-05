@@ -34,7 +34,7 @@ Flatbread can be used to make Wraps on a [Cooking Prep](Cooking-Prep).
 
 Compared to classic a sandwich, a Wrap is slightly less filing but decays slightly slower. In addition, rice can be used as an ingredient.
 
-### Hardtack
+#### Hardtack
 
 Hardtack dough becomes Hardtack when baked.
 
