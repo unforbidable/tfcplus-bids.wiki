@@ -6,6 +6,8 @@ Unshaped dough is a mixture of flour and water that has not yet been formed into
 
 Combine any flour and a bucket of water to make Unshaped dough.
 
+![image](https://github.com/user-attachments/assets/9a8284a3-4d37-492e-aaf7-b94a02283cf3)
+
 Only flour that has been ground using a TFC rotary quern can make Unshaped dough. Coarse flour crushed using [Saddle Quern](Saddle-Quern) can only produce Flatbread dough.
 
 ### TFC compatibility
@@ -22,21 +24,33 @@ Unshaped dough can be formed into the following products using the knapping inte
 * Flatbread dough
 * Hardtack dough
 
-#### Bread
+#### Dough (TFC)
+
+![image](https://github.com/user-attachments/assets/8316b999-6fc3-42c2-995b-be1e59e620fd)
 
 Original TFC dough becomes original TFC bread when baked, as usual.
 
-#### Flatbread
+![image](https://github.com/user-attachments/assets/216e666e-3d9d-4491-925d-d156b5474870)
+
+#### Flatbread dough
+
+![image](https://github.com/user-attachments/assets/90c8a16b-27ae-4ab6-973b-f7e42b0ed721)
 
 Flatbread dough becomes Flatbread when baked.
+
+![image](https://github.com/user-attachments/assets/77ab231d-1d90-4a63-b122-0c7a3a0707da)
 
 Flatbread can be used to make Wraps on a [Cooking Prep](Cooking-Prep). 
 
 Compared to classic a sandwich, a Wrap is slightly less filing but decays slightly slower. In addition, rice can be used as an ingredient.
 
-#### Hardtack
+#### Hardtack dough
+
+![image](https://github.com/user-attachments/assets/b68f8e11-6bc7-4b68-8824-4ccbdce5e40f)
 
 Hardtack dough becomes Hardtack when baked.
+
+![image](https://github.com/user-attachments/assets/f48dc693-8a99-495b-a1ab-fe44f9364545)
 
 Hartack decay very slowly, but it cannot be used to make any kind of sandwiches. It can however be used as an ingredient in Cooking Mixes for Stews and Soups.
 
