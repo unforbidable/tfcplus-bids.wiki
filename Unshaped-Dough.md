@@ -1,6 +1,6 @@
 ### Description
 
-Unshaped dough is a mixture of flour and water that has not yet been formed into the desired shape.
+Unshaped dough is a mixture of flour and water that has not yet been formed into the desired product.
 
 ### Recipe
 
