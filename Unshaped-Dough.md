@@ -1,6 +1,6 @@
 ### Description
 
-Unshaped dough is a mixture of flour and water that has not yet been formed into the desired product.
+Unshaped dough is a mixture of flour and water that has not yet been formed into the desired product. Unshaped dough decays but it cannot be eaten or cooked.
 
 ### Recipe
 
@@ -14,11 +14,11 @@ Only flour that has been ground using a TFC rotary quern can make Unshaped dough
 
 Please note that the original recipe for making bread dough has been overridden in favor of making Unshaped dough. To acquire TFC bread dough, the Unshaped dough must be formed as shown below.
 
-If the original bread dough are desired, change the value of `overrideDoughMixingRecipes` to `false` in the configuration. However, when set to `false` there is no way to make Unshaped dough, and subsequently, any dough products shown below.
+If the original bread dough recipes are desired, change the value of `overrideClassicDoughRecipes` to `false` in the configuration. However, when set to `false` there is no way to make Unshaped dough, and subsequently, any dough products shown below.
 
 ### Usage
 
-Unshaped dough can be formed into the following products using the knapping interface:
+To form Unshaped dough into one of the following products right click to open the knapping interface.
 
 * Dough (TFC)
 * Flatbread dough
@@ -28,7 +28,7 @@ Unshaped dough can be formed into the following products using the knapping inte
 
 ![image](https://github.com/user-attachments/assets/8316b999-6fc3-42c2-995b-be1e59e620fd)
 
-Original TFC dough becomes original TFC bread when baked, as usual.
+TFC dough becomes TFC bread when baked, as expected.
 
 ![image](https://github.com/user-attachments/assets/216e666e-3d9d-4491-925d-d156b5474870)
 
@@ -42,7 +42,7 @@ Flatbread dough becomes Flatbread when baked.
 
 Flatbread can be used to make Wraps on a [Cooking Prep](Cooking-Prep). 
 
-Compared to classic a sandwich, a Wrap is slightly less filing but decays slightly slower. In addition, rice can be used as an ingredient.
+Compared to a classic TFC sandwich, a Wrap is slightly less filing and decays slightly slower. In addition, rice can be used as an ingredient.
 
 #### Hardtack dough
 
@@ -52,7 +52,7 @@ Hardtack dough becomes Hardtack when baked.
 
 ![image](https://github.com/user-attachments/assets/f48dc693-8a99-495b-a1ab-fe44f9364545)
 
-Hartack decay very slowly, but it cannot be used to make any kind of sandwiches. It can however be used as an ingredient in Cooking Mixes for Stews and Soups.
+A hardtack decays very slowly and it cannot be used to make any kind of sandwiches. It can however be used as an ingredient in Cooking Mixes for Stews and Soups.
 
 ### Notes
 
