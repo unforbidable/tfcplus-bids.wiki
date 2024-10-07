@@ -1,6 +1,6 @@
 ### Description
 
-Unshaped dough is a mixture of flour and water that has not yet been formed into the desired product. Unshaped dough decays but it cannot be eaten or cooked.
+Unshaped dough is a mixture of flour and water that has not yet been formed into the desired product. Unshaped dough decays as any other food item but it cannot be eaten or cooked.
 
 ### Recipe
 
