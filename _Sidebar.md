@@ -74,7 +74,8 @@ Materials -
 [Unfinished Anvil](Unfinished-Anvil),
 [Steaming Mesh](Steaming-Mesh),
 [Fish Oil](Fish-Oil),
-[Goat Milk](More-Milk)
+[Goat Milk](More-Milk),
+[Tiny Rawhide](More-Rawhide)
 
 World Gen -
 [Aquifer](Aquifer),
