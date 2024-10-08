@@ -39,6 +39,8 @@ Sandwiches are crafted when the special ingredient slot contains an item, typica
 | Stuffed Mushroom (7-10oz) | Brown Mushroom | 2-4 any food items |
 | Wrap (7-10oz) | Any flatbread | 2-4 any non-grain food items or rice |
 
+A special kind of sandwich is Pemmican (60-80oz) which uses a Tiny Raw Hide as the vessel and requires Lean meat and [Tallow](Tallow), and optionally flour and berries. Pemmican decays very slowly and on top of that as long as it is not opened (eaten) it will no decay at all for several months.
+
 #### Cooking mixes
 
 Cooking mixes are crafted when the special ingredient slot contains an empty [Large Bowl](Large-Bowl).
