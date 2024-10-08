@@ -12,6 +12,7 @@ Equipment -
 [Birch Bark Shoes](Birch-Bark-Sheet)
 
 Food - 
+[Coarse Flour](Coarse-Flour),
 [Porridge](Porridge), 
 [More Sandwiches](Cooking-Prep#sandwiches), 
 [Goat Cheese](More-Milk),
@@ -69,7 +70,6 @@ Materials -
 [Birch Bark Sheet](Birch-Bark-Sheet),
 [Firewood](Firewood),
 [Kindling](Kindling),
-[Coarse Flour](Coarse-Flour),
 [Plug and Feather](Plug-and-Feather),
 [Unfinished Anvil](Unfinished-Anvil),
 [Steaming Mesh](Steaming-Mesh),
