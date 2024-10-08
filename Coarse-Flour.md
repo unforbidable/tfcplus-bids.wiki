@@ -10,7 +10,7 @@ Acquire Coarse Flour by crushing refined grains and corn in a [Saddle Quern](Sad
 
 Coarse Flour can be used to make [Porridge](Porridge).
 
-Mixing Coarse Flour with a large bowl of water produces Flatbread dough which can be baked into Flatbread. Flatbread can be used to craft meal Wraps.
+Mixing Coarse Flour with a large bowl of water produces Flatbread dough which can be baked into Flatbread. Flatbread can be used to craft meal Wraps on a [Cooking Prep](Cooking-Prep).
 
 ![image](https://github.com/user-attachments/assets/2d9b48e2-237e-4f0f-801a-b0fd4b76869d)
 
