@@ -6,7 +6,11 @@ More rawhide introduces a Tiny rawhide as new rawhide size.
 
 Acquire raw hide by cutting a small rawhide using a knife in the crafting grid.
 
+![image](https://github.com/user-attachments/assets/8df2eac7-dddc-42c8-9c3f-61764c666ed5)
+
 Tiny rawhides can be sewn back using a threaded needle in the crafting grid.
+
+![image](https://github.com/user-attachments/assets/16bace71-7a83-40e4-9153-9d5e63921641)
 
 ### Usage
 
