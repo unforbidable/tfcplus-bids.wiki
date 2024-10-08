@@ -14,6 +14,8 @@ Only flour that has been ground using a TFC rotary quern can make Unshaped dough
 
 Unlike TFC dough, the weight of Unshaped dough is not doubled when it is crafted. This is due to the limitation of the crafting system. However, one might find not doubling the weight of dough more reasonable and realistic.
 
+It is still possible to combine flour and a bucket of water to craft TFC dough having double the weight of flour.
+
 ### Usage
 
 To form Unshaped dough into one of the following products right click to open the knapping interface.
