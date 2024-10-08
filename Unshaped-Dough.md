@@ -1,10 +1,10 @@
 ### Description
 
-Unshaped dough is a mixture of flour and water that has not yet been formed into the desired product. Unshaped dough decays as any other food item but it cannot be eaten or cooked.
+Unshaped dough is a mixture of flour and water that has not yet been formed into the desired product. Unshaped dough decays as any other food item but it cannot be eaten or cooked in this form.
 
 ### Recipe
 
-Combine any flour and a bucket of water to make Unshaped dough.
+Combine any flour and a large bowl of water to make Unshaped dough.
 
 ![image](https://github.com/user-attachments/assets/9a8284a3-4d37-492e-aaf7-b94a02283cf3)
 
@@ -13,10 +13,6 @@ Only flour that has been ground using a TFC rotary quern can make Unshaped dough
 ### TFC compatibility
 
 Unlike TFC dough, the weight of Unshaped dough is not doubled when it is crafted. This is due to the limitation of the crafting system. However, one might find not doubling the weight of dough more reasonable and realistic.
-
-Please note that the original recipe for making bread dough has been overridden in favor of making Unshaped dough. To acquire TFC bread dough, the Unshaped dough must be formed as shown below.
-
-If the original bread dough recipes are desired, change the value of `overrideClassicDoughRecipes` to `false` in the configuration. However, when set to `false` there is no way to make Unshaped dough, and subsequently, any dough products shown below.
 
 ### Usage
 
