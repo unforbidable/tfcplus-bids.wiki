@@ -26,6 +26,8 @@ To form Unshaped dough into one of the following products right click to open th
 
 #### Dough (TFC)
 
+Right click Unshaped dough and apply the following pattern to craft TFC dough.
+
 ![image](https://github.com/user-attachments/assets/8316b999-6fc3-42c2-995b-be1e59e620fd)
 
 TFC dough becomes TFC bread when baked, as expected.
@@ -33,6 +35,8 @@ TFC dough becomes TFC bread when baked, as expected.
 ![image](https://github.com/user-attachments/assets/216e666e-3d9d-4491-925d-d156b5474870)
 
 #### Flatbread dough
+
+Right click Unshaped dough and apply the following pattern to craft Flatbread dough.
 
 ![image](https://github.com/user-attachments/assets/90c8a16b-27ae-4ab6-973b-f7e42b0ed721)
 
@@ -45,6 +49,8 @@ Flatbread can be used to make Wraps on a [Cooking Prep](Cooking-Prep).
 Compared to a classic TFC sandwich, a Wrap is slightly less filing and decays slightly slower. In addition, rice can be used as an ingredient.
 
 #### Hardtack dough
+
+Right click Unshaped dough and apply the following pattern to craft Hardtack dough.
 
 ![image](https://github.com/user-attachments/assets/b68f8e11-6bc7-4b68-8824-4ccbdce5e40f)
 
