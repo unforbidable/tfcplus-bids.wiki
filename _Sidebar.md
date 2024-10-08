@@ -17,6 +17,7 @@ Food -
 [More Sandwiches](Cooking-Prep#sandwiches), 
 [Goat Cheese](More-Milk),
 [Tallow](Tallow),
+[Pemmican](Tallow#Pemmican),
 [Bamboo Shoots](Bamboo-Shoots),
 [Unshaped Dough](Unshaped-Dough)
 
