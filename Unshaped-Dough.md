@@ -12,7 +12,7 @@ Only flour that has been ground using a TFC rotary quern can make Unshaped dough
 
 ### TFC compatibility
 
-Unlike TFC dough, the weight of Unshaped dough is not doubled when it is crafted. This is due to the limitation of the crafting system.
+Unlike TFC dough, the weight of Unshaped dough is not doubled when it is crafted. This is due to the limitation of the crafting system. However, one might fight not doubling the weight more reasonable and realistic.
 
 Please note that the original recipe for making bread dough has been overridden in favor of making Unshaped dough. To acquire TFC bread dough, the Unshaped dough must be formed as shown below.
 
