@@ -58,7 +58,7 @@ Hardtack dough becomes Hardtack when baked.
 
 ![image](https://github.com/user-attachments/assets/f48dc693-8a99-495b-a1ab-fe44f9364545)
 
-A hardtack decays very slowly and it cannot be used to make any kind of sandwiches. It can however be used as an ingredient in Cooking Mixes for Stews and Soups.
+A hardtack decays very slowly and it cannot be used to make any kind of sandwiches. It can however, unlike bread and flatbread, hardtack can be used as an ingredient in Cooking Mixes for Stews and Soups.
 
 ### Notes
 
