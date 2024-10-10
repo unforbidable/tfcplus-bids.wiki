@@ -21,3 +21,4 @@ Tiny raw hide can be used to wrap [Pemmican](Tallow#Pemmican) meal.
 ### Notes
 
 * For consistency, recipes have been added that allow sewing small rawhides into medium and medium rawhides into large.
+* Crafting grid is used to sew the hides, because the sewing interface was mainly designed for clothing.
