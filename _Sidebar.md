@@ -39,6 +39,7 @@ Devices -
 [Cooking Pot](Cooking-Pot),
 [Cooking Prep](Cooking-Prep),
 [Axle Wall Bearing](Axle-Wall-Bearing),
+[Screw Press](Screw-Press),
 [Straw Nest](Straw-Nest),
 [More Kilns](Kiln)
 
