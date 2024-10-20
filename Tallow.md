@@ -18,7 +18,7 @@ Solidified tallow can be consumed as is for protein or used in meals as an ingre
 
 #### Pemmican
 
-Solidified tallow can be used as an ingredient in making Pemmican on a [Cooking Prep](Cooking-Prep) surface together with a [Tiny Rawhide](More-Rawhide), lean meat (beef, mutton, venison and horse meat) and optionally berries and flour or [crushed](Saddle-Quern) grain. 
+Solidified tallow can be used as an ingredient in making Pemmican on a [Cooking Prep](Cooking-Prep) surface together with a [Tiny Rawhide](More-Hides), lean meat (beef, mutton, venison and horse meat) and optionally berries and flour or [crushed](Saddle-Quern) grain. 
 
 The rawhide serves as a wrapping and is returned when the Pemmican is entirely consumed. If the Pemmican somehow manages to spoils, the rawhide is ruined however.
 
