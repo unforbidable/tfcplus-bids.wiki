@@ -77,7 +77,7 @@ Materials -
 [Steaming Mesh](Steaming-Mesh),
 [Fish Oil](Fish-Oil),
 [Goat Milk](More-Milk),
-[Tiny Rawhide](More-Rawhide)
+[Tiny Rawhide](More-Hides)
 
 World Gen -
 [Aquifer](Aquifer),
