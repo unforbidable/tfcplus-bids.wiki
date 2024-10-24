@@ -58,7 +58,8 @@ Building Blocks -
 [Wattle Trapdoor](Wattle-Trapdoor),
 [Wattle Gate](Wattle-Gate),
 [Palisade](Palisade),
-[Fire Brick Chimney](Fire-Brick-Chimney)
+[Fire Brick Chimney](Fire-Brick-Chimney),
+[Rough Stone Fence](Rough-Stone-Fence)
 
 Materials - 
 [Ore Bits](Ore-Bits),
