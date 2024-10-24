@@ -1,6 +1,6 @@
 ### Description
 
-More kids of milk is available depending on the source animal.
+More kinds of milk is available depending on the source animal.
 
 ### Production
 
