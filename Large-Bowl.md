@@ -28,7 +28,7 @@ A large bowl is useful when mixing 5000 mB of Brine, Milk + Vinegar Mix and Hone
 
 #### Milking animals
 
-Large bowl can be used to milk animals, i.e. cows and goats, much like using a bucket. Ibex can only be milked with a large bowl.
+Large bowl can be used to milk animals, i.e. cows and goats, much like using a bucket. Ibex can only be milked using a large bowl.
 
 Because using a large bowl to milk animals produces only 500 mB of milk at a time, animals can be milked twice as often. Cows can be milked twice a day and goats can be milked once every 2 and a half days. Ibex can be milked once every 10 days.
 
