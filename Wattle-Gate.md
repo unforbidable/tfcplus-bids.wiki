@@ -10,7 +10,7 @@ Combine a pole and a wattle panel in the crafting grid.
 
 ### Placement
 
-Wattle, stone walls,[Palisade](Palisade) and [Rough Stone Fence](Rough-Stone-Fence) will connect to a Wattle Gate while wooden fences will not.
+Wattle, stone walls, [Palisade](Palisade) and [Rough Stone Fence](Rough-Stone-Fence) will connect to a Wattle Gate while wooden fences will not.
 
 ### Notes
 
