@@ -167,6 +167,7 @@ The process of fluid separation takes a substantial amount of time.
 |---|---|---|---|---|
 | Fish Oil 50 mB | Fresh Water 950 mB | Oily Fish Water 1000 mB | n/a | 48 hours |
 | Cream 100 mB _(Coming soon!)_ | Skimmed Milk 900 mB | Milk 1000 mB | n/a | 24 hours |
+| Cream 100 mB _(Coming soon!)_ | Skimmed Goat Milk 900 mB | Goat Milk 1000 mB | n/a | 24 hours |
 
 #### Fluid Mixing
 
