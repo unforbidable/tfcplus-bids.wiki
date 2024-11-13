@@ -79,6 +79,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Cooking Rack](Cooking-Rack)
 * [Cooking Stone](Cooking-Stone)
 * [Horse Mill](Horse-Mill)
+* [Large Waterskin](Large-Waterskin)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
