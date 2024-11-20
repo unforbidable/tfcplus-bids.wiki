@@ -8,7 +8,11 @@ Combine a medium raw hide and a threaded needle in the crafting grid.
 
 ### Usage
 
+A large waterskin can contain up to 8 buckets of liquid.
 
+### Making butter
+
+A large waterskin can be used to churn [Cream](Cream) into Butter.
 
 ### Notes
 
