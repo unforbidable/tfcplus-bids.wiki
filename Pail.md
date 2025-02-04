@@ -12,7 +12,7 @@ A pail can contain the following liquids:
 
 * Fresh water
 * Milk
-* Goat milk
+* [Goat milk](Goat-Milk)
 
 The capacity of a pail depends on the type of material the pail is made of.
 
@@ -23,13 +23,13 @@ The capacity of a pail depends on the type of material the pail is made of.
 
 ### Milking
 
-When milking animals using a pail, 1 bucket worth of milk is retrieved at a time. Partially filled pail can be used to milk animals as long as it can fit another bucket of milk of the same kind. Goat milk and regular milk cannot be combined together.
+When milking animals using a pail, 1 bucket worth of milk is retrieved at a time. Partially filled pail can be used to milk animals as long as it can fit another bucket of milk of the same kind. [Goat milk](Goat-Milk) and regular milk cannot be combined together.
 
-Milking animals using a pail (and a large bowl) utilizes new milking mechanics with the following features:
+Milking animals using a pail (as well as a [Large bowl](Large-Bowl)) utilizes new milking mechanics with the following features:
 
 * Milking timer is reduced by 4 hours, which allows daily milking on a rough schedule (2 hours sooner and 2 hours later)
 * Ibex can be milked every 20 days
-* Milking Goats and Ibex produces Goat milk instead of regular milk
+* Milking Goats and Ibex produces [Goat milk](Goat-Milk) instead of regular milk
 
 These features can be configured to the player's preferences.
 
