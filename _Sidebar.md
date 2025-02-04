@@ -5,7 +5,8 @@ Tools -
 [Drill](Drill),
 [Adze](Adze),
 [Bucket and Rope](Bucket-and-Rope),
-[Large Bowl](Large-Bowl)
+[Large Bowl](Large-Bowl),
+[Pail](Pail)
 
 Equipment -
 [Birch Bark Bag](Birch-Bark-Sheet),
