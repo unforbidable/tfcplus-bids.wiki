@@ -43,4 +43,5 @@ These features can be configured to the player's preferences.
 
 ### Notes
 
-*
+* New milking mechanics is always used when milking Ibex or when a non-TFC milking container is used.
+* New milking mechanics is event driven, which allows other addons to add more milkable animals.
