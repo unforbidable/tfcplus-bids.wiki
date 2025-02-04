@@ -68,6 +68,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Fire Brick Chimney](Fire-Brick-Chimney)
 * [Unshaped Dough](Unshaped-Dough)
 * [Rough Stone Fence](Rough-Stone-Fence)
+* [Pail](Pail)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
