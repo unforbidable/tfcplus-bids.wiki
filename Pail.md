@@ -33,7 +33,7 @@ Milking animals using a pail (as well as a [Large bowl](Large-Bowl)) utilizes ne
 * Ibex can be milked every 20 days
 * Milking Goats and Ibex produces [Goat milk](Goat-Milk) instead of regular milk
 
-These features can be configured to the player's preferences.
+Milking features can be adjusted by changing the following config values.
 
 | Config | Description |
 |---|---|
