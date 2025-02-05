@@ -6,6 +6,8 @@ Pail is a container that is larger than a bucket that can be used to transfer ce
 
 Place 4 lumber and 1 tool metal sheet in the crafting grid to craft a Wooden pail.
 
+![image](https://github.com/user-attachments/assets/32d2b524-0024-446c-8168-c824abb58e03)
+
 ### Usage
 
 A pail can contain the following liquids:
