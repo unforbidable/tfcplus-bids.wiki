@@ -46,4 +46,4 @@ These features can be configured to the player's preferences.
 * New milking mechanics is always used when milking Ibex or when a non-TFC milking container is used.
 * New milking mechanics is event driven, which allows other addons to add more milkable animals.
 * More milking containers can be enabled by adding the item into ore dictionary as `itemMilkingContainer`. Wildcard should be used for partially filled containers.
-* __Milk Milked__ game statistics is only tracked when new milking mechanics are used.
+* Game statistics __Milk Milked__ is only tracked when new milking mechanics are used.
