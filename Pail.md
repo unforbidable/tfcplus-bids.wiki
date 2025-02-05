@@ -35,11 +35,11 @@ These features can be configured to the player's preferences.
 
 | Config | Description |
 |---|---|
-| enableGoatMilkFromGoats | Goats and ibex produce goat milk |
-| enableIbexHavingMilk | Ibex can be milked |
-| ibexMilkingTimerMultiplier | How often can be Ibex milked |
-| milkingTimerReductionHours | Milking timer reduction |
-| enableDefaultMilkingInteractionOverride | Utilize new features also when TFC buckets are used |
+| `enableGoatMilkFromGoats` | Goats and ibex produce goat milk |
+| `enableIbexHavingMilk` | Ibex can be milked |
+| `ibexMilkingTimerMultiplier` | How often can be Ibex milked |
+| `milkingTimerReductionHours` | Milking timer reduction |
+| `enableDefaultMilkingInteractionOverride` | Utilize new features also when TFC buckets are used |
 
 ### Notes
 
