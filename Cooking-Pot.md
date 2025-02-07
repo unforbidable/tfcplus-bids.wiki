@@ -177,7 +177,7 @@ Containers that support partial volume can be partially emptied to provide the s
 
 Any amount of fluids can be mixed as long as the ratio matches the recipe. For example, for the ratio of 9:1 the amounts 4500 + 500 => 5000 as well as 2250 + 250 => 2500 are valid. 
 
-The ratio does not need to match exactly. This allows partial containers such as ceramic jugs and glass bottles to provide small enough amount of secondary liquid for pretty much any amount of primary liquid.
+The ratio does not need to match exactly. This allows partial containers such as ceramic jugs and glass bottles to provide small enough amount of secondary liquid for pretty much any amount of primary liquid. For example, 500 + 50 => 550 are also valid amounts for the ratio of 9:1.
 
 | Output Liquid | Primary Input Liquid | Secondary Item Liquid | Heat | Time |
 |---|---|---|---|---|
