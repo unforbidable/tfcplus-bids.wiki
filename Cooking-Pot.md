@@ -175,7 +175,9 @@ Fluid mixing recipes merges two input fluids together. The primary liquid needs 
 
 Containers that support partial volume can be partially emptied to provide the secondary liquid. Containers that do not support partial volume must hold the exact amount of liquid required.
 
-Any amount of fluids can be mixed as long as the ratio is correct. For example, for the common ratio of 9:1 the following amounts are valid: 4500 + 500 => 5000, 2250 + 250 => 2500, 900 + 100 => 1000 and so on. The limitation however is having containers that can provide these exact amounts.
+Any amount of fluids can be mixed as long as the ratio matches the recipe. For example, for the ratio of 9:1 the amounts 4500 + 500 => 5000 as well as 2250 + 250 => 2500 are valid. 
+
+The ratio does not need to match exactly. This allows partial containers such as ceramic jugs and glass bottles to provide small enough amount of secondary liquid for pretty much any amount of primary liquid.
 
 | Output Liquid | Primary Input Liquid | Secondary Item Liquid | Heat | Time |
 |---|---|---|---|---|
