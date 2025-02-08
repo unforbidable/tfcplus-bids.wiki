@@ -14,7 +14,7 @@ A Clay Lamp that is in your inventory can be filled (and also emptied) by placin
 
 A Clay Lamp can be placed on flat surface and places where a torch can be placed such as a fence post to become a stationary light source when lit while consuming Olive Oil. 
 
-A Clay Lamp that has be places in the world can be filled up when holding a bowl or a glass bottle of Olive Oil. In case of a bowl there needs to be room for 250 mB of fuel in the Oil Lamp. Partial containers such as Glass Bottles and Ceramic Jugs can fill Clay Lamps by amount of fuel that is multiple of 50 mB. Olive Oil can be completely topped up from a held Clay Lamp containing enough Olive Oil.
+A Clay Lamp that has be places in the world can be filled up when holding a bowl, a glass bottle or a ceramic jug of Olive Oil. In case of a bowl there needs to be room for 250 mB of fuel in the Oil Lamp. Glass Bottles and Ceramic Jugs are partial containers and so they can fill Clay Lamps by an amount of fuel that is a multiple of 50 mB. Olive Oil can be completely topped up from a held Clay Lamp containing enough Olive Oil.
 
 A Clay Lamp can contain up to 300 mB of Olive Oil.
 
