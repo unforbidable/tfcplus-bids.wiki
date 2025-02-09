@@ -1,12 +1,16 @@
 ### Description
 
-Butter edible food that is produced from milk Cream.
+Butter is an edible food that is produced from milk Cream.
 
 ### Production
 
-Let [Milk](More-Milk) to sit still in a cooking pot for 24 hours, allowing the milk Cream to separate to the top layer. Then collect Cream with a container. Then churn the Cream into Butter.
+First acquire Cream from milk, then churn the cream into Buttet.
 
-### Primitive churning
+### Cream
+
+Let [Milk](More-Milk) to sit still in a cooking pot for 24 hours, allowing the milk Cream to separate to the top layer, then collect the Cream using a suitable container.
+
+### Churning
 
 The simplest way to churn butter is to use a waterskin. To do that, put the cream inside a waterskin, hold it in your hand, and then hold right mouse button for an extended amount of time. 
 
