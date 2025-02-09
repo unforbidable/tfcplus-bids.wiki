@@ -1,0 +1,26 @@
+### Description
+
+Butter edible food that is produced from milk Cream.
+
+### Production
+
+Let [Milk](More-Milk) to sit still in a cooking pot for 24 hours, allowing the milk Cream to separate to the top layer. Then collect Cream with a container. Then churn the Cream into Butter.
+
+### Primitive churning
+
+The simplest way to churn butter is to use a waterskin. To do that, put the cream inside a waterskin, hold it in your hand, and then hold right mouse button for an extended amount of time. 
+
+The progress can be simply paused by releasing the right mouse button. If any cream is removed from the waterskin, or more added, any progress made up to that point is lost.
+
+Once the process completes, pressing the right mouse button empties the the waterskin and places the finished butter into the player's inventory.
+
+The speed of churning is governed by the player's Cooking skill. Retrieving finished butter from a waterskin raises the player's Cooking skill.
+
+### Usage
+
+Butter can be eaten as is, or added to sandwiches and cooking mixes.
+
+### Notes
+
+* More ways to churn butter will be added in the future.
+* Possible use of butter as [Clay lamp](Clay-Lamp) fuel in the future.
