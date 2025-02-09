@@ -4,7 +4,7 @@ More kinds of milk is available depending on the source animal.
 
 ### Production
 
-To acquire specific kind of milk from an animal, a [Large Bowl](Large-Bowl) needs to be used to milk it.
+The following types of milk can be milked.
 
 | Animal | Produce | Note |
 |---|---|---|
@@ -13,12 +13,10 @@ To acquire specific kind of milk from an animal, a [Large Bowl](Large-Bowl) need
 
 ### Usage
 
-Milk can be drunk or used to make cheese in a [Cooking Pot](Cooking-Pot). Goat cheese can be made from Goat milk.
+Milk can be drunk or turned into cheese in a [Cooking Pot](Cooking-Pot). Goat cheese can be made from Goat milk.
 
-It is possible to milk familiarized female Ibex using a [Pail](Pail) or a [Large Bowl](Large-Bowl) for a very limited amount of milk. It will take 20 days for a bucket of milk to replenish. This feature can be disable by setting `husbandry.enableIbexHavingMilk` to `false`.
-
-Using a [Large Bowl](Large-Bowl) to milk animals produces only 500mB of milk, instead of 1000mB when a bucket is used, but at the same time the animal will replenish the milk that much faster. In other words, using a [Large Bowl](Large-Bowl) to milk animals enables more frequent milking for a lesser amount of milk.
+Milk can be transformed into Skimmed milk by allowing it to sit in a [Cooking Pot](Cooking-Pot) for 24 hours, and then skimming the Cream. Skimmed milk can also be drunk or turned into Hard Cheese. Cream can be processed into [Butter](Butter).
 
 ### Notes
 
-* If you wish to retrieve regular milk from Ibex and Goat instead of Goat Milk set the option `husbandry.enableGoatMilkFromGoats` to `false`.
+* Milking is subject to new milking mechanics when a [Pail](Pail) or a [Large Bowl](Large-Bowl) is used, although it can be configured to include TFC buckets as well.
