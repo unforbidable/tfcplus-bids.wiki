@@ -17,7 +17,7 @@ Milk can be drunk or turned into cheese in a [Cooking Pot](Cooking-Pot). Goat ch
 
 Milk can be transformed into Skimmed milk by allowing it to sit in a [Cooking Pot](Cooking-Pot) for 24 hours, and then skimming the Cream. Cream can be processed into [Butter](Butter).
 
-### Skimmed Milk
+### Hard cheese
 
 Skimmed milk can also be drunk or turned into Hard Cheese.
 
