@@ -8,7 +8,7 @@ First acquire Cream from milk, then churn the cream into Butter.
 
 ### Cream
 
-Let [Milk](More-Milk) to sit still in a cooking pot for 24 hours, allowing the milk Cream to separate to the top layer, then collect the Cream using a suitable container.
+Let [Milk](More-Milk) to sit still in a [Cooking Pot](Cooking-Pot) for 24 hours, allowing the Cream to separate from the milk into the top layer, then collect the Cream using a suitable container.
 
 ### Churning
 
