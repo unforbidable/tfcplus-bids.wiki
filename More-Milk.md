@@ -15,7 +15,15 @@ The following types of milk can be milked.
 
 Milk can be drunk or turned into cheese in a [Cooking Pot](Cooking-Pot). Goat cheese can be made from Goat milk.
 
-Milk can be transformed into Skimmed milk by allowing it to sit in a [Cooking Pot](Cooking-Pot) for 24 hours, and then skimming the Cream. Skimmed milk can also be drunk or turned into Hard Cheese. Cream can be processed into [Butter](Butter).
+Milk can be transformed into Skimmed milk by allowing it to sit in a [Cooking Pot](Cooking-Pot) for 24 hours, and then skimming the Cream. Cream can be processed into [Butter](Butter).
+
+### Skimmed Milk
+
+Skimmed milk can also be drunk or turned into Hard Cheese.
+
+The amount of Hard cheese created from Skimmed milk is lesser than when Cheese is created from full-fat milk. This simulates the transfer of calories into the skimmed Cream and the resulting [Butter](Butter).
+
+Hard cheese decays slower than regular cheese due to some loss of fat.
 
 ### Notes
 
