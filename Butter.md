@@ -26,6 +26,6 @@ Butter can be eaten as is, or added to sandwiches and cooking mixes.
 
 ### Notes
 
-* Ten buckets of milk can either produce ~177 oz of cheese, or 40oz of Butter and 140 oz of Hard cheese.
+* Ten buckets of milk can either produce ~177 oz of cheese, or 140 oz of Hard cheese and 40oz of Butter.
 * More ways to churn butter will be added in the future.
 * Possible use of butter as [Clay lamp](Clay-Lamp) fuel in the future.
