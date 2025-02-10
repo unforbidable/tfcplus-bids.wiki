@@ -17,7 +17,7 @@ Food -
 [Porridge](Porridge), 
 [More Sandwiches](Cooking-Prep#sandwiches), 
 [Goat Cheese](More-Milk),
-[Hard Cheese](More-Milk#Hard-Cheese),
+[Hard Cheese](More-Milk#hard-cheese),
 [Tallow](Tallow),
 [Pemmican](Tallow#Pemmican),
 [Bamboo Shoots](Bamboo-Shoots),
