@@ -17,10 +17,12 @@ Food -
 [Porridge](Porridge), 
 [More Sandwiches](Cooking-Prep#sandwiches), 
 [Goat Cheese](More-Milk),
+[Hard Cheese](More-Milk#Hard-Cheese),
 [Tallow](Tallow),
 [Pemmican](Tallow#Pemmican),
 [Bamboo Shoots](Bamboo-Shoots),
-[Unshaped Dough](Unshaped-Dough)
+[Unshaped Dough](Unshaped-Dough),
+[Butter](Butter)
 
 Devices - 
 [Clay Crucible](Crucible),
