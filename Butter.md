@@ -1,10 +1,10 @@
 ### Description
 
-Butter is an edible food that is produced from milk Cream.
+Butter is an edible food in the dairy group that is produced from Cream, which is extracted from milk.
 
 ### Production
 
-First acquire Cream from milk, then churn the cream into Butter.
+First extract Cream from milk, then churn the cream into Butter.
 
 ### Cream
 
