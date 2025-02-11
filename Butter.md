@@ -30,6 +30,7 @@ Butter can be salted to change its taste and to slow down its decay.
 
 * 10 buckets of milk can either produce ~177 oz of cheese, or 160 oz of Hard cheese and 40oz of Butter.
 * The fluid that represents Cream has the color that is called "Cream" to be distinguishable from milk.
+* After collecting the Cream, the same amount of Vinegar can be added back into the [Cooking Pot](Cooking-Pot) to begin the production of cheese from the leftover skimmed milk.
 
 ### Future enhancements
 
