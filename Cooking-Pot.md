@@ -87,6 +87,7 @@ Resting recipes process the liquid content without using heat for a period of ti
 |---|---|---|
 | Curdled Milk 1 mB | Milk + Vinegar Mix 1 mB | 8 hours |
 | Curdled Goat Milk 1 mB | Goat Milk + Vinegar Mix 1 mB | 8 hours |
+| Curdled Skimmed Milk 1 mB | Skimmed Milk + Vinegar Mix 1 mB | 8 hours |
 
 #### Boiling
 
@@ -142,6 +143,7 @@ When making cheese, a non diary food item can be added for infusion as the input
 | Salt 1x | Salt water 500 mB | LOW-HIGH | 3/4 hour |
 | Cheese 16oz | Curdled Milk 1000 mB | NONE | 8 hours |
 | Goat Cheese 16oz | Curdled Goat Milk 1000 mB | NONE | 8 hours |
+| Hard Cheese 16oz | Curdled Skimmed Milk 1000 mB | NONE | 8 hours |
 | Tallow 16oz | Tallow 1000 mB | NONE | 1 hour |
 
 #### Melting
@@ -185,6 +187,7 @@ The ratio does not need to match exactly. This allows partial containers such as
 | Brine 10 mB | Salt Water 9 mB | Vinegar 1 mB | n/a | Instant |
 | Milk + Vinegar Mix 10 mB | Milk 9 mB | Vinegar 1 mB | n/a | Instant |
 | Goat Milk + Vinegar Mix 10 mB | Goat Milk 9 mB | Vinegar 1 mB | n/a | Instant |
+| Skimmed Milk + Vinegar Mix 10 mB | Skimmed Milk 9 mB | Vinegar 1 mB | n/a | Instant |
 
 ### About boiled and steamed status
 
