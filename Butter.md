@@ -24,7 +24,7 @@ Butter can be eaten as is, or added to sandwiches and cooking mixes.
 
 ### Notes
 
-* Ten buckets of milk can either produce ~177 oz of cheese, or 140 oz of Hard cheese and 40oz of Butter.
+* Ten buckets of milk can either produce ~177 oz of cheese, or 160 oz of Hard cheese and 20oz of Butter.
 * The fluid that represents Cream has the color that is called "Cream" to be distinguishable from milk.
 
 ### Future enhancements
