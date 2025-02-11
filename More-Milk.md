@@ -21,9 +21,7 @@ Milk can be transformed into Skimmed milk by allowing it to sit in a [Cooking Po
 
 Skimmed milk can also be drunk or turned into Hard cheese.
 
-The amount of Hard cheese created from Skimmed milk is lesser than when regular cheese is created from whole milk. This simulates the accumulation of calories into the Cream. At the other hand, he resulting amount [Butter](Butter) is greater.
-
-Hard cheese decays slower than regular cheese.
+Hard cheese decays slower than regular cheese, but it cannot be dried to slow down the decay anymore.
 
 ### Notes
 
