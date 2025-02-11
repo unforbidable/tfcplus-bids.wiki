@@ -22,6 +22,8 @@ Once the process completes, pressing the right mouse button empties the the wate
 
 Butter can be eaten as is, or added to sandwiches and cooking mixes.
 
+Butter can be salted to change its taste and to slow down its decay.
+
 ### Notes
 
 * 10 buckets of milk can either produce ~177 oz of cheese, or 160 oz of Hard cheese and 40oz of Butter.
