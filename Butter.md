@@ -18,8 +18,6 @@ The progress can be paused by releasing the right mouse button. If any cream is 
 
 Once the process completes, pressing the right mouse button empties the the waterskin and places the finished butter into the player's inventory.
 
-The speed of churning is governed by the player's Cooking skill. Retrieving finished butter from a waterskin raises the player's Cooking skill.
-
 ### Usage
 
 Butter can be eaten as is, or added to sandwiches and cooking mixes.
@@ -27,5 +25,9 @@ Butter can be eaten as is, or added to sandwiches and cooking mixes.
 ### Notes
 
 * Ten buckets of milk can either produce ~177 oz of cheese, or 140 oz of Hard cheese and 40oz of Butter.
+* The fluid that represents Cream has the color that is called "Cream" to be distinguishable from milk.
+
+### Future enhancements
+
 * More ways to churn butter will be added in the future.
 * Possible use of butter as [Clay lamp](Clay-Lamp) fuel in the future.
