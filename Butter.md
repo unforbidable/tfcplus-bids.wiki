@@ -4,7 +4,7 @@ Butter is an edible food in the dairy group that is produced from Cream, which i
 
 ### Production
 
-First extract Cream from milk, then churn the cream into Butter.
+First extract Cream from milk, then churn the Cream into Butter.
 
 ### Cream
 
@@ -14,15 +14,15 @@ A [Large Bowl](Large-Bowl) can be used to collect exactly 500 mB of Cream when 5
 
 ### Churning
 
-The simplest way to churn butter is to use a waterskin. To do that, put the cream inside a waterskin, hold it in your hand, and then hold right mouse button for an extended amount of time. 
+The simplest way to churn butter is to use a waterskin. To do that, put the Cream inside a waterskin, hold it in your hand, and then hold right mouse button for an extended amount of time. 
 
-The progress can be paused by releasing the right mouse button. If any cream is removed from the waterskin, or more added, any progress made up to that point is lost.
+The progress can be paused by releasing the right mouse button. If any Cream is removed from the waterskin, or more added, any progress made up to that point is lost.
 
-Once the process completes, pressing the right mouse button empties the the waterskin and places the finished butter into the player's inventory.
+Once the process completes, pressing the right mouse button empties the the waterskin and places the finished Butter into the player's inventory.
 
 ### Usage
 
-Butter can be eaten as is, or added to sandwiches and cooking mixes.
+Butter can be eaten as is, or added to sandwiches and cooking mixes on a [Cooking Prep](Cooking-Prep).
 
 Butter can be salted to change its taste and to slow down its decay.
 
