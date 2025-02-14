@@ -18,7 +18,7 @@ The simplest way to churn butter is to use a waterskin. To do that, put the Crea
 
 The progress can be paused by releasing the right mouse button. If any Cream is removed from the waterskin, or more added, any progress made up to that point is lost.
 
-Once the process completes, pressing the right mouse button empties the the waterskin and places the finished Butter into the player's inventory.
+Once the process completes, pressing the right mouse button again empties the the waterskin and places the finished Butter into the player's inventory.
 
 ### Usage
 
