@@ -8,9 +8,9 @@ First extract Cream from milk, then churn the Cream into Butter.
 
 ### Cream
 
-Let [Milk](More-Milk) to sit still in a [Cooking Pot](Cooking-Pot) for 24 hours, allowing the Cream to separate from the milk into the top layer, then collect the Cream using a suitable container.
+Place [Milk](More-Milk) into a [Cooking Pot](Cooking-Pot) and let it sit still for 24 hours, allowing the Cream to separate from the milk into the top layer, then collect the Cream using a suitable container.
 
-A [Large Bowl](Large-Bowl) can be used to collect exactly 500 mB of Cream when 5000 mB of milk has been separated. A waterskin or a glass bottle needs to be used to collect a lesser amount of Cream.
+A [Large Bowl](Large-Bowl) can be used to collect exactly 500 mB of Cream when 5000 mB of milk has been separated. A waterskin or a glass bottle with enough capacity needs to be used to collect a lesser amount of Cream.
 
 ### Churning
 
