@@ -4,12 +4,13 @@ More kinds of milk is available depending on the source animal.
 
 ### Production
 
-The following types of milk can be milked.
+The following types of milk can be milked or otherwise produced.
 
-| Animal | Produce | Note |
-|---|---|---|
-| Cow | Milk | Any kind of Cow mob |
-| Goat | Goat Milk | Ibex or Goat |
+| Milk | Source |
+|---|---|
+| Milk | Bison, Buffalo, Aurochs or Cow |
+| Goat Milk | Ibex or Goat |
+| Skimmed Milk | Leftover from [Cream](Butter#Cream) extraction |
 
 ### Usage
 
