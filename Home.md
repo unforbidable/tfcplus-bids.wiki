@@ -69,6 +69,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Unshaped Dough](Unshaped-Dough)
 * [Rough Stone Fence](Rough-Stone-Fence)
 * [Pail](Pail)
+* [Butter](Butter)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -81,7 +82,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Cooking Stone](Cooking-Stone)
 * [Horse Mill](Horse-Mill)
 * [Large Waterskin](Large-Waterskin)
-* [Butter](Butter)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
