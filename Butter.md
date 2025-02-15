@@ -28,9 +28,10 @@ Butter can be salted to change its taste and to slow down its decay.
 
 ### Notes
 
+* A waterskin can only contain up to 2000 mB of Cream for the purpose of churning.
 * 10 buckets of milk can either produce ~177 oz of cheese, or 160 oz of Hard cheese and 40oz of Butter.
-* The fluid that represents Cream has the color that is called "Cream" to be distinguishable from milk.
-* After collecting the Cream, the same amount of Vinegar can be added back into the [Cooking Pot](Cooking-Pot) to begin the production of Hard Cheese from the leftover Skimmed milk.
+* The fluid that represents Cream has the color that is called "Cream" mainly to be more easily distinguishable from milk.
+* After collecting the separated Cream, the same amount of Vinegar can be added back into the [Cooking Pot](Cooking-Pot) to begin the production of Hard Cheese from the leftover Skimmed milk.
 * Churning is recipe based allowing other mods to add input material to churn.
 * Churning recipes can be viewed in game when Not Enough Items (NEI) mod is installed.
 
