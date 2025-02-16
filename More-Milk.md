@@ -20,10 +20,11 @@ Milk can be transformed into Skimmed milk by allowing it to sit in a [Cooking Po
 
 ### Hard cheese
 
-Skimmed milk can also be drunk or turned into Hard cheese.
+Skimmed milk can also be consumed or turned into Hard cheese.
 
 Hard cheese decays slower than regular cheese, but it cannot be dried to slow down the decay anymore.
 
 ### Notes
 
+* Skimmed milk provides half the nutrition of whole milk when consumed.
 * Milking is subject to new milking mechanics when a [Pail](Pail) or a [Large Bowl](Large-Bowl) is used, although it can be configured to include TFC buckets as well.
