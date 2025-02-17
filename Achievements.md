@@ -12,3 +12,6 @@ The mod also tracks the following Stats:
 * Meals cooked
 * Saddle quern used
 * Firewood chopped
+* Milk Milked
+* Butter Churned
+
