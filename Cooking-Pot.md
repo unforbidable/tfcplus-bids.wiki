@@ -1,6 +1,6 @@
 ### Description
 
-A cooking pot is a partial alternative to large vessel with additional features mainly focused on cooking, mixing and separating fluids and items.
+A cooking pot is a partial alternative to large vessel with additional features mainly focused on cooking, mixing and extracting liquid and solid materials.
 
 ### Crafting
 
@@ -170,6 +170,8 @@ The process of fluid separation takes a substantial amount of time.
 | [Fish Oil](Fish-Oil) 50 mB | Fresh Water 950 mB | Oily Fish Water 1000 mB | n/a | 48 hours |
 | [Cream](Butter#Cream) 50 mB | Skimmed Milk 450 mB | Milk 500 mB | n/a | 24 hours |
 | [Cream](Butter#Cream) 50 mB | Skimmed Milk 450 mB | Goat Milk 500 mB | n/a | 24 hours |
+
+Breaking the cooking pot resets the content to the original fluid, even if the recipe has completed.
 
 #### Fluid Mixing
 
