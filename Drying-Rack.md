@@ -16,6 +16,12 @@ Place a Drying Rack against the side of a block, holding a large enough stack in
 
 If one segment of the Drying Rack is broken, or either of the two blocks holding it, the whole Drying Rack will collapse.
 
+### Simple drying rack 
+
+_Coming soon!_
+
+Simple drying rack can be constructed by placing a pole between two solid vertical surfaces. This kind of drying rack can only extend one block in length, and only two items can be placed on it. It does not require a string.
+
 ### Usage
 
 Drying Rack can be used for curing [Bark Fiber Strips](Bark-Fiber) and drying meat, cheese and seaweed.
