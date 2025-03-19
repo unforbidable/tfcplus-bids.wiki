@@ -20,7 +20,7 @@ If one segment of the Drying Rack is broken, or either of the two blocks holding
 
 _Coming soon!_
 
-Simple drying rack can be constructed by placing a pole between two solid vertical surfaces. This kind of drying rack can only extend one block in length, and only two items can be placed on it. It does not require a string.
+Simple drying rack can be constructed by placing a pole between two solid vertical surfaces. This kind of drying rack can only extend one block in length, and only two items can be placed on it. The construction does not require a string.
 
 ### Usage
 
