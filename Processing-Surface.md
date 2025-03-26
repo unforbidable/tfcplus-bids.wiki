@@ -20,6 +20,6 @@ The material of the tool that is used to process the material affects the amount
 
 | Input | Output | Surface | Tool | Effort |
 |---|---|---|---|---|
-| Small soaked hide | Small prepared hide | Thick horizontal log or stacked horizontal logs | Knife | 1 |
-| Medium soaked hide | Medium prepared hide | Thick horizontal log or stacked horizontal logs | Knife | 2 |
-| Large soaked hide | Large prepared hide | Thick horizontal log or stacked horizontal logs | Knife | 4 |
+| Small soaked hide | Small prepared hide | Thick / Stacked horizontal logs | Knife | 1 |
+| Medium soaked hide | Medium prepared hide | Thick / Stacked horizontal logs | Knife | 2 |
+| Large soaked hide | Large prepared hide | Thick / Stacked horizontal logs | Knife | 4 |
