@@ -10,7 +10,7 @@ Place a valid item on a valid surface to create the Processing Surface.
 
 Right click the Processing Surface while holding a valid tool to process the input material. The progress is shown visually on the block, as well as textually if WAILA is installed.
 
-Right click with empty hand while sneaking to retrieve the material, whether it is finished or not. Partially processed material is retrieved in it's original state and any progress is lost.
+Right click with empty hand while sneaking to retrieve the material, whether it is finished or not. Partially processed material is retrieved in its original state and any progress made is lost.
 
 Different input materials may take different amount of effort, and thus time and tool durability, to process. For example, it takes less effort to process a small hide than a medium or a large one.
 
