@@ -23,3 +23,11 @@ The material of the tool that is used to process the material affects the amount
 | Small soaked hide | Small prepared hide | Thick / Stacked horizontal logs | Knife | 1 |
 | Medium soaked hide | Medium prepared hide | Thick / Stacked horizontal logs | Knife | 2 |
 | Large soaked hide | Large prepared hide | Thick / Stacked horizontal logs | Knife | 4 |
+
+### TFC Compatibility
+
+By default, the TFC Tanning Rack is used when when a soaked hide is placed down. If you want to used Processing Surface for scrapping hides, set the value of `crafting.useProcessingSurfaceForHides` to `true` in the configuration.
+
+### Notes
+
+* Processing surface recipes are listed in NEI if installed
