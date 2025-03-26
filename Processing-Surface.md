@@ -1,0 +1,25 @@
+### Description
+
+Processing surface allows one kind of material to be turned into another, similar to the TFC Tanning Rack.
+
+### Construction
+
+Place a valid item on a valid surface to create the Processing Surface.
+
+### Usage
+
+Right click the Processing Surface while holding a valid tool to process the input material. The progress is shown visually on the block, as well as textually if WAILA is installed.
+
+Right click with empty hand while sneaking to retrieve the material, whether it is finished or not. Partially processed material is retrieved in it's original state and any progress is lost.
+
+Different input materials may take different amount of effort, and thus time and tool durability, to process. For example, it takes less effort to process a small hide than a medium or a large one.
+
+The material of the tool that is used to process the material affects the amount of effort needed to process the input material. For example, bronze tools will process input material faster than stone tools.
+
+### Recipes
+
+| Input | Output | Surface | Tool | Effort |
+|---|---|---|---|---|
+| Small soaked hide | Small prepared hide | Thick horizontal log or stacked horizontal logs | Knife | 1 |
+| Medium soaked hide | Medium prepared hide | Thick horizontal log or stacked horizontal logs | Knife | 2 |
+| Large soaked hide | Large prepared hide | Thick horizontal log or stacked horizontal logs | Knife | 4 |
