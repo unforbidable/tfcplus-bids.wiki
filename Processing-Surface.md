@@ -31,3 +31,4 @@ By default, the TFC Tanning Rack is used when when a soaked hide is placed down.
 ### Notes
 
 * Processing surface recipes are listed in NEI if installed
+* It is advantageous to use better quality tools for processing, instead sticking to stone tools, to get the work done faster
