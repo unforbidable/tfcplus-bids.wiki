@@ -26,7 +26,7 @@ The material of the tool that is used to process the material affects the amount
 
 ### TFC Compatibility
 
-By default, the TFC Tanning Rack is used when when a soaked hide is placed down. If you want to used Processing Surface for scrapping hides, set the value of `crafting.useProcessingSurfaceForHides` to `true` in the configuration.
+By default, the TFC Tanning Rack is used when when a soaked hide is placed down. If you want to used Processing Surface for scrapping hides, set the value of `crafting.enableProcessingSurfaceLeatherRackOverride` to `true` in the configuration.
 
 ### Notes
 
