@@ -1,6 +1,6 @@
 ### Description
 
-Processing surface allows one kind of material to be turned into another with repeated use of a tool, similar to the TFC Tanning Rack.
+Processing surface allows one kind of material to be turned into another with the repeated use of a tool, similar to the TFC Leather Rack.
 
 ### Construction
 
