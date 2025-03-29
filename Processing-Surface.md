@@ -20,9 +20,15 @@ The material of the tool that is used to process the material affects the amount
 
 | Input | Output | Surface | Tool | Effort |
 |---|---|---|---|---|
-| Small soaked hide | Small scrapped hide | Thick / Stacked horizontal logs | Knife | 1 |
-| Medium soaked hide | Medium scrapped hide | Thick / Stacked horizontal logs | Knife | 2 |
-| Large soaked hide | Large scrapped hide | Thick / Stacked horizontal logs | Knife | 4 |
+| Small soaked hide | Small scrapped hide | Thick / Stacked horizontal logs | Scraping | 1 |
+| Medium soaked hide | Medium scrapped hide | Thick / Stacked horizontal logs | Scraping | 2 |
+| Large soaked hide | Large scrapped hide | Thick / Stacked horizontal logs | Scraping | 4 |
+
+### Tools
+
+Scrapping tools are as follows:
+* Knives
+* [Hand Axe](Hand-Axe)
 
 ### TFC Compatibility
 
