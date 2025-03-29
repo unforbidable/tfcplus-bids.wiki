@@ -84,6 +84,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Large Waterskin](Large-Waterskin)
 * [Hemp](Hemp)
 * [Processing Surface](Processing-Surface)
+* [Stone Tools](Stone-Tools)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
