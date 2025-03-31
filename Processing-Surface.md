@@ -26,7 +26,7 @@ The material of the tool that is used to process the material affects the amount
 
 ### Tools
 
-Scrapping tools are as follows:
+Scraping tools are as follows:
 * Knives
 * [Hand Axe](Hand-Axe)
 
