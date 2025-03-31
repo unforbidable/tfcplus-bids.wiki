@@ -8,7 +8,9 @@ Hand axe can be knapped from loose rocks.
 
 ### Usage
 
-Hand Axe cannot be used to replace composite stone tools such as knives and axes in crafting recipes.
+Hand Axe cannot be used to replace composite stone tools such as knives and axes in crafting recipes, with the following exceptions.
+
+* Spears
 
 Hand axe can perform the following tasks.
 
