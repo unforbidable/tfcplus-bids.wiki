@@ -16,7 +16,7 @@ Place a Drying Rack against the side of a block, holding a large enough stack in
 
 If one segment of the Drying Rack is broken, or either of the two blocks holding it, the whole Drying Rack will collapse.
 
-### Cordless drying rack 
+### Simple drying rack 
 
 _Coming soon!_
 
