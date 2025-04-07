@@ -32,7 +32,7 @@ Valid scraping surfaces are as follows:
 * Raw stone
 
 | Input | Output | Effort |
-|---|---|---|---|---|
+|---|---|---|
 | Small soaked hide | Small scrapped hide | 1 |
 | Medium soaked hide | Medium scrapped hide | 2 |
 | Large soaked hide | Large scrapped hide | 4 |
