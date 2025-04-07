@@ -16,38 +16,38 @@ Different input materials may take different amount of effort, and thus time and
 
 The material of the tool that is used to process the material affects the amount of effort needed to process the input material. For example, bronze tools will process input material faster than stone tools.
 
-### Recipes
+### Scraping
 
-Soaked hide scrapping.
+Scraping is used to remove flesh from soaked hides and dehairing fur.
 
-| Input | Output | Surface | Tool | Effort |
-|---|---|---|---|---|
-| Small soaked hide | Small scrapped hide | Thick / Stacked horizontal logs | Scraping | 1 |
-| Medium soaked hide | Medium scrapped hide | Thick / Stacked horizontal logs | Scraping | 2 |
-| Large soaked hide | Large scrapped hide | Thick / Stacked horizontal logs | Scraping | 4 |
+Bear fur and wolf fur can only be processed after the head is removed with a knife in the crafting grid, becoming bear fur scrap or wolf fur scrap, respectively.
 
-Removing fur from hides. Bear fur and wolf fur can only be processed after the head is removed with a knife in the crafting grid, becoming bear fur scrap or wolf fur scrap, respectively.
-
-| Input | Output | Surface | Tool | Effort |
-|---|---|---|---|---|
-| Small fur | Small rawhide | Thick / Stacked horizontal logs | Scraping | 1 |
-| Medium fur | Medium rawhide | Thick / Stacked horizontal logs | Scraping | 2 |
-| Large fur | Large rawhide | Thick / Stacked horizontal logs | Scraping | 4 |
-| Small fur scrap | Small rawhide | Thick / Stacked horizontal logs | Scraping | 1 |
-| Medium fur scrap | Medium rawhide | Thick / Stacked horizontal logs | Scraping | 2 |
-| Large fur scrap | Large rawhide | Thick / Stacked horizontal logs | Scraping | 4 |
-| Small wolf fur scrap | Small rawhide | Thick / Stacked horizontal logs | Scraping | 1 |
-| Medium wolf fur scrap | Medium rawhide | Thick / Stacked horizontal logs | Scraping | 2 |
-| Large wolf fur scrap | Large rawhide | Thick / Stacked horizontal logs | Scraping | 4 |
-| Small bear fur scrap | Small rawhide | Thick / Stacked horizontal logs | Scraping | 1 |
-| Medium bear fur scrap | Medium rawhide | Thick / Stacked horizontal logs | Scraping | 2 |
-| Large bear fur scrap | Large rawhide | Thick / Stacked horizontal logs | Scraping | 4 |
-
-### Tools
-
-Scraping tools are as follows:
+Valid scraping tools are as follows:
 * Knives
 * [Hand Axe](Hand-Axe)
+
+Valid scraping surfaces are as follows:
+* Thick horizontal logs
+* Stacked horizontal logs
+* Raw stone
+
+| Input | Output | Effort |
+|---|---|---|---|---|
+| Small soaked hide | Small scrapped hide | 1 |
+| Medium soaked hide | Medium scrapped hide | 2 |
+| Large soaked hide | Large scrapped hide | 4 |
+| Small fur | Small rawhide | 1 |
+| Medium fur | Medium rawhide | 2 |
+| Large fur | Large rawhide | 4 |
+| Small fur scrap | Small rawhide | 1 |
+| Medium fur scrap | Medium rawhide | 2 |
+| Large fur scrap | Large rawhide | 4 |
+| Small wolf fur scrap | Small rawhide | 1 |
+| Medium wolf fur scrap | Medium rawhide | 2 |
+| Large wolf fur scrap | Large rawhide | 4 |
+| Small bear fur scrap | Small rawhide | 1 |
+| Medium bear fur scrap | Medium rawhide | 2 |
+| Large bear fur scrap | Large rawhide | 4 |
 
 ### TFC Compatibility
 
