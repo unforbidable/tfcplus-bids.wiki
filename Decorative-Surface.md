@@ -4,7 +4,7 @@ Decorative surface allows the placement of certain items on the floors and walls
 
 ### Construction
 
-Right click a solid side of a block to place held item down. 
+Right click a wall or floor to place held item. The side of the block where the item is placed needs to be solid.
 
 ### Usage
 
