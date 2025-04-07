@@ -57,3 +57,4 @@ By default, the TFC Tanning Rack is created when a soaked hide is placed down. I
 
 * Processing surface recipes are listed in NEI if installed
 * It is advantageous to use better quality tools for processing, instead sticking to stone tools, to get the work done faster
+* Certain items can be placed anywhere in the world as [Decorative Surface](Decorative-Surface), however they cannot be processed unless the surface is valid for the recipe.
