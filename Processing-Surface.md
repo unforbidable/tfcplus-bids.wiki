@@ -54,9 +54,9 @@ Valid scraping surfaces are as follows:
 | Small bear fur scrap | Small rawhide | 1 | |
 | Medium bear fur scrap | Medium rawhide | 2 | |
 | Large bear fur scrap | Large rawhide | 4 | |
-| Small sheepskin | Small rawhide | 1 | Wool 2x |
-| Medium sheepskin | Medium rawhide | 2 | Wool 3x |
-| Large sheepskin | Large rawhide | 4 | Wool 4x |
+| Small sheepskin | Small rawhide | 1 | Wool (2x) |
+| Medium sheepskin | Medium rawhide | 2 | Wool (3x) |
+| Large sheepskin | Large rawhide | 4 | Wool (4x) |
 
 ### TFC Compatibility
 
