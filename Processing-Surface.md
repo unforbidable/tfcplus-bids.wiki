@@ -60,7 +60,7 @@ Valid scraping surfaces are as follows:
 
 ### TFC Compatibility
 
-By default, the TFC Tanning Rack is created when a soaked hide is placed down. If you want to use Processing Surface for scrapping hides, set the value of `crafting.enableProcessingSurfaceLeatherRackOverride` to `true` in the configuration.
+By default, the TFC Tanning Rack is created when a soaked hide is placed down. If you want to use Processing Surface for scrapping soaked hides, set the value of `crafting.enableProcessingSurfaceLeatherRackOverride` to `true` in the configuration.
 
 ### Notes
 
