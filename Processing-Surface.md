@@ -31,23 +31,35 @@ Valid scraping surfaces are as follows:
 * Stacked horizontal logs
 * Raw stone
 
-| Input | Output | Effort |
-|---|---|---|
-| Small soaked hide | Small scrapped hide | 1 |
-| Medium soaked hide | Medium scrapped hide | 2 |
-| Large soaked hide | Large scrapped hide | 4 |
-| Small fur | Small rawhide | 1 |
-| Medium fur | Medium rawhide | 2 |
-| Large fur | Large rawhide | 4 |
-| Small fur scrap | Small rawhide | 1 |
-| Medium fur scrap | Medium rawhide | 2 |
-| Large fur scrap | Large rawhide | 4 |
-| Small wolf fur scrap | Small rawhide | 1 |
-| Medium wolf fur scrap | Medium rawhide | 2 |
-| Large wolf fur scrap | Large rawhide | 4 |
-| Small bear fur scrap | Small rawhide | 1 |
-| Medium bear fur scrap | Medium rawhide | 2 |
-| Large bear fur scrap | Large rawhide | 4 |
+| Input | Output | Effort | Extra drop |
+|---|---|---|---|
+| Small soaked hide | Small scrapped hide | 1 | |
+| Medium soaked hide | Medium scrapped hide | 2 | |
+| Large soaked hide | Large scrapped hide | 4 | |
+| Small fur | Small rawhide | 1 | |
+| Medium fur | Medium rawhide | 2 | |
+| Large fur | Large rawhide | 4 | |
+| Small fur scrap | Small rawhide | 1 | |
+| Medium fur scrap | Medium rawhide | 2 | |
+| Small wolf fur | Small rawhide | 1 | Wolf hat |
+| Medium wolf fur | Medium rawhide | 2 | Wolf hat |
+| Large wolf fur | Large rawhide | 4 | Wolf hat |
+| Large fur scrap | Large rawhide | 4 | |
+| Small wolf fur | Small rawhide | 1 | Wolf hat |
+| Medium wolf fur | Medium rawhide | 2 | Wolf hat |
+| Large wolf fur | Large rawhide | 4 | Wolf hat |
+| Small wolf fur scrap | Small rawhide | 1 | |
+| Medium wolf fur scrap | Medium rawhide | 2 | |
+| Large wolf fur scrap | Large rawhide | 4 | |
+| Small bear fur | Small rawhide | 1 | Bear hat |
+| Medium bear fur | Medium rawhide | 2 | Bear hat |
+| Large bear fur | Large rawhide | 4 | Bear hat |
+| Small bear fur scrap | Small rawhide | 1 | |
+| Medium bear fur scrap | Medium rawhide | 2 | |
+| Large bear fur scrap | Large rawhide | 4 | |
+| Small sheepskin | Small rawhide | 1 | Wool 2x |
+| Medium sheepskin | Medium rawhide | 2 | Wool 3x |
+| Large sheepskin | Large rawhide | 4 | Wool 4x |
 
 ### TFC Compatibility
 
