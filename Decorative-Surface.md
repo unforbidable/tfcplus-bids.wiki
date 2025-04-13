@@ -23,4 +23,4 @@ Valid items are as follows:
 
 ### Notes
 
-* Decorative surface uses the same mechanics to render items on blocks as [Processing Surface](Processing-Surface).
+* Unlike the [Processing Surface](Processing-Surface) which renders items a block, Decorative surface renders items as an item entity.
