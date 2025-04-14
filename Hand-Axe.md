@@ -16,7 +16,7 @@ Hand axe can perform the following tasks.
 
 * Harvest grass
 * Harvest bushes
-* Scrape material, such as soaked hides, on a [Processing Surface](Processing-Surface)
+* Scrape material, such as furs and soaked hides, on a [Processing Surface](Processing-Surface)
 
 ### Notes
 
