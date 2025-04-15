@@ -4,7 +4,7 @@ Composite tools represent tools made from stone heads and other material, typica
 
 ### Recipes
 
-To craft a composite tool, add binding material to the original stone tool recipe.
+To craft a composite tool, add binding material to the original TFC stone tool recipe.
 
 ### Binding
 
@@ -13,7 +13,9 @@ Dependind on what kind of binding is used, composite tools get a durability and 
 | Bidning | Bonus |
 |---|---|
 | Grass cordage | 10% |
-
+| Sinew | 50% |
+| Cordage | 100% |
+| String | 100% |
 
 ### TFC Compatibility
 
