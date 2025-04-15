@@ -19,7 +19,7 @@ Dependind on what kind of binding is used, composite tools get a durability and 
 
 ### TFC Compatibility
 
-By default, original stone tools are not removed, and the player can craft stone tools with or without binding.
+By default, original stone tool recipes are not removed, and the player can craft stone tools with or without binding.
 
 Set the value of `Crafting.removeOriginalStoneToolRecipes` to `true` to prevent player from being able to craft stone tools without binding.
 
