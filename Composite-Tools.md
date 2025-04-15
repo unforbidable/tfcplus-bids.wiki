@@ -8,7 +8,7 @@ To craft a composite tool, add binding material to the original TFC stone tool r
 
 ### Binding
 
-Dependind on what kind of binding is used, composite tools get a durability and dig speed bonus, very much like Smithing Bonus.
+Dependind on what kind of binding is used, composite tools get a durability and dig speed bonus, in very much the same way as Smithing Bonus works.
 
 | Bidning | Bonus |
 |---|---|
