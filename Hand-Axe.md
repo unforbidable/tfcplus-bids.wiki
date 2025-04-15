@@ -21,4 +21,4 @@ Hand axe can perform the following tasks.
 ### Notes
 
 * Hand Axe is more durable compared stone knives, but slower and weaker
-* Hand Axe has work effort penalty when used as a scrapping tool on a [Processing Surface](Processing-Surface) for being unhandy
+* Hand Axe has work effort penalty when used as a scraping tool on a [Processing Surface](Processing-Surface) for being unhandy
