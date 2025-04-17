@@ -10,7 +10,7 @@ _Proposal:_
 
 _Twisting - Use fiber for a period of time to turn it into twine. This is consistent with TFC+ way of making rope from fiber. Ropes can be again twisted by using 5 pieces of twine for a period of time._
 
-_Spinning - Craft spindle + fiber to create a combined item and then use the combined item for a period of time. Then craft the product to retrieve spindle and yarn. Spindle does not take damage, and multiple spindles with spun yarn from the same kind of fiber can stack together._
+_Spinning - Craft spindle + fiber to create a combined item and then use the combined item for a period of time. The product is a spindle with yarn spun on it. At last craft the product to separate the spindle and yarn. Spindle does not take damage, and multiple spindles holding spun yarn from the same kind of fiber can stack together._
 
 _Note: Using a stack of items for a period of time will be a proper recipe that will show up in NEI. It will be a simplified version of Churning._
 
