@@ -87,6 +87,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Hand Axe](Hand-Axe)
 * [Decorative Surface](Decorative-Surface)
 * [Composite Tools](Composite-Tools)
+* [Twine](Twine)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
