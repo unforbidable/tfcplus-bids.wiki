@@ -10,7 +10,7 @@ _Proposal:_
 
 _Twisting - Use fiber for a period of time to turn it into twine. This is consistent with TFC+ way of making rope from fiber._
 
-_Spinning - Craft spindle + fiber and then use it for a period of time. Then craft the result to retrieve spindle and yarn._
+_Spinning - Craft spindle + fiber and then use the result for a period of time. Then craft the product to retrieve spindle and yarn._
 
 ### Usage
 
