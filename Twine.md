@@ -14,7 +14,7 @@ _Spinning - Craft spindle + fiber to create a combined item and then use the com
 
 _Note: Using a stack of items for a period of time will be a proper recipe that will show up in NEI. It will be a simplified version of Churning._
 
-_Note 2: A wooden spindle will be available to allow pre-pottery textile production. TFC ceramic spindle may retain its "quick" spinning functionality, even for the new fibers, per configuration._
+_Note 2: A wooden spindle will be available to implement the new spinning mechanic and also allow pre-pottery textile production. TFC ceramic spindle may retain its "quick" spinning crafting grid functionality, even for any newly added fibers, as per configuration._
 
 ### Usage
 
