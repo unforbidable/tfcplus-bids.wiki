@@ -8,9 +8,11 @@ _We need to distinguish twisting and spinning fiber. Twisting requires no tool, 
 
 _Proposal:_
 
-_Twisting - Use fiber for a period of time to turn it into twine. This is consistent with TFC+ way of making rope from fiber._
+_Twisting - Use fiber for a period of time to turn it into twine. This is consistent with TFC+ way of making rope from fiber. Ropes can be again twisted by using 5 pieces of twine for a period of time._
 
-_Spinning - Craft spindle + fiber and then use the result for a period of time. Then craft the product to retrieve spindle and yarn._
+_Spinning - Craft spindle + fiber and then use the result for a period of time. Then craft the product to retrieve spindle and yarn. Spindle does not take damage, and multiple spindles with spun yarn from the same fiber can stack._
+
+_Note: Using a stack of items for a period of time will be a proper recipe that will show up in NEI._
 
 ### Usage
 
