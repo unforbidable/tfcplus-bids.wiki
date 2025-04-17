@@ -4,7 +4,7 @@ Twine is thick and strong cordage made by twisting the strands of certain plant 
 
 ### Recipe
 
-Hold fiber in
+__We need to distinguish twisting and spinning fiber. Twisting requires no tool, spinning requires a spindle. Ideally spinning does not involve crafting recipe as in TFC but instead requires holding down right mouse button, with spinning wheel being an upgrade in crafting speed.__
 
 ### Usage
 
