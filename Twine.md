@@ -1,6 +1,6 @@
 ### Description
 
-Twine is thick and strong cordage made by twisting the strands of certain plant fibers.
+Twine is thick and strong cordage made by twisting strands of certain plant fibers.
 
 ### Recipe
 
