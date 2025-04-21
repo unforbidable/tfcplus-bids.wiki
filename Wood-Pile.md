@@ -16,7 +16,9 @@ Right click without holding a wood item in your hand to open the Wood Pile GUI t
 
 Right click with an empty hand while **sneaking** to retrieve the log you are pointing at from the wood pile. If you use WAILA, it will show you the name of the item and also the total count in the Wood Pile.
 
-A wood pile will also accept TFC logs, chopped logs and large logs. TFC logs, chopped logs and large logs cannot be used to create a Wood Pile, but they can still be added by right clicking or via the GUI.
+A wood pile will also accept TFC logs, chopped logs and large logs. By default, TFC logs, chopped logs and large logs cannot be used to create a Wood Pile, but they can still be added by right clicking or via the GUI.
+
+If you want TFC logs and chopped logs to create a Wood Pile, instead of TFC Log Pile, set the value of `woodpile.enablePlacementUsingLogsTFC` to `true` in the configuration.
 
 A [Small Bundle of Sticks](Stick-Bundle) can be used to create a wood pile. Right click while **sneaking** and holding a [Small Bundle of Sticks](Stick-Bundle) in your hand to start a Wood Pile. A [Small Bundle of Sticks](Stick-Bundle) cannot be added to a wood pile however, so instead the GUI opens. This allows you to place any accepted items that cannot themselves create a wood pile, such as normal logs. If you do not place any items in the wood pile, it will simply disappear when the GUI is closed.
 
