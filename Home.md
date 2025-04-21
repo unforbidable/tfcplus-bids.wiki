@@ -70,6 +70,10 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Rough Stone Fence](Rough-Stone-Fence)
 * [Pail](Pail)
 * [Butter](Butter)
+* [Hand Axe](Hand-Axe)
+* [Composite Tools](Composite-Tools)
+* [Processing Surface](Processing-Surface)
+* [Decorative Surface](Decorative-Surface)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -83,10 +87,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Horse Mill](Horse-Mill)
 * [Large Waterskin](Large-Waterskin)
 * [Hemp](Hemp)
-* [Processing Surface](Processing-Surface)
-* [Hand Axe](Hand-Axe)
-* [Decorative Surface](Decorative-Surface)
-* [Composite Tools](Composite-Tools)
 * [Twine](Twine)
 
 ### Discontinued features
