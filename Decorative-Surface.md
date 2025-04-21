@@ -24,3 +24,4 @@ Valid items are as follows:
 ### Notes
 
 * Unlike the [Processing Surface](Processing-Surface) which renders items a block, Decorative surface renders items as an item entity, similar to item frames.
+* Additional items can be enabled by adding them into ore dictionary as `itemDecorativeSurface`.
