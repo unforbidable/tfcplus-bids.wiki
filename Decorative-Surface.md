@@ -23,4 +23,4 @@ Valid items are as follows:
 
 ### Notes
 
-* Unlike the [Processing Surface](Processing-Surface) which renders items a block, Decorative surface renders items as an item entity.
+* Unlike the [Processing Surface](Processing-Surface) which renders items a block, Decorative surface renders items as an item entity, similar to item frames.
