@@ -6,10 +6,6 @@ Decorative surface allows the placement of certain items on the floors and walls
 
 Right click a wall or floor while sneaking to place held item. The side of the block where the item is placed needs to be solid.
 
-### Usage
-
-Right click with hand while sneaking to retrieve the item.
-
 Valid items are as follows:
 
 * Rawhide
@@ -20,6 +16,10 @@ Valid items are as follows:
 * Bear fur
 * Bear fur scrap
 * Sheepskin
+
+### Usage
+
+Right click with hand while sneaking to retrieve the item.
 
 ### Notes
 
