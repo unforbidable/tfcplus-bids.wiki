@@ -10,7 +10,9 @@ Place a wooden speak in a fire pit for a short time.
 
 ### Usage
 
-Hardened wooden spear is used in combat.
+Hardened wooden spear is used in melee combat or thrown.
+
+Hardened wooden spear can be placed inside a quiver and drawn from it.
 
 ### Notes
 
