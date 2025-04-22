@@ -6,6 +6,8 @@ Hand Axe refers to a sharp, simple, non-composite tool made from stone, i.e. lac
 
 Hand axe can be knapped from loose rocks.
 
+![{4F7AE4EB-F742-4EED-A978-397CB800A7FA}](https://github.com/user-attachments/assets/072b4712-5e56-40a5-9c1d-42169b18c0a6)
+
 ### Usage
 
 Hand Axe cannot be used to replace composite stone tools such as knives and axes in crafting recipes, with the following exceptions.
