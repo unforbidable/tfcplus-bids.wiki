@@ -20,8 +20,6 @@ The material of the tool that is used to process the material affects the amount
 
 Scraping is used to remove flesh from soaked hides and dehairing fur.
 
-Bear fur and wolf fur can only be processed after the head is removed with a knife in the crafting grid, becoming bear fur scrap or wolf fur scrap, respectively.
-
 Valid scraping tools are as follows:
 * Knives
 * [Hand Axe](Hand-Axe)
