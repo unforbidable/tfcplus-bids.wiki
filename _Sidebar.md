@@ -6,7 +6,10 @@ Tools -
 [Adze](Adze),
 [Bucket and Rope](Bucket-and-Rope),
 [Large Bowl](Large-Bowl),
-[Pail](Pail)
+[Pail](Pail),
+[Hand Axe](Hand-Axe),
+[Hardened Wooden Spear](Hardened-Wooden-Spear),
+[Composite Tools](Composite-Tools)
 
 Equipment -
 [Birch Bark Bag](Birch-Bark-Sheet),
@@ -44,7 +47,9 @@ Devices -
 [Axle Wall Bearing](Axle-Wall-Bearing),
 [Screw Press](Screw-Press),
 [Straw Nest](Straw-Nest),
-[More Kilns](Kiln)
+[More Kilns](Kiln),
+[Processing Surface](Processing-Surface),
+[Decorative Surface](Decorative-Surface)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
