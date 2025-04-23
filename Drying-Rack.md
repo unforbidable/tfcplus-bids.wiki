@@ -18,8 +18,6 @@ If one segment of the Drying Rack is broken, or either of the two blocks holding
 
 ### Simple drying rack 
 
-_Coming soon!_
-
 Simple drying rack can be constructed by placing 2 pole between two solid vertical surfaces. This kind of drying rack can only extend one block in length but the construction does not require any strings.
 
 ### Usage
