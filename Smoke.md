@@ -10,7 +10,7 @@ Smoke block always tries to propagate upward and sideways to replace a block of 
 
 Ideally, 3/4 of intensity is propagated upwards, and 1/16 unit of intensity is propagated to each side. Any units of intensity that could not propagate upwards or sideways accumulate inside the smoke block up to the maximum of 64 units.
 
-When 1 unit of intensity or less should propagate into a block of air, it dissipates instead and no smoke block is created.
+When 4 unit of intensity or less should propagate into a block of air, the smoke dissipates instead and no smoke block is created.
 
 Any intensity accumulated inside a smoke block over 32 units, which means the propagation upwards is blocked, is propagated sideways. When the accumulated intensity reaches 64, which means the propagation both upwards and sideways is blocked, cannot accept any more smoke, thus the intensity will accumulate in the block below.
 
