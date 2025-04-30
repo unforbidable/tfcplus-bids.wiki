@@ -88,6 +88,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Large Waterskin](Large-Waterskin)
 * [Hemp](Hemp)
 * [Twine](Twine)
+* [Smoke](Smoke)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
