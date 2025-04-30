@@ -16,7 +16,7 @@ Any intensity accumulated inside a smoke block over 32 units, which means the pr
 
 ### Chimney
 
-An adjacent chimney block will prevent smoke block from being created on top of the fire pit. Instead, the smoke virtually travels through a system of chimney blocks until it exits.
+An adjacent chimney block will prevent smoke block from being created on top of the fire pit. Instead, the smoke travels through a system of chimney blocks until it exits.
 
 ### Smoking
 
