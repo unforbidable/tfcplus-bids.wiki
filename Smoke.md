@@ -20,4 +20,4 @@ An adjacent chimney block will prevent smoke block from being created on top of 
 
 ### Smoking
 
-For the purpose of smoking, smoke can propagate through a [Drying-Rack](Drying-Rack). At least intensity of 16 units is needed for smoking. Higher intensity will speed up the smoking process.
+For the purpose of smoking, smoke can propagate through a [Drying Rack](Drying-Rack). At least intensity of 16 units is needed for smoking. Higher intensity will speed up the smoking process.
