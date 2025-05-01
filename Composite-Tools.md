@@ -25,7 +25,7 @@ Dependind on what kind of binding is used, composite tools get a durability and 
 |---|---|
 | Grass cordage | 10% |
 | Sinew | 50% |
-| Cordage | 100% |
+| Bark cordage | 100% |
 | String | 100% |
 
 ### TFC Compatibility
