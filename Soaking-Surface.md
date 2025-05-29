@@ -4,4 +4,21 @@ Soaking Surface allows items placed inside fluid blocks to be processed over a p
 
 ### Construction
 
-Right click a fluid block
+Place a valid item on a surface inside a valid fluid block to create the Soaking Surface.
+
+### Usage
+
+Material placed on a Soaking surface are automatically processed over a period of time.
+
+Right click with empty hand while sneaking to retrieve the material, whether it is finished or not. Partially processed material is retrieved in its original state and any progress made is lost.
+
+### Recipes
+
+| Input | Output | Fluid |
+|---|---|---|
+| Hide | Soaked Hide | Fresh water |
+| Prepared Hide | Leather | Tannin |
+
+### Notes
+
+* Soaking surface recipes are listed in NEI if installed
