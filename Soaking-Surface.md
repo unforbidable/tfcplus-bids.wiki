@@ -4,7 +4,7 @@ Soaking Surface allows items placed inside fluid blocks to be processed over a p
 
 ### Construction
 
-Place a valid item on a surface inside a valid fluid block to create the Soaking Surface.
+Place a valid item on a surface inside a valid fluid block to create the Soaking Surface. Up to 4 items can be placed on single Soaking surface.
 
 ### Usage
 
