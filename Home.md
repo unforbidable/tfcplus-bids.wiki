@@ -89,6 +89,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Hemp](Hemp)
 * [Twine](Twine)
 * [Smoke](Smoke)
+* [Soaking Surface](Soaking-Surface)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
