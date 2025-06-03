@@ -23,4 +23,5 @@ Right click with empty hand while sneaking to retrieve the material, whether it 
 
 ### Notes
 
-* Soaking surface recipes are listed in NEI if installed
+* Soaking surface recipes are listed in NEI if installed.
+* Soaking surface is a primitive alternative to soaking material in a vessel or barrel however the process takes more time.
