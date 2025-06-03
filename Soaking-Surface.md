@@ -8,9 +8,9 @@ Place a valid item on a surface inside a valid fluid block to create the Soaking
 
 ### Usage
 
-Material placed on a Soaking surface are automatically processed over a period of time.
+Material placed on a Soaking surface is automatically processed over a period of time as long as the fluid remains valid. If valid liquid is removed or replaced, the soaking surface is destroyed, and any placed material is dropped in the world as items.
 
-Right click with empty hand while sneaking to retrieve the material, whether it is finished or not. Partially processed material is retrieved in its original state and any progress made is lost.
+Right click with empty hand while sneaking to retrieve the material, whether the processing is finished or not. Partially processed material is retrieved in its original state and any progress made is lost.
 
 ### Recipes
 
