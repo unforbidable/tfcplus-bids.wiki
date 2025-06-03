@@ -16,8 +16,10 @@ Right click with empty hand while sneaking to retrieve the material, whether it 
 
 | Input | Output | Fluid |
 |---|---|---|
-| Hide | Soaked Hide | Fresh water |
+| Hide | Soaked hide | Fresh water |
 | Prepared Hide | Leather | Tannin |
+| Flax | Flax fiber | Fresh water |
+| Jute | Jute fiber | Fresh water |
 
 ### Notes
 
