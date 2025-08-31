@@ -14,7 +14,7 @@ An eligible animal brought underneath the Horse Mill gets automatically attached
 
 By default a powered Horse Mill rotates in right-handed direction. The direction can be changed by right clicking the Horse Mill using a hammer if needed.
 
-### Power genration
+### Power generation
 
 The following table lists animals which are eligible to pull a Horse Mill, as well as how much power they generate.
 
@@ -27,11 +27,15 @@ The following table lists animals which are eligible to pull a Horse Mill, as we
 | Mule | 1.2 |
 | Zebra | 0.2 |
 
-Animals need to be adults and need to have familiarity at least 25%.
+The power listed above applies to animals which have familiarity 100%. If an animal has lower familiarity than 100% the power is reduced to up to 25% of the base value. The power is also adjusted using the genetic disposition of each individual animal.
 
-The power listed applies to animals which have familiarity 100%. If an animal has lower familiarity than 100% the power is reduced to up to 25% of the base value.
-
-The power is also adjusted using the genetic disposition of each individual animal.
+To be eligible, animals also need to conform to the following:
+* Adult
+* Familiarity 25% or higher
+* Tamed
+* Not leashed
+* Not wearing a saddle
+* Not ridden by a player
 
 ### Notes
 
@@ -41,4 +45,4 @@ The power is also adjusted using the genetic disposition of each individual anim
 
 ### Known Issues
 
-* Attached animal may decided to sleep during the night and a storm, however this has no effect on power generation.
+* Animal movement speed is not very well synced with the rotation speed of the horse mill.
