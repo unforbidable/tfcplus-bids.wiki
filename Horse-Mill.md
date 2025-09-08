@@ -10,7 +10,17 @@ Crafting a Horse Mill requires 4 plank blocks, 4 ropes and 1 iron plate.
 
 Place a Horse Mill between two vertical Axles. Two blocks of air underneath are needed for valid placement.
 
-An eligible animal brought underneath the Horse Mill gets automatically attached and  will turn the Horse Mill as long as they have been fed. Powered Horse Mill always rotates at a constant speed, which is 1/16 of that of a waterwheel. The power provided by the Horse Mill is variable and it depends on the kind of attached animal.
+An eligible animal brought underneath the Horse Mill gets automatically attached and will turn the Horse Mill as long as they have been fed. Hungry animals will attach to the Horse Mill but will not pull until they are fed.
+
+To be eligible, animals also need to conform to the following:
+* Adult
+* Familiarity 25% or higher
+* Tamed
+* Not leashed
+* Not wearing a saddle
+* Not ridden by a player
+
+Powered Horse Mill always rotates at a constant speed, which is 1/16 of that of a waterwheel. The power provided by the Horse Mill is variable and it depends on the kind of attached animal.
 
 By default a powered Horse Mill rotates in right-handed direction. The direction can be changed by right clicking the Horse Mill using a hammer if needed.
 
@@ -28,15 +38,6 @@ The following table lists animals which are eligible to pull a Horse Mill, as we
 | Zebra | 0.2 |
 
 The power listed above applies to animals which have familiarity 100%. If an animal has lower familiarity than 100% the power is reduced to up to 25% of the base value. The power is also adjusted using the genetic disposition of each individual animal.
-
-To be eligible, animals also need to conform to the following:
-* Adult
-* Familiarity 25% or higher
-* Tamed
-* Fed
-* Not leashed
-* Not wearing a saddle
-* Not ridden by a player
 
 ### Notes
 
