@@ -33,6 +33,7 @@ To be eligible, animals also need to conform to the following:
 * Adult
 * Familiarity 25% or higher
 * Tamed
+* Fed
 * Not leashed
 * Not wearing a saddle
 * Not ridden by a player
