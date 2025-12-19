@@ -16,8 +16,6 @@ Right click with empty hand while sneaking to retrieve the material, whether the
 
 | Input | Output | Fluid |
 |---|---|---|
-| Hide | Soaked hide | Fresh water |
-| Prepared Hide | Leather | Tannin |
 | Flax | Flax fiber | Fresh water |
 | Jute | Jute fiber | Fresh water |
 
@@ -25,3 +23,4 @@ Right click with empty hand while sneaking to retrieve the material, whether the
 
 * Soaking surface recipes are listed in NEI if installed.
 * Soaking surface is a primitive alternative to soaking material in a vessel or barrel however the process takes more time.
+* Along with the [Stone Whorl Spindle](Stone-Whorl#Spindle), Soaking Surface enables pre-pottery textiles.
