@@ -90,6 +90,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Twine](Twine)
 * [Smoke](Smoke)
 * [Soaking Surface](Soaking-Surface)
+* [Stone Whorl](Stone-Whorl)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
