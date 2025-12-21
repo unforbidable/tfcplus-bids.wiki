@@ -24,8 +24,8 @@ The following fibers can be spun.
 
 | Fiber | Yarn |
 |---|---|
-| Flax Fiber | Linen string |
-| Cotton Bool | Cotton yarn |
+| Flax fiber | Linen string |
+| Cotton bool | Cotton yarn |
 | Wool | Wool yarn |
 
 ### Notes
