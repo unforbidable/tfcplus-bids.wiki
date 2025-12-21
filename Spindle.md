@@ -34,4 +34,5 @@ The following fibers can be spun.
 
 ### Notes
 
+* Spindle handcraft recipes are listed in NEI if installed
 * Spinning yarn on a spindle is recipe based, allowing other mods to add more fibers to be spun.
