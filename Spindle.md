@@ -22,11 +22,13 @@ Right click and hold the spindle to spin the fiber that has been attached. This 
 
 When the spinning process is complete, right click the spindle while sneaking to retrieve the spun yarn.
 
+By default, the process of spinning takes about 5 real time seconds. Feel free to change the value of `crafting.spinningDurationMultiplier` to adjust the duration of the process.
+
 ### TFC Compatibility
 
 Unlike TFC Spindle, this spindle cannot be used to process fibers using the crafting grid. By default, TFC Spindle is still available.
 
-Set the value of `removeOriginalSpindleFiberRecipes` in the configuration to `true` to disable TFC Spindle fiber processing recipes in the crafting grid.
+Set the value of `crafting.removeOriginalSpindleFiberRecipes` in the configuration to `true` to disable TFC Spindle fiber processing recipes in the crafting grid.
 
 ### Fibers
 
