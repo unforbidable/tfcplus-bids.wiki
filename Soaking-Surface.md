@@ -23,4 +23,4 @@ Right click with empty hand while sneaking to retrieve the material, whether the
 
 * Soaking surface recipes are listed in NEI if installed.
 * Soaking surface is a primitive alternative to soaking material in a vessel or barrel however the process takes more time.
-* Along with the [Stone Whorl Spindle](Stone-Whorl#Spindle), Soaking Surface enables pre-pottery textiles.
+* Along with the [Stone Whorl Spindle](Spindle), Soaking Surface enables some pre-pottery textiles.
