@@ -1,6 +1,6 @@
 ### Description
 
-Spindle is a tool for spinning various fibers into yarn.
+Spindle is a tool that is used for spinning various fibers into yarn.
 
 ### Recipe
 
@@ -17,6 +17,16 @@ Right click a spindle to attached a suitable fiber present on your hotbar. If mu
 Right click and hold the spindle to spin fiber that is currently attached. This process may take several seconds. Progress is indicated by the damage bar filling up as well as more yarn appearing spun on the spindle.
 
 When the spinning process is complete, right click a spindle while sneaking to retrieve the spun yarn.
+
+### Fibers
+
+The following fibers can be spun.
+
+| Fiber | Yarn |
+|---|---|
+| Flax Fiber | Linen string |
+| Cotton Bool | Cotton yarn |
+| Wool | Wool yarn |
 
 ### Notes
 
