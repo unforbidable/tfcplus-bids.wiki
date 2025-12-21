@@ -22,6 +22,12 @@ Right click and hold the spindle to spin the fiber that has been attached. This 
 
 When the spinning process is complete, right click the spindle while sneaking to retrieve the spun yarn.
 
+### TFC Compatibility
+
+Unlike TFC Spindle, this spindle cannot be used to process fibers using the crafting grid. By default, TFC Spindle is still available.
+
+Set the value of `removeOriginalSpindleFiberRecipes` in the configuration to `true` to disable TFC Spindle fiber processing recipes in the crafting grid.
+
 ### Fibers
 
 The following fibers can be spun.
