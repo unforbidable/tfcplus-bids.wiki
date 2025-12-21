@@ -40,5 +40,6 @@ The following fibers can be spun.
 
 ### Notes
 
-* Spindle handcraft recipes are listed in NEI if installed
-* Spinning yarn on a spindle is recipe based, allowing other mods to add more fibers to be spun.
+* In contrast to TFC spindle, this spindle attempts to simulate the spinning of yarn as a time consuming and laborious activity.
+* A spinning wheel device will be added as faster and more convenient means to spin yarn.
+* Spinning recipes are listed in NEI if installed.
