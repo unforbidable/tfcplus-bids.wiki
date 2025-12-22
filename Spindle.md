@@ -18,7 +18,7 @@ Combine a whorl and a stick in the crafting grid to craft a spindle.
 
 Right click while holding a spindle to attach and start spinning a suitable fiber that is present on your hotbar. If multiple fibers are present on your hotbar, the most left one will be used. Fiber is consumed once successfully attached to the spindle.
 
-Right click and hold the spindle to spin the fiber that has been attached. This process may take several seconds. The progress is indicated with the damage bar filling up as well as spun yarn being visually added on the spindle item.
+Right click and hold the spindle to spin the fiber that has been attached. The progress is indicated with the damage bar filling up as well as spun yarn being visually added on the spindle item.
 
 When the spinning process is complete, right click the spindle while sneaking to retrieve the spun yarn.
 
@@ -26,7 +26,7 @@ By default, the process of spinning takes about 5 real time seconds. Feel free t
 
 ### TFC Compatibility
 
-Unlike TFC Spindle, this spindle cannot be used to process fibers using the crafting grid. By default, TFC Spindle is still available.
+Unlike TFC Spindle, this spindle cannot be used to process fibers in the crafting grid. By default, TFC Spindle is still available to so just that.
 
 Set the value of `crafting.removeOriginalSpindleFiberRecipes` in the configuration to `true` to disable TFC Spindle fiber processing recipes in the crafting grid.
 
@@ -42,6 +42,6 @@ The following fibers can be spun.
 
 ### Notes
 
-* In contrast to TFC spindle, this spindle attempts to simulate the spinning of yarn as a time consuming and laborious activity.
+* In contrast to the TFC spindle, this spindle attempts to simulate the spinning of yarn as a time consuming and laborious activity.
 * A spinning wheel device will be added as faster and more convenient means to spin yarn.
 * Spinning recipes are listed in NEI if installed.
