@@ -6,9 +6,9 @@ Spindle is a tool that is used for spinning various fibers into yarn.
 
 First make a whorl. 
 
-A stone whorl can be created by drilling a rock.
+A stone whorl can be created by drilling a rock using a drill head.
 
-<img width="180" height="114" alt="image" src="https://github.com/user-attachments/assets/49009d4c-0f1e-4e4b-a967-60d009967e8e" />
+<img width="182" height="114" alt="image" src="https://github.com/user-attachments/assets/2114e256-7f4e-45a5-a3f3-d52a41fbdd43" />
 
 Combine a whorl and a stick in the crafting grid to craft a spindle.
 
