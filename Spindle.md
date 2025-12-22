@@ -26,9 +26,9 @@ By default, the process of spinning takes about 5 real time seconds. Feel free t
 
 ### TFC Compatibility
 
-Unlike TFC Spindle, this spindle cannot be used to process fibers in the crafting grid. By default, TFC Spindle is still available to so just that.
+Unlike TFC Spindle, this spindle cannot be used to process fibers in the crafting grid. By default, TFC Spindle is still available to do just that.
 
-Set the value of `crafting.removeOriginalSpindleFiberRecipes` in the configuration to `true` to disable TFC Spindle fiber processing recipes in the crafting grid.
+Set the value of `crafting.removeOriginalSpindleSpinningRecipes` in the configuration to `true` to disable TFC Spindle fiber processing recipes in the crafting grid.
 
 ### Fibers
 
