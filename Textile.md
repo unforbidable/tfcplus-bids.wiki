@@ -1,6 +1,6 @@
 ### Description
 
-Textile includes many materials involving the extraction and the processing fibers into cordage, twine, ropes, burlap and cloth.
+Textile includes many materials involving the extraction and the processing fibers into cordage, twine, strings, ropes, burlap and cloth.
 
 ### Overview
 
