@@ -92,6 +92,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Soaking Surface](Soaking-Surface)
 * [Spindle](Spindle)
 * [Textile](Textile)
+* [Primitive Rope Maker](Primitive-Rope-Maker)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
