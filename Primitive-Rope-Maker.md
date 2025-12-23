@@ -10,7 +10,7 @@ Craft primitive rope maker.
 
 ### Usage
 
-Right click while holding the rope maker to attach and start braiding a suitable cordage, twine or string that is present in adjacent slot to the right of the rope maker. Material is consumed once successfully attached to the rope maker.
+Right click while holding the rope maker to attach and start twisting a suitable cordage, twine or string that is present in adjacent slot to the right of the rope maker. Material is consumed once successfully attached to the rope maker.
 
 Right click and hold the rope maker to twist rope from the attached material. The progress is indicated with the damage bar filling up as well as twisted rope being visually added on the item.
 
