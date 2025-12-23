@@ -28,3 +28,5 @@ The following materials can be twisted into rope.
 | Bark cordage | 6 | 6 |
 
 ### Notes
+
+* Primitive rope maker is not intended to replace the planned TFC+ rope maker, and will be in all likelihood removed once TFC+ rope maker is added.
