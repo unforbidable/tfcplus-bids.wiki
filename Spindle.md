@@ -16,7 +16,7 @@ Combine a whorl and a stick in the crafting grid to craft a spindle.
 
 ### Usage
 
-Right click while holding a spindle to attach and start spinning a suitable fiber that is present on your hotbar. If multiple fibers are present on your hotbar, the most left one will be used. Fiber is consumed once successfully attached to the spindle.
+Right click while holding a spindle to attach and start spinning a suitable fiber that is present in adjacent slot to the right of the spindle. Fiber is consumed once successfully attached to the spindle.
 
 Right click and hold the spindle to spin the fiber that has been attached. The progress is indicated with the damage bar filling up as well as spun yarn being visually added on the spindle item.
 
