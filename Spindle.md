@@ -22,7 +22,7 @@ Right click and hold the spindle to spin the fiber that has been attached. The p
 
 When the spinning process is complete, right click the spindle while sneaking to retrieve the spun yarn.
 
-By default, the process of spinning takes about 5 real time seconds. Feel free to change the value of `crafting.spinningDurationMultiplier` in the configuration to adjust the duration according to your needs.
+By default, the process of spinning takes about 6 real time seconds. Feel free to change the value of `crafting.spinningDurationMultiplier` in the configuration to adjust the duration according to your needs.
 
 ### TFC Compatibility
 
