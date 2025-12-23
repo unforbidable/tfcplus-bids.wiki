@@ -91,6 +91,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Smoke](Smoke)
 * [Soaking Surface](Soaking-Surface)
 * [Spindle](Spindle)
+* [Textile](Textile)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
