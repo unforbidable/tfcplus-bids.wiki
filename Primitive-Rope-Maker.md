@@ -25,7 +25,7 @@ The following materials can be twisted into rope.
 | Material | Amount required | Total fiber required |
 |---|---|---|
 | Linen string | 16 | 4 | 
-| Bark cordage | 6 | 6 |
+| Bark cordage | 12 | 6 |
 
 ### Notes
 
