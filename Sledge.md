@@ -25,7 +25,11 @@ Right-click or break the block to retrieve the sledge.
 
 Sledge can be dragged in similar fashion as leading animals using a leash.
 
-Dragging difficulty depends on the load, terrain and weather conditions. Dragging an empty sledge has virtually no impact on the player.
+Right click a Sledge to start or stop pulling it. Right click wile sneaking to access the inventory.
+
+A player dragging a sledge slowly looses nutrition. The rate of nutrition loss as well as the speed of the player is affected by the difficulty of dragging.
+
+Dragging difficulty depends on the load, terrain and weather conditions. Dragging an empty sledge has virtually no impact on the player. Snow greatly reduces the difficulty.
 
 ### Inventory
 
@@ -33,10 +37,10 @@ The sledge is divided into 2 sections - front and back.
 
 Initially, a section can store up to 8 items of almost any kind, weight and size, although the stack size is limited.
 
-Alternatively, a container can be placed on the section to change the 
-* Large Vessel - section can be used to transport a liquid
+Alternatively, one of the following containers can be placed into the first slot, changing the storage usage. 
 * Basket - up to 9 items of size Small or less.
 * [Wicker Basket](Wicker-Basket) - up to 12 items of size Medium or less.
+* Large Vessel - section can be used to transport a liquid.
 
 ### Notes
 
