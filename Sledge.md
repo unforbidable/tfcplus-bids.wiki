@@ -23,6 +23,7 @@ Right-click or break the block to retrieve the sledge.
 
 ### Usage
 
+Dragging difficulty depends on the load, terrain and weather conditions. Dragging an empty sledge has virtually no impact on the player.
 
 ### Inventory
 
