@@ -23,13 +23,15 @@ Right-click or break the block to retrieve the sledge.
 
 ### Usage
 
+Sledge can be dragged in similar fashion as leading animals using a leash.
+
 Dragging difficulty depends on the load, terrain and weather conditions. Dragging an empty sledge has virtually no impact on the player.
 
 ### Inventory
 
 The sledge is divided into 2 sections - front and back.
 
-Initially, a section can store up to 8 items of almost any kind, wight and size, although the stack size is limited.
+Initially, a section can store up to 8 items of almost any kind, weight and size, although the stack size is limited.
 
 Alternatively, a container can be placed on the section to change the 
 * Large Vessel - section can be used to transport a liquid
