@@ -27,11 +27,14 @@ Dragging difficulty depends on the load, terrain and weather conditions. Draggin
 
 ### Inventory
 
-The sledge is divided into 2 sections - front and back. Each section has a separate inventory that can be used as follows:
+The sledge is divided into 2 sections - front and back.
 
-* Up to 16 items
-* Large vessel - section is used to transport a liquid
-* Anvil
+Initially, a section can store up to 8 items of almost any kind, wight and size, although the stack size is limited.
+
+Alternatively, a container can be placed on the section to change the 
+* Large Vessel - section can be used to transport a liquid
+* Basket - up to 9 items of size Small or less.
+* [Wicker Basket](Wicker-Basket) - up to 12 items of size Medium or less.
 
 ### Notes
 
