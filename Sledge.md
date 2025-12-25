@@ -4,7 +4,7 @@ Sledge is an entity that can be used to transfer items.
 
 ### Construction
 
-Create sledge runners using two planks and an axe. Rough planks can be used as well.
+Create sledge runners using two planks and an axe. [Rough Planks](Stone-Saw#Rough-Planks) can be used as well.
 
 Then place runners on the ground to begin the construction. The following materials will be needed.
 
