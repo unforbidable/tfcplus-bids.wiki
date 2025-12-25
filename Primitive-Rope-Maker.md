@@ -4,7 +4,7 @@ Primitive Rope Maker is a handwork tool used for crafting ropes.
 
 ### Recipe
 
-Craft primitive rope maker.
+Craft a primitive rope maker using two sticks, a binding and a knife.
 
 
 
