@@ -18,7 +18,7 @@ When the spinning process is complete, right click the spindle while sneaking to
 
 By default, the process of rope making takes about 30 real time seconds. Feel free to change the value of `crafting.ropeMakingDurationMultiplier` in the configuration to adjust the duration according to your needs.
 
-### Fibers
+### Material
 
 The following materials can be twisted into rope.
 
