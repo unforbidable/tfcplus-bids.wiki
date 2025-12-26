@@ -26,7 +26,15 @@ The following materials can be twisted into rope.
 |---|---|---|
 | Linen string | 16 | 4 | 
 | Bark cordage | 12 | 6 |
+| Sisal twine | 8 | 4 |
+| Jute twine | 12 | 6 |
+
+### TFC Compatibility
+
+By default, the current TFC+ method of making ropes by holding right mouse button when holding fibers is also available. To prevent making ropes this way set the value of `crafting.preventRopeMakingByRightClickingFibers` to `true`.
+
+By default, the crafting grid recipes for making rope from fibers is also available. To remove these recipes, set the value of `crafting.removeOriginalRopeMakingRecipes` to `true`.
 
 ### Notes
 
-* Primitive rope maker is not intended to replace the planned TFC+ rope maker, and will be in all likelihood removed once TFC+ rope maker is added.
+* Primitive rope maker is not intended to replace the planned TFC+ rope maker, and will be in all likelihood discontinued once TFC+ rope maker is added.
