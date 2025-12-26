@@ -37,4 +37,5 @@ By default, the crafting grid recipes for making rope from fibers is also availa
 
 ### Notes
 
-* Primitive rope maker is not intended to replace the planned TFC+ rope maker, and will be in all likelihood discontinued once TFC+ rope maker is added.
+* Primitive rope maker is not intended to replace the planned TFC+ rope maker and is more like a place holder that will be in all likelihood discontinued once TFC+ rope maker is added.
+* The amount of fiber needed to make ropes varies, and loosely reflects the suitability of the material for making ropes, i.e. stronger fibers require less material.
