@@ -5,14 +5,19 @@ Textile includes many materials involving the extraction and the processing fibe
 ### Overview
 
 
-### Bark fibers
+| Fiber | Binding | Cloth | Other |
+|---|---|---|---|
+|Bark|Bark Cordage|||
+|Sisal|Sisal Twine|Burlap||
+|Jute|Jute twine|Burlap||
+|Flax|Linen string|Linen cloth|Flax seed|
 
-| Action | Result | Notes |
-|---|---|---|
-| Extracting | Bark Fibers | Fresh fibers are extracted by crafting suitable bark with a knife. |
-| Drying | Coarse Bark Fibers | Fresh fibers need to be dried on a [Drying Rack](Drying-Rack). |
-| Rubbing | Smooth Bark Fibers | Dried fibers need to be rubbed together by **right-clicking**. |
-| Spinning | Bark Cordage (1x) | Use a [Spindle](Spindle) to spin smooth fiber into cordage. |
+### Bark
+
+1. Extract fibers by rafting suitable bark with a knife.
+2. Dry fibers on a [Drying Rack](Drying-Rack) to get coarse fibers.
+3. Right-click coarse fibers to rub them together and to get smooth fibers.
+
 
 Bark cordage can be used to make ropes.
 
