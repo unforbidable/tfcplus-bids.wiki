@@ -11,8 +11,8 @@ Tools -
 [Hardened Wooden Spear](Hardened-Wooden-Spear),
 [Composite Tools](Composite-Tools),
 [Spindle](Spindle),
-[Card](Card),
-[Heckle](Heckle),
+[Thorn Card](Card),
+[Bone Heckle](Heckle),
 [Primitive Rope Maker](Primitive-Rope-Maker)
 
 Equipment -
