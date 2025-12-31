@@ -78,6 +78,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Card](Card)
 * [Hackle](Hackle)
 * [Spindle](Spindle)
+* [Twine](Twine)
 * [Primitive Rope Maker](Primitive-Rope-Maker)
 
 ### Planned features
