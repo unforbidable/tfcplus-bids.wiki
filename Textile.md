@@ -4,13 +4,8 @@ Textile includes many materials involving the extraction and the processing fibe
 
 ### Overview
 
+The way TFC fibers are processed has been expanded. This includes Sisal, Jute, Flax, Cotton and Wool. The processes are outlayed bellow.
 
-| Fiber | Binding | Cloth | Other |
-|---|---|---|---|
-|Bark|Bark Cordage|||
-|Sisal|Sisal Twine|Burlap||
-|Jute|Jute twine|Burlap||
-|Flax|Linen string|Linen cloth|Flax seed|
 
 ### Bark
 
