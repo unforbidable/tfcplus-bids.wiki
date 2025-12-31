@@ -36,10 +36,14 @@ The following fibers can be spun.
 
 | Fiber | Yarn |
 |---|---|
-| Flax fiber | Linen string |
-| Cotton bool | Cotton yarn |
-| Wool boll | Wool yarn |
-| Bark fiber | Bark cordage |
+| Refined Flax Fibers | Linen String |
+| Refined Cotton Fibers | Cotton Yarn |
+| Refined Wool Fibers | Wool Yarn |
+| Refined Sisal Fibers | Sisal Twine |
+| Refined Jute Twine | Jute Twine |
+| Smooth Bark Fibers | Bark Cordage |
+
+Coarse fibers can be spun, thus skipping the last refining processing step, but it is quite a bit more difficult.
 
 ### Notes
 
