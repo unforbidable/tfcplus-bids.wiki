@@ -58,7 +58,7 @@ Valid scraping surfaces are as follows:
 
 ### Dressing Flax
 
-Before Flax Brake and Scutching Board are available, the Processing Surface can be used for breaking flax stalks and scutching.
+Before Flax Brake and Scutching Board are available, the Processing Surface can be used for breaking [Flax](Textile#Flax) stalks and scutching.
 
 Valid flax breaking tools are as follows:
 * Peeled log
