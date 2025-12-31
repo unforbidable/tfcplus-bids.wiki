@@ -16,8 +16,13 @@ Right click with empty hand while sneaking to retrieve the material, whether the
 
 | Input | Output | Fluid |
 |---|---|---|
-| Flax | Flax fiber | Fresh water |
-| Jute | Jute fiber | Fresh water |
+| Flax Stalk | Retted Flax Stalk | Fresh Water |
+| Jute Stalk | Retted Jute Stalk | Fresh Water |
+| Sisal Fiber | Rinsed Sisal Fiber | Fresh Water |
+| Wool | Rinsed Wool | Fresh Water |
+| Washed Wool | Rinsed Wool | Fresh Water |
+
+Similar Barrel recipes are also available.
 
 ### Notes
 
