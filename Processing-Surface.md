@@ -56,6 +56,24 @@ Valid scraping surfaces are as follows:
 | Medium sheepskin | Medium rawhide | 2 | Wool (3x) |
 | Large sheepskin | Large rawhide | 4 | Wool (4x) |
 
+### Dressing Flax
+
+Before Flax Brake and Scutching Board are available, the Processing Surface can be used for breaking flax stalks and scutching.
+
+Valid flax breaking tools are as follows:
+* Peeled log
+
+Valid flax scutching tools are as follows:
+* Pole
+
+Valid flax dressing surfaces are as follows:
+* Thick vertical logs
+
+| Input | Output | Effort | Extra drop |
+|---|---|---|---|
+| Dried Flax Stalks | Broken Flax Stalks | 1 | |
+| Broken Flax Stalks | Coarse Flax Fibers | 1 | |
+
 ### TFC Compatibility
 
 By default, the TFC Tanning Rack is created when a soaked hide is placed down. If you want to use Processing Surface for scrapping soaked hides, set the value of `crafting.enableProcessingSurfaceLeatherRackOverride` to `true` in the configuration.
