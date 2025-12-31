@@ -92,7 +92,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Horse Mill](Horse-Mill)
 * [Large Waterskin](Large-Waterskin)
 * [Hemp](Hemp)
-* [Twine](Twine)
 * [Smoke](Smoke)
 * [Sledge](Sledge)
 
