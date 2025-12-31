@@ -12,7 +12,7 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 |---|---|
 | Extract fibers by crafting suitable [Bark](Bark) with a knife | Bark Fibers |
 | Dry fresh fibers on a [Drying Rack](Drying-Rack) to get coarse fibers | Coarse Bark Fibers |
-| Right-click coarse fibers to rub them together and make them more plyable by hand | Smooth Bark Fibers |
+| Right-click coarse fibers to rub them together and make them more flexible | Smooth Bark Fibers |
 
 ### Sisal
 
