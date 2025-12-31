@@ -34,7 +34,7 @@ Set the value of `crafting.removeOriginalSpindleSpinningRecipes` in the configur
 
 The following fibers can be spun.
 
-| Fiber | Yarn |
+| Fibers | Output |
 |---|---|
 | Refined Flax Fibers | Linen String |
 | Refined Cotton Fibers | Cotton Yarn |
@@ -44,6 +44,17 @@ The following fibers can be spun.
 | Smooth Bark Fibers | Bark Cordage |
 
 Coarse fibers can be spun, thus skipping the last refining processing step, but it is quite a bit more difficult.
+
+Strings, yarns, twines and cords can be used as tool binding, making [Rope](Primitive-Rope-Maker), and weaving as follows:
+
+| Material | Binding | Rope | Cloth | Burlap |
+|---|---|---|---|---|
+| Linen String | Strong | Yes | Yes | No |
+| Cotton Yarn | Poor | No | Yes | No
+| Wool Yarn | Poor | No | Yes | No
+| Sisal Twine | Strong | Yes | No | Yes |
+| Jute Twine | Strong | Yes | No | Yes |
+| Bark Cordage | Strong | Yes | No | No |
 
 ### Notes
 
