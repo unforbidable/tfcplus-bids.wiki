@@ -39,7 +39,7 @@ The following fibers can be spun.
 | Refined Flax Fibers | Linen String |
 | Refined Cotton Fibers | Cotton Yarn |
 | Refined Wool Fibers | Wool Yarn |
-| Refined Sisal Fibers | Sisal Twine |
+| [Refined Sisal Fibers](Textile#Sisal) | Sisal Twine |
 | Refined Jute Twine | Jute Twine |
 | Smooth Bark Fibers | Bark Cordage |
 
