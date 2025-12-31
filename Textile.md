@@ -18,10 +18,20 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 
 | Step | Output |
 |---|---|
-| Craft Agave leave with knife to extract fibers | Sisal Fibers |
+| Craft Agave leaf with knife to extract fibers | Sisal Fibers |
 | Rinse fibers in [Fresh Water](Soaking-Surface) | Rinsed Sisal Fibers |
 | Dry rinsed fibers on a [Drying Rack](Drying-Rack) | Coarse Sisal Fibers |
 | (Optional) Use a [Card](Card) to separate and align coarse sisal fibers | Refined Sisal Fibers |
+
+### Jute
+
+| Step | Output |
+|---|---|
+| Craft Jute plant with knife to refine stalk | Jute Stalks |
+| Soak stalks in [Fresh Water](Soaking-Surface) to allow retting | Retted Jute Stalks |
+| Right-click retted stalks to peel away fibers by hand | Jute Fibers |
+| Dry peeled fibers on a [Drying Rack](Drying-Rack) | Coarse Jute Fibers |
+| (Optional) Use a [Hackle](Hackle) to split and align coarse jute fibers | Refined Jute Fibers |
 
 ### Notes
 
