@@ -8,22 +8,22 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 
 ### Bark
 
-|Step|Output|
+| Step | Output |
 |---|---|
-|Extract fibers by crafting suitable [Bark](Bark) with a knife|Bark Fibers|
-|Dry fresh fibers on a [Drying Rack](Drying-Rack) to get coarse fibers|Coarse Bark Fibers|
-|Right-click coarse fibers to rub them together and make them more plyable by hand|Smooth Bark Fibers|
+| Extract fibers by crafting suitable [Bark](Bark) with a knife | Bark Fibers |
+| Dry fresh fibers on a [Drying Rack](Drying-Rack) to get coarse fibers | Coarse Bark Fibers |
+| Right-click coarse fibers to rub them together and make them more plyable by hand | Smooth Bark Fibers |
 
 ### Sisal
 
-|Step|Output|
+| Step | Output |
 |---|---|
-|Craft Agave leave with knife to extract fibers|Sisal Fibers|
-|Rinse fibers in Fresh water|Rinsed Sisal Fibers|
-|Dry rinsed fibers on a [Drying Rack](Drying-Rack)|Coarse Sisal Fibers|
-|Card coarse sisal fibers to separate and align them|Refined Sisal Fibers|
+| Craft Agave leave with knife to extract fibers | Sisal Fibers |
+| Rinse fibers in Fresh water | Rinsed Sisal Fibers |
+| Dry rinsed fibers on a [Drying Rack](Drying-Rack) | Coarse Sisal Fibers |
+| Use a [Card](Card) to separate and align coarse sisal fibers | Refined Sisal Fibers |
 
 ### Notes
 
-* Coarse and refined fibers can be spun using a [Spindle](Spindle) to spin into strings, yarn, twine or cordage.
+* Coarse and refined or smooth fibers can be spun using a [Spindle](Spindle) to spin into strings, yarn, twine or cordage.
 
