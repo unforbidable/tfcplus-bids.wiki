@@ -16,9 +16,9 @@ The bark of some types of trees contains tannin which can be extracted much like
 
 ![BarkTannin](https://user-images.githubusercontent.com/14938119/184515213-6c8b744b-1263-4fa7-91e8-518c30f68f6d.png)
 
-### Bark Fibers
+### Fibers
 
-The inner bark of some trees is made of fibrous material that can be extracted as [Bark Fiber](Textile#Bark) and processed into cordage.
+The inner bark of some trees is made of fibrous material that can be extracted as [Bark Fiber](Textile#Bark) and processed into cordage and rope.
 
 ### Future Enhancements
 
