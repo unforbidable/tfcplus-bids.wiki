@@ -6,6 +6,8 @@ Card is a handwork tool that can be used as a final refining step in the process
 
 Craft a Thorn Card by using Thorns, resin, peeled seasoned log and a knife.
 
+### Thorns
+
 Thorns can be harvested by right-clicking shrubs or undergrowth with a knife, along with Resin.
 
 ### Usage
