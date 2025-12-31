@@ -53,7 +53,8 @@ Devices -
 [Straw Nest](Straw-Nest),
 [More Kilns](Kiln),
 [Processing Surface](Processing-Surface),
-[Decorative Surface](Decorative-Surface)
+[Decorative Surface](Decorative-Surface),
+[Soaking Surface](Soaking-Surface)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
