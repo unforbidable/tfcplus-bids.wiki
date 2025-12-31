@@ -40,9 +40,27 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 | Craft Flax plant with knife to refine stalk | Flax Stalks |
 | Soak stalks in [Fresh Water](Soaking-Surface) to allow retting | Retted Flax Stalks |
 | Dry retted stalks on a [Drying Rack](Drying-Rack) | Dried Flax Stalks |
-| Break stalks by hand or on a [Surface](Processing-Surface) using a log | Broken Flax Stalks |
-| Scutch stalks by hand or on a [Surface](Processing-Surface) using a pole | Coarse Flax Fibers |
-| (Optional) Use a [Hackle](Hackle) to split and align coarse fibers | Refined Jute Fibers |
+| Right-click stalks to break them by hand or on a [Surface](Processing-Surface) using a log | Broken Flax Stalks |
+| Right-click stalks to scutch them by hand or on a [Surface](Processing-Surface) using a pole | Coarse Flax Fibers |
+| (Optional) Use a [Hackle](Hackle) to split and align coarse fibers | Refined Flax Fibers |
+
+### Cotton
+
+| Step | Output |
+|---|---|
+| Craft Cotton Boll with knife to remove seeds and pods | Refined Cotton Boll |
+| Right-click to open up fibers inside refined cotton boll by hand | Coarse Cotton Fibers |
+| (Optional) Use a [Card](Card) to separate and align coarse fibers | Refined Cotton Fibers |
+
+### Wool
+
+| Step | Output |
+|---|---|
+| _Coming soon!_ Soak wool in boiling Soapy Water in a [Cooking Pot](Cooking-Pot) to wash it | Washed Wool |
+| Soak wool in [Fresh Water](Soaking-Surface) to rinse it | Rinsed Wool |
+| Dry rinsed wool on a [Drying Rack](Drying-Rack) | Dried Wool |
+| Right-click to open up fibers inside wool locks | Coarse Wool Fibers |
+| (Optional) Use a [Card](Card) to separate and align coarse fibers | Refined Wool Fibers |
 
 ### Notes
 
