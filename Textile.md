@@ -19,7 +19,7 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 | Step | Output |
 |---|---|
 | Craft Agave leave with knife to extract fibers | Sisal Fibers |
-| Rinse fibers in Fresh water | Rinsed Sisal Fibers |
+| Rinse fibers in [Fresh water](Soaking-Surface) | Rinsed Sisal Fibers |
 | Dry rinsed fibers on a [Drying Rack](Drying-Rack) | Coarse Sisal Fibers |
 | Use a [Card](Card) to separate and align coarse sisal fibers | Refined Sisal Fibers |
 
