@@ -1,6 +1,6 @@
 ### Description
 
-Textile includes many materials involving the extraction and the processing fibers into cordage, twine, strings, ropes, burlap and cloth.
+Textile includes many materials involving the extraction and the processing fibers into cords, [Twine](Twine), strings, [Ropes](Primitive-Rope-Maker), burlap and cloth.
 
 ### Overview
 
@@ -64,5 +64,5 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 
 ### Notes
 
-* Coarse and refined or smooth fibers can be spun using a [Spindle](Spindle) into strings, yarn, twine or cordage.
+* Coarse and refined or smooth fibers can be spun using a [Spindle](Spindle) into strings, yarn, [Twine](Twine) or cords.
 
