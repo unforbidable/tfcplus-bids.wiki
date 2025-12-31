@@ -73,6 +73,12 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Composite Tools](Composite-Tools)
 * [Processing Surface](Processing-Surface)
 * [Decorative Surface](Decorative-Surface)
+* [Soaking Surface](Soaking-Surface)
+* [Textile](Textile)
+* [Card](Card)
+* [Hackle](Hackle)
+* [Spindle](Spindle)
+* [Primitive Rope Maker](Primitive-Rope-Maker)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -88,12 +94,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Hemp](Hemp)
 * [Twine](Twine)
 * [Smoke](Smoke)
-* [Soaking Surface](Soaking-Surface)
-* [Spindle](Spindle)
-* [Textile](Textile)
-* [Primitive Rope Maker](Primitive-Rope-Maker)
-* [Hackle](Hackle)
-* [Card](Card)
 * [Sledge](Sledge)
 
 ### Discontinued features
