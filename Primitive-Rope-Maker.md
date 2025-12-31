@@ -20,6 +20,8 @@ By default, the process of rope making takes about 30 real time seconds. Feel fr
 
 ### Material
 
+[Textile](Textile) materials need to be adequately processed and then spun with a [Spindle](Spindle) first.
+
 The following materials can be twisted into rope.
 
 | Material | Amount required | Total fiber required |
