@@ -95,6 +95,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Hemp](Hemp)
 * [Smoke](Smoke)
 * [Sledge](Sledge)
+* [Woodworking](Woodworking)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
