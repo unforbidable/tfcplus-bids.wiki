@@ -6,7 +6,6 @@ Textile includes many materials involving the extraction and the processing fibe
 
 The way TFC fibers are processed has been expanded. This includes Sisal, Jute, Flax, Cotton and Wool. The processes are outlayed bellow.
 
-
 ### Bark
 
 1. Extract fibers by rafting suitable bark with a knife.
@@ -16,3 +15,9 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 
 Bark cordage can be used to make ropes.
 
+### Sisal
+
+|Step|Output|
+|---|---|
+|Craft Agave leave with knife to extract fibers|Sisal fibers|
+|Rinse fibers in Fresh water|Rinsed Sisal Fibers|
