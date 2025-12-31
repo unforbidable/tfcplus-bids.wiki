@@ -16,11 +16,11 @@ Right click with empty hand while sneaking to retrieve the material, whether the
 
 | Input | Output | Fluid |
 |---|---|---|
-| Flax Stalk | Retted Flax Stalk | Fresh Water |
-| Jute Stalk | Retted Jute Stalk | Fresh Water |
-| Sisal Fiber | Rinsed Sisal Fiber | Fresh Water |
-| Wool | Rinsed Wool | Fresh Water |
-| Washed Wool | Rinsed Wool | Fresh Water |
+| [Flax Stalk](Textile#Flax) | Retted Flax Stalk | Fresh Water |
+| [Jute Stalk](Textile#Jute) | Retted Jute Stalk | Fresh Water |
+| [Sisal Fiber[(Textile#Sisal) | Rinsed Sisal Fiber | Fresh Water |
+| [Wool](Textile#Wool) | Rinsed Wool | Fresh Water |
+| [Washed Wool](Textile#Wool) | Rinsed Wool | Fresh Water |
 
 Similar Barrel recipes are also available.
 
