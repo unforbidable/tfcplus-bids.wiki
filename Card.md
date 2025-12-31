@@ -1,6 +1,6 @@
 ### Description
 
-Card is a handwork tool that can be used as a final step in fiber processing to refine certain fibers by separating and aligning them, rendering them easier to spin.
+Card is a handwork tool that can be used as a final refining step in the processing of certain fibers by separating them and aligning them, making them easier to spin.
 
 ### Recipe
 
@@ -10,9 +10,9 @@ Thorns can be harvested by right-clicking shrub with a knife.
 
 ### Usage
 
-Right click while holding a Card to attach and start varding coarse fibers that are present in adjacent slot to the right of the Card. Fibers are consumed once successfully attached to the Card.
+Right click while holding a Card to attach and start carding coarse fibers that are present in adjacent slot to the right of the Card. Fibers are consumed once successfully attached to the Card.
 
-Right click and hold the Card to refine the fibers that have been attached. The progress is indicated with the damage bar filling up as well as the attached fibers being visually changed on the item.
+Right click and hold the Card to refine the fibers that have been attached. The progress is indicated with the damage-like bar filling up as well as the attached fibers being visually changed on the item.
 
 When the carding process is complete, right click the Card while sneaking to retrieve the refined fibers.
 
