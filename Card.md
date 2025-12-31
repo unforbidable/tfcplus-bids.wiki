@@ -1,6 +1,6 @@
 ### Description
 
-Card is a handwork tool that can be used as a final refining step in the processing of certain fibers by separating them and aligning them, making them easier to spin.
+Card is a handwork tool that can be used as a final refining step in the processing of [Sisal](Textile#Sisal), [Cotton](Textile#Cotton) and [Wool](Textile#Wool) fibers by separating them and aligning them, making them easier to spin.
 
 ### Recipe
 
