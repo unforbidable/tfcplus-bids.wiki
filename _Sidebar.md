@@ -82,7 +82,6 @@ Materials -
 [Small Bundle of Sticks](Stick-Bundle),
 [Tied Bundle of Sticks](Stick-Bundle),
 [Bark](Bark),
-[Bark Fiber and Cordage](Bark-Fiber),
 [Birch Bark Sheet](Birch-Bark-Sheet),
 [Firewood](Firewood),
 [Kindling](Kindling),
