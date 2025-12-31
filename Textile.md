@@ -12,7 +12,7 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 |---|---|
 | Extract fibers by crafting suitable [Bark](Bark) with a knife | Bark Fibers |
 | Dry fresh fibers on a [Drying Rack](Drying-Rack) to get coarse fibers | Coarse Bark Fibers |
-| Right-click coarse fibers to rub them together and make them more flexible | Smooth Bark Fibers |
+| (Optional) Right-click coarse fibers to rub them together and make them more flexible | Smooth Bark Fibers |
 
 ### Sisal
 
@@ -21,7 +21,7 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 | Craft Agave leave with knife to extract fibers | Sisal Fibers |
 | Rinse fibers in [Fresh Water](Soaking-Surface) | Rinsed Sisal Fibers |
 | Dry rinsed fibers on a [Drying Rack](Drying-Rack) | Coarse Sisal Fibers |
-| Use a [Card](Card) to separate and align coarse sisal fibers | Refined Sisal Fibers |
+| (Optional) Use a [Card](Card) to separate and align coarse sisal fibers | Refined Sisal Fibers |
 
 ### Notes
 
