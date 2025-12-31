@@ -36,7 +36,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
 * [Drying Rack](Drying-Rack)
 * [Bark](Bark)
-* [Bark Fiber](Bark-Fiber)
 * [Firewood](Firewood)
 * [Chopping Block](Chopping-Block)
 * [Birch Bark Sheet](Birch-Bark-Sheet)
@@ -100,3 +99,4 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
 * [~~Porridge~~](Porridge)
+* [~~Bark Fiber~~](Bark-Fiber)
