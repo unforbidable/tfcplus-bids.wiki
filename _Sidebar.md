@@ -9,7 +9,11 @@ Tools -
 [Pail](Pail),
 [Hand Axe](Hand-Axe),
 [Hardened Wooden Spear](Hardened-Wooden-Spear),
-[Composite Tools](Composite-Tools)
+[Composite Tools](Composite-Tools),
+[Spindle](Spindle),
+[Card](Card),
+[Heckle](Heckle),
+[Primitive Rope Maker](Primitive-Rope-Maker)
 
 Equipment -
 [Birch Bark Bag](Birch-Bark-Sheet),
@@ -86,7 +90,10 @@ Materials -
 [Steaming Mesh](Steaming-Mesh),
 [Fish Oil](Fish-Oil),
 [Goat Milk](More-Milk),
-[Tiny Rawhide](More-Hides)
+[Tiny Rawhide](More-Hides),
+[Thorns](Card#Thorns),
+[Textile](Textile),
+[Twine](Twine)
 
 World Gen -
 [Aquifer](Aquifer),
