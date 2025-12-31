@@ -1,6 +1,6 @@
 ### Description
 
-Hackle is a handwork tool that can be used as a final refining step in the processing of certain fibers by splitting and aligning them, and removing short fibers (tow), making them easier to spin.
+Hackle is a handwork tool that can be used as a final refining step in the processing of [Jute](Textile#Jute) and [Flax](Textile#Flax) fibers by splitting and aligning them, and removing short fibers (tow), making them easier to spin.
 
 ### Recipe
 
