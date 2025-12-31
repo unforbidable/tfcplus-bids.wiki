@@ -28,8 +28,8 @@ The following materials can be twisted into rope.
 |---|---|---|
 | Linen string | 16 | 4 | 
 | Bark cordage | 12 | 6 |
-| Sisal twine | 8 | 4 |
-| Jute twine | 12 | 6 |
+| [Sisal twine](Twine) | 8 | 4 |
+| [Jute twine](Twine) | 12 | 6 |
 
 ### TFC Compatibility
 
