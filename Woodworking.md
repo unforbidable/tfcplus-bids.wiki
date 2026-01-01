@@ -23,7 +23,7 @@ Depending on the tools available on the player's tool bar, different actions are
 * Saw - partially cut (narrow) material along or across the grain from an edge
 * Chisel - cut out small square from an edge or where the material has been cut with a saw
 
-When an action is performed, the corresponding tool is damaged.
+When an action is performed, the corresponding tool is damaged. Actions covering a larger area usually damage tools more.
 
 Stone tools typically perform more crude actions and for fine Woodworking metal tools are required.
 
