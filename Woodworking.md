@@ -59,7 +59,7 @@ Work area is typically 16 units wide and 32 units high.
 * Take a log
 * Cut off sides all along by 3/8 each (saw, axe or knife)
 
-Board is a wider and more crude plank, mainly used as an intermediate Woodworking material.
+Board is a wider and thicker plank, mainly used as an intermediate Woodworking material.
 
 ### Planks
 
@@ -83,11 +83,10 @@ Mechanized sawmill will produce 4 planks per log.
 * Cut out a comb paddle shape (saw, axe, knife)
 * Cut several holes in the paddle head (drill)
 
-### Tool handle
+### Tool haft
 
 * Take a board
 * Cut off sides all along by 3/8 each (saw, axe or knife)
-* Cut off sides again at the top 1/8 by 1/16 each (saw, axe, knife)
 
-A recipe for crafting 2 tool handles from 1 board is also available.
+A recipe for crafting 2 tool hafts from 1 board is also available.
 
