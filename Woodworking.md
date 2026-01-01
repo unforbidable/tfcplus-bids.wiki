@@ -9,6 +9,7 @@ Right click when holding a Woodworking material to open the woodworking GUI, the
 * Seasoned Peeled Log
 * Half Log
 * Board
+* Plank
 
 The outline of the material placed in the input slot is displayed in the crafting area. Material is always placed with vertical grain orientation.
 
