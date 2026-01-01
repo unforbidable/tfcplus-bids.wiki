@@ -29,5 +29,4 @@ A single material can be shaped into a multitude of results, depending on the pa
 
 Depending on the material placed in the input slot and available recipes, a list of possible patterns becomes available. Player can choose a pattern to be displayed over the material for aid, but it is not needed and only the shape decides on the result.
 
-### Recipes
 
