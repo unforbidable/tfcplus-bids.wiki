@@ -9,7 +9,6 @@ Right click when holding a Woodworking material to open the woodworking GUI, the
 * Seasoned Peeled Log
 * Half Log
 * Board
-* Plank
 
 The outline of the material placed in the input slot is displayed in the crafting area. Material is always placed with vertical grain orientation.
 
@@ -39,6 +38,8 @@ Depending on the material that is being worked on and available recipes, a list 
 
 Multiple patterns and shapes can produce the same result. This allows some room for errors and gor using less ideal tools.
 
+Work area is typically 17 units wide and 33 units high.
+
 ### Recipes
 
 #### Mallet
@@ -58,14 +59,14 @@ Multiple patterns and shapes can produce the same result. This allows some room 
 * Take a log
 * Cut off sides all along by 3/8 each (saw, axe or knife)
 
-Board is a wider plank, mainly used as an intermediate Woodworking material.
+Board is a wider and more crude plank, mainly used as an intermediate Woodworking material.
 
 ### Planks
 
 * Take a log
 * Cut (narrow) vertically in the middle (saw)
-* Cut (narrow) vertically at 1/4 (saw)
-* Cut (narrow) vertically at 3/4 (saw)
+* Cut (narrow) vertically at 1/4 (axe, saw)
+* Cut (narrow) vertically at 3/4 (axe, saw)
 
 This recipe creates 2 planks per log, and is intended to replace crafting grid recipe for getting 4 planks per log.
 
@@ -86,6 +87,7 @@ Mechanised sawmill will produce 4 planks per log.
 
 * Take a board
 * Cut off sides all along by 3/8 each (saw, axe or knife)
-* Cut off sides at top 1/8 by 1/16 each (saw, axe, knife)
+* Cut off sides again at the top 1/8 by 1/16 each (saw, axe, knife)
 
-A recipe to make 2 tool handles from 1 board is also available.
+A recipe for crafting 2 tool handles from 1 board is also available.
+
