@@ -19,7 +19,7 @@ Depending on the tools available on the player's tool bar, different actions are
 
 * Knife - cut out a small or medium square of material from an edge
 * Drill - cut out a small square of material away from the edge in a flat material (Board or Plank)
-* Axe - split material all the way through along the grain (vertically)
+* Axe - cut material all the way through along the grain (vertically)
 * Saw - partially cut material along or across the grain from an edge
 * Chisel - cut out small square from an edge or where the material has been cut with a saw
 
