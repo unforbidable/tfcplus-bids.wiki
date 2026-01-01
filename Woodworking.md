@@ -21,5 +21,5 @@ When an action is performed, the corresponding tool is damaged.
 
 A single material can be shaped into a multitude of results, depending on the pattern that matches the player actions.
 
-Depending on the material placed in the input slot, a list of plans becomes available. Player can choose a pattern to be displayed for aid, but only the shape decides the result.
+Depending on the material placed in the input slot, a list of plans becomes available. Player can choose a pattern to be displayed for aid, it is not needed and only the shape decides on the result.
 
