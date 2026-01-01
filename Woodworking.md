@@ -67,8 +67,8 @@ Board is a wider and thicker plank, mainly used as an intermediate Woodworking m
 
 * Take a log
 * Cut (narrow) vertically in the middle (saw)
-* Cut (narrow) vertically at 1/4 (axe, saw)
-* Cut (narrow) vertically at 3/4 (axe, saw)
+* Cut vertically at 1/4 (axe, saw)
+* Cut vertically at 3/4 (axe, saw)
 
 This recipe creates 2 planks per log, and is intended to replace crafting grid recipe for getting 4 planks per log.
 
