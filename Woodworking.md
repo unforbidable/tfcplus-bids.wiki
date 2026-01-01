@@ -16,11 +16,11 @@ The outline of the material placed in the input slot is displayed in the craftin
 
 Depending on the tools available on the player's tool bar, different actions are available.
 
-* Knife - cut out a small triangle of material from an edge
-* Drill - cut out a small hole in material away from the edge in a flat material (Board or Plank)
-* Axe - cut (wide) material all the way through along the grain (vertically) or cut out a medium triangle from an edge against the grain (horizontally)
+* Knife - cut out a triangle of material from an edge
+* Drill - cut out a hole in a flat material (Board or Plank)
+* Axe - cut (wide) material all the way through along the grain (vertically) or cut out a rhombus from an edge against the grain (horizontally)
 * Saw - partially cut (narrow) material along or across the grain from an edge
-* Chisel - cut out a small triangle from an edge or where the material has been cut with a saw
+* Chisel - cut out a square from an edge or where the material has been cut with a saw
 
 When an action is performed, the corresponding tool is damaged. Actions covering a larger area usually damage tools more.
 
