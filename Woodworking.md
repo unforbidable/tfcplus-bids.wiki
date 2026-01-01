@@ -10,7 +10,7 @@ Right click when holding a Woodworking material to open the woodworking GUI, the
 * Half Log
 * Board
 
-The outline of the material placed in the input slot is displayed in the crafting area. Material is always placed with grain being oriented vertically.
+The outline of the material placed in the input slot is displayed in the crafting area. Material is always placed with vertical grain orientation.
 
 ### Actions
 
@@ -19,7 +19,7 @@ Depending on the tools available on the player's tool bar, different actions are
 * Knife - carve out a medium square of material from an edge
 * Drill - carve out a small square of material from anywhere
 * Axe - split material all the way through along the grain (vertically)
-* Saw - partially cut material along or across the grain
+* Saw - partially cut material along or across the grain from an edge
 
 When an action is performed, the corresponding tool is damaged.
 
