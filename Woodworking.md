@@ -82,3 +82,10 @@ Mechanised sawmill will produce 4 planks per log.
 * Cut out a comb paddle shape (saw, axe, knife)
 * Cut several holes in the paddle head (drill)
 
+### Tool handle
+
+* Take a board
+* Cut off sides all along by 3/8 each (saw, axe or knife)
+* Cut off sides at top 1/8 by 1/16 each (saw, axe, knife)
+
+A recipe to make 2 tool handles from 1 board is also available.
