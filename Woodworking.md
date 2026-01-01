@@ -33,4 +33,17 @@ A single material can be shaped into a multitude of results, depending on the pa
 
 Depending on the material placed in the input slot and available recipes, a list of possible patterns becomes available. Player can choose a pattern to be displayed over the material for aid, but it is not needed and only the shape decides on the result.
 
+### Recipes
+
+#### Mallet
+
+* Take a log
+* Cut off sides all along by 1/4 each (axe or knife)
+* Cut out sides at the bottom 1/4 by 1/8 more (knife)
+
+### Scutching sword
+
+* Take a board
+* Cut out a sort of machette shape
+* Drill a hole at the tip of the blade
 
