@@ -26,7 +26,7 @@ When an action is performed, the corresponding tool is damaged. Actions covering
 
 Stone tools typically perform more crude actions and for fine Woodworking metal tools are required.
 
-Different tools require different clearance are, which refers to the area that needs to be open for the action to be possible. For example axes have a big clearence area, since a swing is needed. Chisels and drills have a minimal clearance area.
+Different tools require different clearance are, which refers to the area that needs to be open for the action to be possible. For example axes require a big clearance area, since a swing is needed while chisels and drills require a minimal clearance area.
 
 Axes and saws both can make long cuts in the material, although axes can only do that along the grain. Axes also make a wider cut than saws, consuming more material.
 
@@ -36,7 +36,7 @@ A single material can be shaped into a multitude of results, depending on the pa
 
 Depending on the material that is being worked on and available recipes, a list of possible patterns becomes available. Player can choose a pattern to be displayed over the material for aid, but it is not needed and only the shape decides on the result.
 
-Multiple patterns and shapes can produce the same result. This allows some room for errors and gor using less ideal tools.
+Multiple patterns and shapes can produce the same result. This allows some room for errors and for using less ideal tools.
 
 Work area is typically 17 units wide and 33 units high.
 
@@ -51,8 +51,8 @@ Work area is typically 17 units wide and 33 units high.
 ### Scutching sword
 
 * Take a board
-* Cut out a sort of machette shape
-* Drill a hole at the tip of the blade
+* Cut out a sort of machete shape (axe, knife)
+* Cut a hole at the tip of the blade (drill)
 
 ### Board
 
@@ -70,7 +70,7 @@ Board is a wider and more crude plank, mainly used as an intermediate Woodworkin
 
 This recipe creates 2 planks per log, and is intended to replace crafting grid recipe for getting 4 planks per log.
 
-Mechanised sawmill will produce 4 planks per log.
+Mechanized sawmill will produce 4 planks per log.
 
 ### Paddle
 
