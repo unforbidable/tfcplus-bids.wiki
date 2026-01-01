@@ -40,7 +40,9 @@ Depending on the material that is being worked on and available recipes, a list 
 
 Multiple patterns and shapes can produce the same result. This allows some room for errors and for using less ideal tools.
 
-Work area is typically 16 units wide and 32 units high.
+Work area is typically a grid of 16 width by 32 height.
+
+Patterns are defined as one or more polygons, where lines can either go along the grid, or diagonally at 45 degree angle. Some patterns may also be defined as having one or more holes.
 
 ### Recipes
 
