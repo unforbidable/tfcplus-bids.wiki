@@ -19,7 +19,7 @@ Depending on the tools available on the player's tool bar, different actions are
 
 * Knife - cut out a small or medium square of material from an edge
 * Drill - cut out a small square of material away from the edge in a flat material (Board or Plank)
-* Axe - cut (wide) material all the way through along the grain (vertically) or cut out a small area on the edge against the grain (horizontally)
+* Axe - cut (wide) material all the way through along the grain (vertically) or cut out a medium square on the edge against the grain (horizontally)
 * Saw - partially cut (narrow) material along or across the grain from an edge
 * Chisel - cut out small square from an edge or where the material has been cut with a saw
 
@@ -53,3 +53,18 @@ Multiple patterns and shapes can produce the same result. This allows some room 
 * Cut out a sort of machette shape
 * Drill a hole at the tip of the blade
 
+### Board
+
+* Take a log
+* Cut off sides all along by 3/8 each (axe or knife)
+
+### Planks
+
+* Take a log
+* Cut (narrow) vertically in the middle
+* Cut (narrow) vertically at 1/4
+* Cut (narrow) vertically ay 3/4
+
+This recipe creates 2 planks per log, and is intended to replace crafting grid recipe for getting 4 planks per log.
+
+Mechanised sawmill will produce 4 planks per log.
