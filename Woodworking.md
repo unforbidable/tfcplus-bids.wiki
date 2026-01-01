@@ -38,7 +38,7 @@ Depending on the material that is being worked on and available recipes, a list 
 
 Multiple patterns and shapes can produce the same result. This allows some room for errors and for using less ideal tools.
 
-Work area is typically 17 units wide and 33 units high.
+Work area is typically 16 units wide and 32 units high.
 
 ### Recipes
 
