@@ -30,6 +30,8 @@ Different tools require different clearance are, which refers to the area that n
 
 Axes and saws both can make long cuts in the material, although axes can only do that along the grain. Axes also make a wider cut than saws, consuming more material.
 
+Some tools and actions are faster than others. For example, cutting out edges is faster using an Axe, than a knife, but it requires much more clearance so it cannot be used in all situations.
+
 ### Patterns
 
 A single material can be shaped into a multitude of results, depending on the pattern that matches shape created by the player's actions.
