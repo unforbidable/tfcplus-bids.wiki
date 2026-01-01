@@ -18,7 +18,7 @@ The outline of the material placed in the input slot is displayed in the craftin
 Depending on the tools available on the player's tool bar, different actions are available.
 
 * Knife - carve out a medium square of material from an edge
-* Drill - carve out a small square of material from anywhere
+* Drill - carve out a small square of material away from the edge
 * Axe - split material all the way through along the grain (vertically)
 * Saw - partially cut material along or across the grain from an edge
 
