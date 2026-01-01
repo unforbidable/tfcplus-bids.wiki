@@ -4,7 +4,13 @@ Woodworking represents shaping wood material using various tools to produce desi
 
 ### Activation
 
-Right click when holding a Woodworking material to open the woodworking GUI, then place the material into the input slot.
+Right click when holding a Woodworking material to open the woodworking GUI, then place the material into the input slot. The following material is available:
+
+* Seasoned Peeled Log
+* Half Log
+* Board
+
+The outline of the material placed in the input slot is displayed in the crafting area. Material is always placed with grain being oriented vertically.
 
 ### Actions
 
@@ -21,5 +27,7 @@ When an action is performed, the corresponding tool is damaged.
 
 A single material can be shaped into a multitude of results, depending on the pattern that matches the player actions.
 
-Depending on the material placed in the input slot, a list of plans becomes available. Player can choose a pattern to be displayed for aid, it is not needed and only the shape decides on the result.
+Depending on the material placed in the input slot and available recipes, a list of possible patterns becomes available. Player can choose a pattern to be displayed over the material for aid, but it is not needed and only the shape decides on the result.
+
+### Recipes
 
