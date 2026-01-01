@@ -70,3 +70,15 @@ Board is a wider plank, mainly used as an intermediate Woodworking material.
 This recipe creates 2 planks per log, and is intended to replace crafting grid recipe for getting 4 planks per log.
 
 Mechanised sawmill will produce 4 planks per log.
+
+### Paddle
+
+* Take a board
+* Cut out a paddle shape (saw, axe, knife)
+
+### Comb paddle
+
+* Take a board
+* Cut out a comb paddle shape (saw, axe, knife)
+* Cut several holes in the paddle head (drill)
+
