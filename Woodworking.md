@@ -19,19 +19,25 @@ Depending on the tools available on the player's tool bar, different actions are
 
 * Knife - cut out a small or medium square of material from an edge
 * Drill - cut out a small square of material away from the edge in a flat material (Board or Plank)
-* Axe - cut material all the way through along the grain (vertically)
-* Saw - partially cut material along or across the grain from an edge
+* Axe - cut (wide) material all the way through along the grain (vertically) or cut out a small area on the edge against the grain (horizontally)
+* Saw - partially cut (narrow) material along or across the grain from an edge
 * Chisel - cut out small square from an edge or where the material has been cut with a saw
 
 When an action is performed, the corresponding tool is damaged.
 
 Stone tools typically perform more crude actions and for fine Woodworking metal tools are required.
 
+Different tools require different clearance are, which refers to the area that needs to be open for the action to be possible. For example axes have a big clearence area, since a swing is needed. Chisels and drills have a minimal clearance area.
+
+Axes and saws both can make long cuts in the material, although axes can only do that along the grain. Axes also make a wider cut than saws, consuming more material.
+
 ### Patterns
 
-A single material can be shaped into a multitude of results, depending on the pattern that matches the player actions.
+A single material can be shaped into a multitude of results, depending on the pattern that matches shape created by the player's actions.
 
-Depending on the material placed in the input slot and available recipes, a list of possible patterns becomes available. Player can choose a pattern to be displayed over the material for aid, but it is not needed and only the shape decides on the result.
+Depending on the material that is being worked on and available recipes, a list of possible patterns becomes available. Player can choose a pattern to be displayed over the material for aid, but it is not needed and only the shape decides on the result.
+
+Multiple patterns and shapes can produce the same result. This allows some room for errors and gor using less ideal tools.
 
 ### Recipes
 
