@@ -56,14 +56,16 @@ Multiple patterns and shapes can produce the same result. This allows some room 
 ### Board
 
 * Take a log
-* Cut off sides all along by 3/8 each (axe or knife)
+* Cut off sides all along by 3/8 each (saw, axe or knife)
+
+Board is a wider plank, mainly used as an intermediate Woodworking material.
 
 ### Planks
 
 * Take a log
-* Cut (narrow) vertically in the middle
-* Cut (narrow) vertically at 1/4
-* Cut (narrow) vertically ay 3/4
+* Cut (narrow) vertically in the middle (saw)
+* Cut (narrow) vertically at 1/4 (saw)
+* Cut (narrow) vertically at 3/4 (saw)
 
 This recipe creates 2 planks per log, and is intended to replace crafting grid recipe for getting 4 planks per log.
 
