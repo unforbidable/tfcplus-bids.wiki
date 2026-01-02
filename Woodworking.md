@@ -42,7 +42,7 @@ Often multiple patterns can produce the same result. This allows some room for e
 
 Work area is typically a grid of 16 width by 32 height.
 
-Patterns are defined as one or more polygons, where lines can either go along the grid, or diagonally at 45 degree angle. Some patterns may also be defined as having one or more holes.
+Patterns are defined as one or more polygons, where lines can either go along the grid, or diagonally at 45 degree angle. Some patterns may also be defined as having one or more holes. A pattern is complete when all the lines of any polygon and holes match, and there are no extra cuts inside the polygons. Cuts made in material that is outside the polygons are ignored.
 
 ### Recipes
 
