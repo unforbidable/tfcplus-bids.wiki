@@ -34,11 +34,11 @@ Some tools and actions are faster than others. For example, cutting out edges is
 
 ### Patterns
 
-A single material can be shaped into a multitude of results, depending on the pattern that matches shape created by the player's actions.
+A single material can be shaped into a multitude of results, depending on the pattern that matches shape created by the player's actions. 
 
 Depending on the material that is being worked on and available recipes, a list of possible patterns becomes available. Player can choose a pattern to be displayed over the material for aid, but it is not needed and only the shape decides on the result.
 
-Multiple patterns and shapes can produce the same result. This allows some room for errors and for using less ideal tools.
+Often multiple patterns can produce the same result. This allows some room for errors and for using less ideal tools. There is often many ways to achieve the same pattern, more advanced tools can make achieving certain patters faster and easier.
 
 Work area is typically a grid of 16 width by 32 height.
 
@@ -49,28 +49,28 @@ Patterns are defined as one or more polygons, where lines can either go along th
 #### Mallet
 
 * Take a log
-* Cut off sides all along by 1/4 each (axe or knife)
-* Cut out sides at the bottom 1/4 by 1/8 more (knife)
+* Cut off sides all along by 1/4 each
+* Cut out sides at the bottom 1/4 by 1/8 more
 
 ### Scutching sword
 
 * Take a board
-* Cut out a sort of machete shape (axe, knife)
-* Cut a hole at the tip of the blade (drill)
+* Cut out a sort of machete shape
+* Cut a hole at the tip of the blade
 
 ### Board
 
 * Take a log
-* Cut off sides all along by 3/8 each (saw, axe or knife)
+* Cut off sides all along by 3/8 each
 
 Board is a wider and thicker plank, mainly used as an intermediate Woodworking material.
 
 ### Planks
 
 * Take a log
-* Cut (narrow) vertically in the middle (saw)
-* Cut vertically at 1/4 (axe, saw)
-* Cut vertically at 3/4 (axe, saw)
+* Cut (narrow) vertically in the middle
+* Cut vertically at 1/4
+* Cut vertically at 3/4
 
 This recipe creates 2 planks per log, and is intended to replace crafting grid recipe for getting 4 planks per log.
 
@@ -79,18 +79,18 @@ Mechanized sawmill will produce 4 planks per log.
 ### Paddle
 
 * Take a board
-* Cut out a paddle shape (saw, axe, knife)
+* Cut out a paddle shape
 
 ### Comb paddle
 
 * Take a board
-* Cut out a comb paddle shape (saw, axe, knife)
-* Cut several holes in the paddle head (drill)
+* Cut out a comb paddle shape
+* Cut several holes in the paddle head 
 
 ### Tool haft
 
 * Take a board
-* Cut off sides all along by 3/8 each (saw, axe or knife)
+* Cut off sides all along by 3/8 each
 
 A recipe for crafting 2 tool hafts from 1 board is also available.
 
