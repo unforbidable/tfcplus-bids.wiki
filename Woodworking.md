@@ -72,7 +72,7 @@ Board is a wider and thicker plank, mainly used as an intermediate Woodworking m
 * Cut vertically at 1/4
 * Cut vertically at 3/4
 
-This recipe creates 2 planks per log, and is intended to replace crafting grid recipe for getting 4 planks per log.
+This recipe requires a saw and creates 2 planks per log. It is intended to replace the very generous crafting grid recipe for getting 4 planks per log.
 
 Mechanized sawmill will produce 4 planks per log.
 
