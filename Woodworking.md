@@ -20,17 +20,21 @@ Depending on the tools available on the player's tool bar, different actions are
 * Drill - cut out a hole in a flat material (Board or Plank)
 * Axe - cut (wide) material all the way through along the grain (vertically) or cut out a rhombus from an edge against the grain (horizontally)
 * Saw - partially cut (narrow) material along or across the grain from an edge
-* Chisel - cut out a square from an edge or where the material has been cut with a saw
+* Chisel - cut out a short line from an edge or where the material has been cut or drilled.
+
+Soom tools offer more than one action, different orientations and shapes. Right click to select the next avaiable action. When possible, such action is chosen that is most fitting given the location of the cursor and other context.
+
+Left click to perform the current action. Some actions, such as saw cutting, allow repeating by holding down the left mouse button. Repeated action continues in the original direction as long as there is material to remove, or until the left mouse button is released.
 
 When an action is performed, the corresponding tool is damaged. Actions covering a larger area usually damage tools more.
 
 Stone tools typically perform more crude actions and for fine Woodworking metal tools are required.
 
-Different tools require different clearance are, which refers to the area that needs to be open for the action to be possible. For example axes require a big clearance area, since a swing is needed while chisels and drills require a minimal clearance area.
+Different tools require different clearance area, which refers to the area that needs to be open for the action to be possible. For example axes require a big clearance area, since a swing is needed while chisels and drills require a minimal clearance area.
 
 Axes and saws both can make long cuts in the material, although axes can only do that along the grain. Axes also make a wider cut than saws, consuming more material.
 
-Some tools and actions are faster than others. For example, cutting out edges is faster using an Axe, than a knife, but it requires much more clearance so it cannot be used in all situations.
+Some tools and actions are faster than others. For example, carving of edges is faster when using an Axe than when using a knife, but it requires much more clearance so it cannot be used in all situations.
 
 ### Patterns
 
