@@ -6,29 +6,28 @@ Woodworking represents shaping wood material using various tools to produce desi
 
 Right click when holding a Woodworking material to open the woodworking GUI, then place the material into the input slot. The following material is available:
 
-* Seasoned Peeled Log
-* Half Log
+* Log
 * Board
 
 The outline of the material placed in the input slot is displayed in the crafting area. Material is always placed with vertical grain orientation.
 
 ### Actions
 
-Depending on the tools available on the player's tool bar, different actions are available.
+Depending on the tools available to the player, different actions are available.
 
 * Knife - cut out a triangle of material from an edge
-* Drill - cut out a hole in a flat material (Board or Plank)
+* Drill - cut out a hole in the material
 * Axe - cut (wide) material all the way through along the grain (vertically) or cut out a rhombus from an edge against the grain (horizontally)
 * Saw - partially cut (narrow) material along or across the grain from an edge
 * Chisel - cut out a short line from an edge or where the material has been cut or drilled.
+
+Knife, chisel and drill can only work flat material such as a board.
 
 Soom tools offer more than one action, different orientations and shapes. Right click to select the next avaiable action. When possible, such action is chosen that is most fitting given the location of the cursor and other context.
 
 Left click to perform the current action. Some actions, such as saw cutting, allow repeating by holding down the left mouse button. Repeated action continues in the original direction as long as there is material to remove, or until the left mouse button is released.
 
 When an action is performed, the corresponding tool is damaged. Actions covering a larger area usually damage tools more.
-
-Stone tools typically perform more crude actions and for fine Woodworking metal tools are required.
 
 Different tools require different clearance area, which refers to the area that needs to be open for the action to be possible. For example axes require a big clearance area, since a swing is needed while chisels and drills require a minimal clearance area.
 
@@ -47,6 +46,10 @@ Often multiple patterns can produce the same result. This allows some room for e
 Work area is typically a grid of 17 width by 33 height.
 
 Patterns are defined as one or more polygons, where lines can either go along the grid, or diagonally at 45 degree angle. Some patterns may also be defined as having one or more holes. A pattern is complete when all the lines of any polygon and holes match, and there are no extra cuts inside the polygons. Cuts made in material that is outside the polygons are ignored.
+
+Input material is consumed when a recipe is completed and the result appears in the output slot. If more input material is available, the player can keep carving the same or a differet pattern without closing the GUI.
+
+Unfinished carving can be cancelled without consuming input material by closing the GUI any time.
 
 ### Recipes
 
