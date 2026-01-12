@@ -13,3 +13,4 @@ Place Broken Flax Stalks on vertical thick log to create [Processing Surface](Pr
 ### Notes
 
 * A wooden pole can be used to scutch broken flax stalks at speed penalty.
+* The purpose of the hole at the tip of the blade of a Scutching Knife is unknown.
