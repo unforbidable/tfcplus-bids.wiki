@@ -55,24 +55,44 @@ Following items can be produced by Woodworking:
 
 * Board
 * Shaft
-* Paddle
 * Lumber
 * Support Beam
+* Paddle
 * [Wooden Mallet](Wooden-Mallet)
 * [Scutching Knife](Wooden-Mallet)
 * [Wooden Comb Paddle](Card#Comb-Paddle)
 
 ### Board
 
-Board is a wider and thicker lumber, mainly used as an intermediate Woodworking material. Dual output recipe requires a saw.
+Carved from a log, a Board is a wider and thicker lumber, mainly used as an intermediate Woodworking material. Dual output recipe requires a saw.
+
+<img width="88" height="160" alt="{D0EF662A-CB44-4B36-9FEF-7329CA929622}" src="https://github.com/user-attachments/assets/85550418-57f7-409b-88d7-8524b41ba1f0" />
+<img width="88" height="159" alt="{E950FCB6-66D8-435B-AC4E-A2FF4F0A1D59}" src="https://github.com/user-attachments/assets/c7380ed1-7dac-4678-84b1-7e34fa7d8b46" />
 
 ### Shaft
 
-A recipe for crafting 2 shafts from 1 board is also available, requiring a saw.
+Carved from a Board, a Shaft is a thicker pole, a save, mainly used as an intermediate Woodworking material. Dual output recipe requires a saw.
+
+<img width="88" height="160" alt="{7B35FF52-8047-4DB5-96BB-C73B424975BF}" src="https://github.com/user-attachments/assets/5d10e778-db01-464a-9dc7-d885a3c6b2da" />
+<img width="88" height="160" alt="{C85E5ABD-F1D6-4F47-BFF1-C2E2EF8123D2}" src="https://github.com/user-attachments/assets/f514535e-70e3-465a-a995-4a914ad3bcec" />
 
 ### Lumber
 
-This recipe requires a saw and creates 4 lumber per log. It is intended to replace the more generous crafting grid recipe for getting 8 lumber per log.
+Carved from a log, the recipe requires a saw and creates 4 lumber per log. It is intended to replace the more generous crafting grid recipe for getting 8 lumber per log.
+
+<img width="88" height="161" alt="{44B10AC7-C7F5-4619-AA9B-737B00C952B3}" src="https://github.com/user-attachments/assets/556ba34d-9fa7-4ecb-86d0-9b862732abd3" />
+
+### Support Beam
+
+Carved from a log, the recipe requires a saw, and the output is equivalent to crafting grid recipe.
+
+<img width="87" height="160" alt="{A04A270A-EEAB-4E84-9B25-38FE865E8139}" src="https://github.com/user-attachments/assets/73852d3b-fb28-4861-baa3-e4b1b2752ff4" />
+
+### Paddle
+
+Carved from a Board, the output is equivalent to crafting grid recipe.
+
+<img width="88" height="160" alt="{B38F6046-03C4-4F65-8E6D-75731F4FD398}" src="https://github.com/user-attachments/assets/5dcf7700-3ab1-4cce-8458-b5e59c6c0ef4" />
 
 ### Notes
 
