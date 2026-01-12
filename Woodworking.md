@@ -70,7 +70,9 @@ Unfinished carving can be cancelled without consuming input material by closing 
 * Take a log
 * Cut off sides all along by 3/8 each
 
-Board is a wider and thicker plank, mainly used as an intermediate Woodworking material.
+Board is a wider and thicker lumber, mainly used as an intermediate Woodworking material.
+
+A recipe for crafting 2 boards from 1 log is also available, requiring a saw.
 
 ### Lumber
 
@@ -94,10 +96,10 @@ Sawmill will eventually produce 8 lumber per log.
 * Cut out a comb paddle shape
 * Cut several holes in the paddle head 
 
-### Tool haft
+### Shaft
 
 * Take a board
 * Cut off sides all along by 3/8 each
 
-A recipe for crafting 2 tool hafts from 1 board is also available.
+A recipe for crafting 2 shafts from 1 board is also available, requiring a saw.
 
