@@ -8,6 +8,7 @@ Right click when holding a Woodworking material to open the woodworking GUI, the
 
 * Log
 * Board
+* [Bone](Woodworking#bone-carving)
 
 The outline of the material placed in the input slot is displayed in the crafting area. Material is always placed with vertical grain orientation.
 
@@ -99,6 +100,21 @@ Carved from a Board, the output is equivalent to crafting grid recipe.
 Some measure of sawdust is produced by sawing and drilling material.
 
 Sawdust has currently no application. It can be used as fuel in the firepit, but that seems like a waste.
+
+### Bone Carving
+
+Bone carving works in a similar way to woodcarving, but there are key differences. Only saw and knife can be used as tools.
+
+* Knife - file sides and small holes in the middle of the material
+* Saw - more efficiently make straight cut in the material 
+
+The following items can be carved from a bone:
+
+* Bone needle
+
+### Bone Needle
+
+<img width="86" height="188" alt="{B46FBEBF-17E4-457A-A73B-B44296A55DBC}" src="https://github.com/user-attachments/assets/849f142b-7fd5-4959-8a49-abee8711dc14" />
 
 ### Notes
 
