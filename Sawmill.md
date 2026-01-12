@@ -8,9 +8,9 @@ Construct a saw mill by placing a Rolling Track between two Saw Boxes.
 
 ### Operation
 
-The saw mill output is decided by the configuration of the saw boxes. Because the rolling rack placed between the saw boxes turns the log 90 degrees, the order is not relevant.
+The sawmill output is decided by the configuration of the saw boxes. Because the rolling rack placed between the saw boxes turns the log 90 degrees, the order is not relevant.
 
-Right click a saw box while the saw mill power source is off to configure it. Place a saw blade to any or all of the 5 positions. Position 1 and 5 should always be occupied, to cut the very sides of the log.
+Right click a saw box while the sawmill power source is off to configure it. Place a saw blade to any or all of the 5 positions. Position 1 and 5 should always be occupied, to cut the very sides of the log.
 
 Saw blades take damage as they cut logs. Damaged blades need to me removed and replaced manually.
 
@@ -18,11 +18,15 @@ If the configuration of the saws matches no available recipe or when a saw blade
 
 Over time, during the operation, saw dust is created - 1 per active saw for each log.
 
+### Power
+
+A sawmill is powered by mechanism, by connecting a powered axle to the bottom or a side of the central block.
+
 ### Block interaction
 
 A saw mill will interact with hoppers, similar devices and other inventories.
 
-* Input material can be pulled from a hopper pointing to front of the saw mill.
+* Input material can be pulled from a hopper pointing at the front of the sawmill.
 * Output material is ejected from the rear of the sawmill and can be collected with a hopper.
 * Saw dust can be collected into a chest below each saw box.
 
