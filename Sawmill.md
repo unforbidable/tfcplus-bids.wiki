@@ -40,7 +40,7 @@ A saw mill will interact with hoppers, similar devices and other inventories.
 
 | Input | Output | 1st Box | 2nd Box |
 |---|---|---|---|
-| Log | 8x Plank | 1,2,3,4,5 | 1,3,5 |
+| Log | 8x Lumber | 1,2,3,4,5 | 1,3,5 |
 | Log | 4x Support | 1,3,5 | 1,3,5 |
 | Log | 2x Board | 1,5 | 1,3,5 |
 
