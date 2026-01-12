@@ -8,7 +8,7 @@ A Scutching Knife is create by [Woodworking](Woodworking) a board. A drill is re
 
 ### Scutching Flax
 
-Place Broken Flax Stalks on vertical thick log then right click while holding the Scutching Knife to break the stalks.
+Place Broken Flax Stalks on vertical thick log to create [Processing Surface](Processing-Surface) and then right click while holding the Scutching Knife to break the stalks.
 
 ### Notes
 
