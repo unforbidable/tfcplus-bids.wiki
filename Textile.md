@@ -42,7 +42,7 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 | Dry retted stalks on a [Drying Rack](Drying-Rack) | Dried Flax Stalks |
 | Right-click stalks to break them by hand or on a [Surface](Processing-Surface) using a [Wooden Mallet](Wooden-Mallet) | Broken Flax Stalks |
 | Right-click stalks to scutch them by hand or on a [Surface](Processing-Surface) using a [Scutching Knife](Scutching-Knife) | Coarse Flax Fibers |
-| (Optional) Use a [Hackle](Hackle) to split and align coarse fibers | Refined Flax Fibers |
+| (Optional) Use a [Heckle](Heckle) to split and align coarse fibers | Refined Flax Fibers |
 
 ### Cotton
 
