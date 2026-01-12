@@ -47,7 +47,7 @@ Work area is typically a grid of 17 width by 33 height.
 
 Patterns are defined as one or more polygons, where lines can either go along the grid, or diagonally at 45 degree angle. Some patterns may also be defined as having one or more holes. A pattern is complete when all the lines of any polygon and holes match, and there are no extra cuts inside the polygons. Cuts made in material that is outside the polygons are ignored.
 
-Input material is consumed when a recipe is completed and the result appears in the output slot. If more input material is available, the player can keep carving the same or a differet pattern without closing the GUI.
+Input material is consumed when a recipe is completed and the result is picked up from the output slot. If more input material is available, the player can keep carving the same or a differet pattern without closing the GUI.
 
 Unfinished carving can be cancelled without consuming input material by closing the GUI any time.
 
@@ -79,7 +79,7 @@ Board is a wider and thicker plank, mainly used as an intermediate Woodworking m
 * Cut vertically at 1/4
 * Cut vertically at 3/4
 
-This recipe requires a saw and creates 2 planks per log. It is intended to replace the very generous crafting grid recipe for getting 4 planks per log.
+This recipe requires a saw and creates 2 planks per log. It is intended to replace the very generous crafting grid recipe for getting 8 planks per log.
 
 Mechanized sawmill will produce 4 planks per log.
 
