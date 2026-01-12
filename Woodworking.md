@@ -51,53 +51,29 @@ Unfinished carving can be cancelled without consuming input material by closing 
 
 ### Recipes
 
-#### Mallet
+Following items can be produced by Woodworking:
 
-* Take a log
-* Cut off sides all along by 1/4 each
-* Cut out sides at the bottom 1/4 by 1/8 more
-
-### Scutching sword
-
-* Take a board
-* Cut out a sort of machete shape
-* Cut a hole at the tip of the blade
+* Board
+* Shaft
+* Paddle
+* Lumber
+* Support Beam
+* [Wooden Mallet](Wooden-Mallet)
+* [Scutching Knife](Wooden-Mallet)
+* [Wooden Comb Paddle](Card#Comb-Paddle)
 
 ### Board
 
-* Take a log
-* Cut off sides all along by 3/8 each
-
-Board is a wider and thicker lumber, mainly used as an intermediate Woodworking material.
-
-A recipe for crafting 2 boards from 1 log is also available, requiring a saw.
-
-### Lumber
-
-* Take a log
-* Cut (narrow) vertically in the middle
-* Cut vertically at 1/4
-* Cut vertically at 3/4
-
-This recipe requires a saw and creates 4 lumber per log. It is intended to replace the more generous crafting grid recipe for getting 8 lumber per log.
-
-[Sawmill](Sawmill) will produce 8 lumber per log.
-
-### Paddle
-
-* Take a board
-* Cut out a paddle shape
-
-### Comb paddle
-
-* Take a board
-* Cut out a comb paddle shape
-* Cut several holes in the paddle head 
+Board is a wider and thicker lumber, mainly used as an intermediate Woodworking material. Dual output recipe requires a saw.
 
 ### Shaft
 
-* Take a board
-* Cut off sides all along by 3/8 each
-
 A recipe for crafting 2 shafts from 1 board is also available, requiring a saw.
 
+### Lumber
+
+This recipe requires a saw and creates 4 lumber per log. It is intended to replace the more generous crafting grid recipe for getting 8 lumber per log.
+
+### Notes
+
+* [Sawmill](Sawmill) will produce 8 lumber per log.
