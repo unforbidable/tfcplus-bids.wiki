@@ -72,16 +72,16 @@ Unfinished carving can be cancelled without consuming input material by closing 
 
 Board is a wider and thicker plank, mainly used as an intermediate Woodworking material.
 
-### Planks
+### Lumber
 
 * Take a log
 * Cut (narrow) vertically in the middle
 * Cut vertically at 1/4
 * Cut vertically at 3/4
 
-This recipe requires a saw and creates 2 planks per log. It is intended to replace the very generous crafting grid recipe for getting 8 planks per log.
+This recipe requires a saw and creates 4 lumber per log. It is intended to replace the more generous crafting grid recipe for getting 8 lumber per log.
 
-Mechanized sawmill will produce 4 planks per log.
+Sawmill will eventually produce 8 lumber per log.
 
 ### Paddle
 
