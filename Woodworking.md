@@ -16,14 +16,14 @@ The outline of the material placed in the input slot is displayed in the craftin
 Depending on the tools available to the player, different actions are available.
 
 * Knife - cut out a triangle of material from an edge
-* Drill - cut out a hole in the material
+* [Drill](Drill) - cut out a hole in the material
 * Axe - cut (wide) material all the way through along the grain (vertically) or cut out a rhombus from an edge against the grain (horizontally)
 * Saw - partially cut (narrow) material along or across the grain from an edge
 * Chisel - cut out a short line from an edge or where the material has been cut or drilled.
 
-Knife, chisel and drill can only work flat material such as a board.
+Knife, chisel and drill can only work flat material such as a board. Axes cannot be used to work delicate material.
 
-Soom tools offer more than one action, different orientations and shapes. Right click to select the next avaiable action. When possible, such action is chosen that is most fitting given the location of the cursor and other context.
+Some tools offer more than one action, different orientations and shapes. Right click to select the next available action. When possible, such action is chosen that is most fitting given the location of the cursor and other context.
 
 Left click to perform the current action. Some actions, such as saw cutting, allow repeating by holding down the left mouse button. Repeated action continues in the original direction as long as there is material to remove, or until the left mouse button is released.
 
