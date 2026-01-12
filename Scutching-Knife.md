@@ -4,7 +4,7 @@ Scutching Knife is a wooden tool used especially for dressing flax [Flax](Textil
 
 ### Recipe
 
-A Scutching Knife is create by [Woodworking](Woodworking) a board. A drill is required to make a hole at the tip of the blade.
+A Scutching Knife is create by [Woodworking](Woodworking) a [Woodworking#Board]. A drill is required to make a hole at the tip of the blade.
 
 ### Scutching Flax
 
