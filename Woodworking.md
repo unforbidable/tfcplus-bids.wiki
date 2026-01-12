@@ -83,7 +83,7 @@ A recipe for crafting 2 boards from 1 log is also available, requiring a saw.
 
 This recipe requires a saw and creates 4 lumber per log. It is intended to replace the more generous crafting grid recipe for getting 8 lumber per log.
 
-Sawmill will eventually produce 8 lumber per log.
+[Sawmill](Sawmill) will produce 8 lumber per log.
 
 ### Paddle
 
