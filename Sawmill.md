@@ -1,0 +1,27 @@
+### Description
+
+Sawmill is a multiblock machine used to process logs into lumber and other products.
+
+### Construction
+
+Construct a saw mill by placing a Rolling Track between two Saw Boxes.
+
+### Operation
+
+The saw mill output is decided by the configuration of the saw boxes. Because the rolling rack placed between the saw boxes turns the log 90 degrees, the order is not relevant.
+
+Right click a saw box while the saw mill power source is off to configure it. Place a saw blade to any or all of the 5 positions. Position 1 and 5 should always be occupied, to cut the very sides of the log.
+
+Saw blades take damage as they cut logs. Damaged blades need to me removed and replaced manually.
+
+If the configuration of the saws matches no available recipe or when a saw blade breaks, no logs will enter the saw mill.
+
+Over time, during the operation, firewood is created - 1 per 4 logs processed. Saw dust is also created - 1 per active saw for each log.
+
+### Recipes
+
+| Input | Output | 1st Box | 2nd Box |
+|---|---|---|---|
+| Log | 8x Plank | 1,2,3,4,5 | 1,3,5 |
+| Log | 4x Support | 1,3,5 | 1,3,5 |
+
