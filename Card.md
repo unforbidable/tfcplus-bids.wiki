@@ -4,11 +4,19 @@ Card is a handwork tool that can be used as a final refining step in the process
 
 ### Recipe
 
-Craft a Thorn Card by using Thorns, resin, peeled seasoned log and a knife.
+Craft a Thorn Card by using 2 bunches of Thorns, resin, and a Comb Paddle.
+
+<img width="182" height="115" alt="{48071260-901F-40A4-8CDA-903617D6A3F2}" src="https://github.com/user-attachments/assets/41ccd846-0714-4fff-8f4b-b1ec81d40f6f" />
 
 ### Thorns
 
 Thorns can be harvested by right-clicking shrubs or undergrowth with a knife, along with Resin.
+
+### Comb Paddle
+
+Wooden Comb paddle can be carved from a [Board](Woodworking#Board). Drill is required to make several holes.
+
+<img width="89" height="161" alt="{1AE6895A-D5C7-4626-AA48-133B2A7E61AB}" src="https://github.com/user-attachments/assets/2b298add-a880-4802-b84b-b3d9c3dffdca" />
 
 ### Usage
 
