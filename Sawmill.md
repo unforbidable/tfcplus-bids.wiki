@@ -16,7 +16,15 @@ Saw blades take damage as they cut logs. Damaged blades need to me removed and r
 
 If the configuration of the saws matches no available recipe or when a saw blade breaks, no logs will enter the saw mill.
 
-Over time, during the operation, firewood is created - 1 per 4 logs processed. Saw dust is also created - 1 per active saw for each log.
+Over time, during the operation, saw dust is created - 1 per active saw for each log.
+
+### Block interaction
+
+A saw mill will interact with hoppers, similar devices and other inventories.
+
+* Input material can be pulled from a hopper pointing to front of the saw mill.
+* Output material is ejected from the rear of the sawmill and can be collected with a hopper.
+* Saw dust can be collected into a chest below each saw box.
 
 ### Recipes
 
