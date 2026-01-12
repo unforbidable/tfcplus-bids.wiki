@@ -14,7 +14,7 @@ Right click a saw box while the sawmill power source is off to configure it. Pla
 
 Saw blades take damage as they cut logs. Damaged blades need to me removed and replaced manually.
 
-If the configuration of the saws matches no available recipe or when a saw blade breaks, no logs will enter the saw mill.
+If the configuration of the saws matches no available recipe or when a saw blade breaks, no logs will enter the sawmill.
 
 Over time, during the operation, saw dust is created - 1 per active saw for each processed log.
 
@@ -39,4 +39,4 @@ A saw mill will interact with hoppers, similar devices and other inventories.
 
 ### Notes
 
-* Prior to a Saw Mill, Logs can be cut into material via [Woodworking](Woodworking).
+* Prior to a Sawmill, Logs can be cut into material via [Woodworking](Woodworking).
