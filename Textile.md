@@ -31,7 +31,7 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 | Soak stalks in [Fresh Water](Soaking-Surface) to allow retting | Retted Jute Stalks |
 | Right-click retted stalks to peel away fibers by hand | Jute Fibers |
 | Dry peeled fibers on a [Drying Rack](Drying-Rack) | Coarse Jute Fibers |
-| (Optional) Use a [Hackle](Hackle) to split and align coarse fibers | Refined Jute Fibers |
+| (Optional) Use a [Heckle](Heckle) to split and align coarse fibers | Refined Jute Fibers |
 
 ### Flax
 
