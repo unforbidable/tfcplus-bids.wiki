@@ -94,6 +94,12 @@ Carved from a Board, the output is equivalent to crafting grid recipe.
 
 <img width="88" height="160" alt="{B38F6046-03C4-4F65-8E6D-75731F4FD398}" src="https://github.com/user-attachments/assets/5dcf7700-3ab1-4cce-8458-b5e59c6c0ef4" />
 
+### Sawdust
+
+Some measure of sawdust is produced by sawing and drilling material.
+
+Sawdust has currently no application. It can be used as fuel in the firepit, but that seems like a waste.
+
 ### Notes
 
 * [Sawmill](Sawmill) will produce 8 lumber per log.
