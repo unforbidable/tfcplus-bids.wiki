@@ -8,7 +8,7 @@ A Wooden Mallet is create by [Woodworking](Woodworking) a log.
 
 ### Breaking Flax
 
-Place a Dried Flax Stalks on vertical thick log then right click while holding the Wooden Mallet to break the stalks.
+Place a Dried Flax Stalks on vertical thick log to create [Processing Surface](Processing-Surface) and then right click while holding the Wooden Mallet to break the stalks.
 
 ### Notes
 
