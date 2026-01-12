@@ -97,9 +97,7 @@ Carved from a Board, the output is equivalent to crafting grid recipe.
 
 ### Sawdust
 
-Some measure of sawdust is produced by sawing and drilling material.
-
-Sawdust has currently no application. It can be used as fuel in the firepit, but that seems like a waste.
+Some measure of sawdust is produced by sawing and drilling material. Sawdust has currently no application.
 
 ### Bone Carving
 
