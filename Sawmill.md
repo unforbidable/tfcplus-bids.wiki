@@ -25,3 +25,6 @@ Over time, during the operation, firewood is created - 1 per 4 logs processed. S
 | Log | 8x Plank | 1,2,3,4,5 | 1,3,5 |
 | Log | 4x Support | 1,3,5 | 1,3,5 |
 
+### Notes
+
+* Prior to a Saw Mill, Logs can be cut into material via [Woodworking](Woodworking).
