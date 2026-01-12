@@ -16,7 +16,7 @@ Saw blades take damage as they cut logs. Damaged blades need to me removed and r
 
 If the configuration of the saws matches no available recipe or when a saw blade breaks, no logs will enter the saw mill.
 
-Over time, during the operation, saw dust is created - 1 per active saw for each log.
+Over time, during the operation, saw dust is created - 1 per active saw for each processed log.
 
 ### Power
 
