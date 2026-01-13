@@ -60,7 +60,7 @@ Following items can be produced by Woodworking:
 * Support Beam
 * Paddle
 * [Wooden Mallet](Wooden-Mallet)
-* [Scutching Knife](Wooden-Mallet)
+* [Scutching Knife](Scutching-Knife)
 * [Wooden Comb Paddle](Card#Comb-Paddle)
 
 ### Board
