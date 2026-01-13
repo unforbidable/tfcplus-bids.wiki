@@ -109,6 +109,7 @@ Bone carving works in a similar way to woodcarving, but there are key difference
 The following items can be carved from a bone:
 
 * Bone needle
+* [Bone Knife Blade](Heckle#bone-knife-blade)
 
 ### Bone Needle
 
