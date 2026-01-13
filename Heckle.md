@@ -4,9 +4,16 @@ Hackle is a handwork tool that can be used as a final refining step in the proce
 
 ### Recipe
 
-Craft a Bone Hackle by using Bone, resin, binding and a knife.
+Craft a Bone Hackle by using 2 Bone knife blades, resin, and binding.
 
+<img width="181" height="116" alt="{AA7D9BD5-0F59-4EA0-A7EB-07B96BEB530A}" src="https://github.com/user-attachments/assets/32518a89-df1a-4a2e-ac16-ddcf0672181c" />
 
+### Bone Knife Blade
+
+Craft bone knife blade by [Carving](Woodworking#bone-carving) a bone.
+
+<img width="124" height="265" alt="{F6940C11-0879-4E92-96CD-DD57D6E876B1}" src="https://github.com/user-attachments/assets/25b18d8d-c5f3-495c-8e3e-a0ee4cc8ed06" />
+<img width="126" height="265" alt="{ADD79D47-E2C4-4B11-9A8F-235F4ADACFC2}" src="https://github.com/user-attachments/assets/ab02a79f-f91e-433d-990d-94bc682cb25e" />
 
 ### Usage
 
@@ -21,5 +28,3 @@ By default, the process of hackling takes about 6 real time seconds. Feel free t
 ### Notes
 
 * Hackling fibers is an optional step, but it allows the fibers to be spun with a [Spindle](Spindle) much easier.
-
-
