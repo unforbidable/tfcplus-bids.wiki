@@ -81,6 +81,8 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Twine](Twine)
 * [Primitive Rope Maker](Primitive-Rope-Maker)
 * [Woodworking](Woodworking)
+* [Wooden Mallet](Wooden-Mallet)
+* [Scutching Knife](Scutching-Knife)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
