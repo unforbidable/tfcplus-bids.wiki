@@ -80,6 +80,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Spindle](Spindle)
 * [Twine](Twine)
 * [Primitive Rope Maker](Primitive-Rope-Maker)
+* [Woodworking](Woodworking)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
@@ -95,7 +96,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Hemp](Hemp)
 * [Smoke](Smoke)
 * [Sledge](Sledge)
-* [Woodworking](Woodworking)
 * [Sawmill](Sawmill)
 
 ### Discontinued features
