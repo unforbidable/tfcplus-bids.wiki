@@ -19,7 +19,7 @@ Finished bow shafts are used to craft bows.
 | Bow (TFC) | Short Bow Shaft | |
 | Composite Bow (TFC+) | Short Bow Shaft | Needs to be combined with horn strips |
 | Long Bow | Long Bow Shaft | |
-| Recurved Bow | Bent Bow Shaft | |
+| Recurve Bow | Bent Bow Shaft | |
 
 ### Notes
 
