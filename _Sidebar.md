@@ -100,7 +100,7 @@ Materials -
 [Sawdust](Woodworkings#sawdust),
 [Board](Woodworkings#board),
 [Shaft](Woodworkings#shaft),
-[Wooden Comb Paddle](Card#wooden-comb-paddle)
+[Wooden Comb Paddle](Card#wooden-comb-paddle),
 [Bone Knife Blade](Heckle#bone-knife-blade)
 
 World Gen -
