@@ -14,7 +14,7 @@ Bow shafts are made from a wooden [Shaft](Woodworking#shaft) through [Woodworkin
 
 Finished bow shafts are used to craft bows.
 
-| Bow | Required Shaft | Notes |
+| Bow | Shaft | Notes |
 |---|---|---|
 | Bow (TFC) | Short Bow Shaft | |
 | Composite Bow (TFC+) | Short Bow Shaft | Needs to be combined with horn strips |
