@@ -99,7 +99,6 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Smoke](Smoke)
 * [Sledge](Sledge)
 * [Sawmill](Sawmill)
-* [Bowstring](Bowstring)
 * [Bow Shaft](Bow-Shaft)
 
 ### Discontinued features
