@@ -23,5 +23,5 @@ Finished bow shafts are used to craft bows.
 
 ### Notes
 
-* Long Bow is a slower than Composite Bow doing similar damage and cannot be used while sneaking
-* Recurve Bow is faster than Composite Bow doing similar damage.
+* Long Bow is a slower than Composite Bow doing similar damage and cannot be used while sneaking and riding.
+* Recurve Bow is faster than Composite Bow doing slightly less damage.
