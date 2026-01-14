@@ -13,7 +13,10 @@ Tools -
 [Spindle](Spindle),
 [Thorn Card](Card),
 [Bone Heckle](Heckle),
-[Primitive Rope Maker](Primitive-Rope-Maker)
+[Primitive Rope Maker](Primitive-Rope-Maker),
+[Wooden Mallet](Wooden-Mallet),
+[Scutching Knife](Scutching-Knife)
+
 
 Equipment -
 [Birch Bark Bag](Birch-Bark-Sheet),
@@ -91,10 +94,18 @@ Materials -
 [Fish Oil](Fish-Oil),
 [Goat Milk](More-Milk),
 [Tiny Rawhide](More-Hides),
-[Thorns](Card#Thorns),
+[Thorns](Card#thorns),
 [Textile](Textile),
-[Twine](Twine)
+[Twine](Twine),
+[Sawdust](Woodworkings#sawdust),
+[Board](Woodworkings#board),
+[Shaft](Woodworkings#shaft),
+[Wooden Comb Paddle](Card#wooden-comb-paddle)
+[Bone Knife Blade](Heckle#bone-knife-blade)
 
 World Gen -
 [Aquifer](Aquifer),
 [More Crops](More-Crops)
+
+Crafting -
+[Woodworking](Woodworking)
