@@ -4,11 +4,13 @@ Soap is a substance used for washing material, especially wool before its proces
 
 ### Recipes
 
-Soap is created by mixing Wood Ash Lye with melted [Tallow](Tallow) in a [Cooking Pot](Cooking-Pot) over a low fire.
+First create Wood Ash Lye by soaking wood Ash in fresh water and leaving it for 24 hours.
 
-Wood Ash Lye is created by soaking ash in fresh water and leaving it for 24 hours.
+Melt [Tallow](Tallow) in a [Cooking Pot](Cooking-Pot) over a low fire, then add appropriate amount of Wood Ash Lye.
 
-Soapy Water is created by dissolving some soap in water in a [Cooking Pot](Cooking-Pot).
+Cook the mixture of Tallow and Wood Ash Lye in a cooking pot with low heat for 1 hour to create a bar of Soap.
+
+Soapy Water is created by dissolving some soap in water in a [Cooking Pot](Cooking-Pot). Soap is partially consumed
 
 ### Usage
 
