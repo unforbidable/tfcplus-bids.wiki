@@ -17,3 +17,7 @@ Soapy Water is created by dissolving some soap in water in a [Cooking Pot](Cooki
 Soapy Water can be used to wash freshly cut [Wool](Textile#wool) before it is processed.
 
 Clothes made from textile fabrics can be washed in Soapy Water to improve their durability slightly.
+
+### Notes
+
+* Wood Ash is generated in a [Fire pit](Firepit#wood-ash).
