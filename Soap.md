@@ -10,8 +10,8 @@ Wood Ash Lye is created by soaking ash in fresh water and leaving it for 24 hour
 
 Soapy Water is created by dissolving some soap in water in a [Cooking Pot](Cooking-Pot).
 
-### Soapy Water
+### USage
 
-Soapy Water can be used to wash freshly cut wool during the processing.
+Soapy Water can be used to wash freshly cut [Textile#wool] before it is processed.
 
 Clothes made from textile fabrics can be washed in Soapy Water to improve their durability slightly.
