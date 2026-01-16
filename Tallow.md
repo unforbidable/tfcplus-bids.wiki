@@ -14,6 +14,8 @@ Liquid Tallow will solidify in a [Cooking Pot](Cooking-Pot) with no heat. Solidi
 
 Liquid tallow can be used to make candles by placing strings in the [Cooking Pot](Cooking-Pot), similar to how wax candles are made.
 
+Liquid tallow can be mixed with [Wood Ash Lye](Soap#wood-ash-lye) to make [Soap](Soap).
+
 Solidified tallow can be consumed as is for protein or used in meals as an ingredient.
 
 #### Pemmican
