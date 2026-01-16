@@ -20,4 +20,4 @@ Clothes made from textile fabrics can be washed in Soapy Water to improve their 
 
 ### Notes
 
-* Wood Ash is generated in a [Fire pit](Firepit#wood-ash).
+* Wood Ash is generated in a [Firepit](Firepit#wood-ash).
