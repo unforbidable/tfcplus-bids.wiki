@@ -44,4 +44,4 @@ Alternatively, one of the following containers can be placed into the first slot
 
 ### Notes
 
-* Sledge is a precursor to carts.
+* Sledge is a precursor to wheelbarows and carts.
