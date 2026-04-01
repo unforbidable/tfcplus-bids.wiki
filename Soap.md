@@ -14,13 +14,17 @@ First create Wood Ash Lye by soaking Ash in fresh water and leaving it for 24 ho
 
 Melt [Tallow](Tallow) in a [Cooking Pot](Cooking-Pot) over a low fire, then add appropriate amount of Wood Ash Lye. The required ratio is 5 parts Tallow and 4 parts Wood Ash Lye. 
 
-The suggested amount of [Tallow](Tallow) to be melted is 10oz, which can be easily prepared using a [Cooking Prep](Cooking-Prep), producing 625 mB of liquid [Tallow](Tallow). Then add 500 mB of Wood Ash Lye using a [Large Bowl](Large-Bowl) or a bottle.
+The suggested amount of [Tallow](Tallow) to be melted is 10oz, which can be easily prepared using a [Cooking Prep](Cooking-Prep), producing 625 mB of liquid Tallow. Then add 500 mB of Wood Ash Lye using a [Large Bowl](Large-Bowl) or a bottle.
 
-Cook the mixture of Tallow and Wood Ash Lye in a cooking pot with low heat for 4 hours to create bars of Soap.
+The amount of 20oz of [Tallow](Tallow) can also be melted, producing 1250 mB of liquid Tallow, which in turn will require 1000 mB of Wood Ash Lye, using a glass bottle.
+
+Other amounts are possible as long as long as containers exists that support required volume of Wood Ash Lye.
+
+Cook the mixture of Tallow and Wood Ash Lye in a cooking pot with LOW heat for about 3 hours to make a bar of Soap.
 
 #### Soapy Water
 
-Soapy Water is produced by dissolving soap in Fresh Water in a [Cooking Pot](Cooking-Pot).
+Soapy Water is produced by dissolving soap in Fresh Water in a [Cooking Pot](Cooking-Pot). Soap is partially consumed, 1oz per 500 mB of Fresh Water.
 
 Soapy Water can be used to wash freshly cut [Wool](Textile#wool) before it is processed.
 
