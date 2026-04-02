@@ -34,7 +34,7 @@ Soapy Water can be used to wash freshly cut [Wool](Textile#wool) before it is pr
 
 ### Notes
 
-* Wood Ash is generated in a [Firepit](Firepit#wood-ash).
+* Wood Ash is generated in a [Firepit](Firepit#ash).
 
 ### Future enhancements
 
