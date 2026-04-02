@@ -28,6 +28,10 @@ Cook the mixture of Tallow and Wood Ash Lye in a [Cooking Pot](Cooking-Pot) with
 
 At last, remove the heat source from the [Cooking Pot](Cooking-Pot) and allow the liquid soap to solidify, producing a bar of soap.
 
+#### Olive Oil + Weak Wood Ash Lye Mix
+
+__Coming Soon!__
+
 ### Usage
 
 Soap can be used by player by right clicking Fresh Water or a Barrel or a Large Vessel containing Fresh Water. 
