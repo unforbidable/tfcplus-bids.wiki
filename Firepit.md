@@ -31,6 +31,12 @@ Firepit accepts additional material as fuel compared to a classic TFC firepit.
 
 ![FirepitCharcoal](https://user-images.githubusercontent.com/14938119/183417363-20b5c1e0-ead5-4a0e-83a9-356008f7d903.png)
 
+### Ash
+
+As with the original TFC firepit, ash is generated over time as fuel is consumed.
+
+A shovel can be used to remove Ash from an unlit firepit without the need to destroy it. 
+
 ### Usage
 
 By default, the new Firepit offers only limited use. It will provide cold protection, allow you to cook food directly in it, smoke food and bees, and probably few other things.
@@ -49,7 +55,6 @@ When enabled, creating a firepit the classic way, by using a fire starter and st
 
 * Firepit can accept fuel and kindling from other mods, however one of the predefined taste profiles needs to be used.
 * By default, TFC logs and chopped logs are not a valid fuel for the new Firepit, although this can be changed in the configuration.
-* A shovel can be used to remove Ash from an unlit firepit. 
 
 ### Future Features
 
