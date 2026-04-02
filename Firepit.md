@@ -35,7 +35,9 @@ Firepit accepts additional material as fuel compared to a classic TFC firepit.
 
 As with the original TFC firepit, ash is generated over time as fuel is consumed.
 
-A shovel can be used to remove Ash from an unlit firepit without the need to destroy it. 
+A shovel can be used to remove Ash from an unlit firepit without the need to destroy it.
+
+Ash can be used as an ingredient when making glass or [Soap](Soap). 
 
 ### Usage
 
