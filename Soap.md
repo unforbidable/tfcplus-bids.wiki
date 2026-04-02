@@ -22,6 +22,10 @@ Other amounts are possible as long as long as containers exists that support req
 
 Cook the mixture of Tallow and Wood Ash Lye in a cooking pot with LOW heat for about 3 hours to make a bar of Soap.
 
+### Usage
+
+Soap can be used by player by right clicking Fresh Water or a Barrel of Fresh Water while sneaking. This action consumes 1 oz of Soap. In addition, the player is rewarded with a small amount of XP, if at least 6 hours has passed since last time the player was rewarded.
+
 #### Soapy Water
 
 Soapy Water is produced by dissolving soap in Fresh Water in a [Cooking Pot](Cooking-Pot). Soap is partially consumed, 1oz per 500 mB of Fresh Water.
