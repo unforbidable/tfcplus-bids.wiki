@@ -30,7 +30,7 @@ Soap can be used by player by right clicking Fresh Water or a Barrel of Fresh Wa
 
 Soapy Water is produced by dissolving soap in Fresh Water in a [Cooking Pot](Cooking-Pot). Soap is partially consumed, 1oz per 500 mB of Fresh Water.
 
-Soapy Water can be used to wash freshly cut [Wool](Textile#wool) before it is processed. Rinsing wool that has been washed in Soapy Water is instantaneous and consumes less water, as opposed to soaking fresh wool.
+Soapy Water can be used to wash freshly cut [Wool](Textile#wool) before it is processed. Rinsing wool that has been washed in Soapy Water is instantaneous and consumes less water, as opposed to soaking freshly cut wool, which takes several hours.
 
 ### Notes
 
