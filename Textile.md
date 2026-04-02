@@ -56,7 +56,7 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 
 | Step | Output |
 |---|---|
-| _Coming soon!_ Soak wool in boiling [Soapy Water](Soap#soapy-water) in a [Cooking Pot](Cooking-Pot) to wash it | Washed Wool |
+| Soak wool in boiling [Soapy Water](Soap#soapy-water) in a [Cooking Pot](Cooking-Pot) to wash it | Washed Wool |
 | Soak wool in [Fresh Water](Soaking-Surface) to rinse it | Rinsed Wool |
 | Dry rinsed wool on a [Drying Rack](Drying-Rack) | Dried Wool |
 | Right-click to open up fibers inside wool locks | Coarse Wool Fibers |
