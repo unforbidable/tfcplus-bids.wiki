@@ -24,11 +24,13 @@ Other amounts are possible as long as long a container exists that can provide t
 
 Cook the mixture of Tallow and Wood Ash Lye in a [Cooking Pot](Cooking-Pot) with LOW heat for about 3 hours to make liquid Soap.
 
-At last the heat from the [Cooking Pot](Cooking-Pot) and allow the liquid soap to solidify, producing a bar of soap.
+At last, remove the heat source from the [Cooking Pot](Cooking-Pot) and allow the liquid soap to solidify, producing a bar of soap.
 
 ### Usage
 
-Soap can be used by player by right clicking Fresh Water or a Barrel of Fresh Water while sneaking. This action consumes 1 oz of Soap. In addition, the player is rewarded with a small amount of XP, if at least 6 hours has passed since last time the player was rewarded.
+Soap can be used by player by right clicking Fresh Water or a Barrel or a Large Vessel containing Fresh Water. 
+
+Using a Soap consumes 1 oz of weight. In addition, the player is rewarded with a small amount of XP, if at least 6 hours has passed since last time the player was rewarded.
 
 #### Soapy Water
 
