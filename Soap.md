@@ -8,7 +8,9 @@ Soap is made from [Tallow](Tallow) and Ash in a [Cooking Pot](Cooking-Pot) invol
 
 #### Wood Ash Lye
 
-First create Wood Ash Lye by soaking Ash in fresh water and leaving it for 24 hours. 500 mB of Fresh Water combined with 1 Ash produces 50 mB of Wood Ash Lye. A [Cooking Pot](Cooking-Pot) full of fresh water will create 500 mB Wood Ash Lye from 10 Ash.
+First make Weak Wood Ash Lye by soaking Ash in fresh water and leaving it for 24 hours. 500 mB of Fresh Water combined with 1 Ash produces 50 mB of Wood Ash Lye. A [Cooking Pot](Cooking-Pot) full of fresh water will create 500 mB Weak Wood Ash Lye from 10 Ash.
+
+Then boil Weak Wood Ash Lye in a [Cooking Pot](Cooking-Pot) without a lid to produce stronger, concentrated Wood Ash Lye, while reducing its volume by a half. Volume of 500 mB of Weak Wood Ash Lye becomes 250 mB of Wood Ash Lye.
 
 #### Tallow + Wood Ash Lye Mix
 
@@ -20,7 +22,9 @@ The amount of 20oz of [Tallow](Tallow) can also be melted, producing 1250 mB of 
 
 Other amounts are possible as long as long a container exists that can provide the needed volume of Wood Ash Lye, although as with other [Cooking Pot](Cooking-Pot) mixing recipes the very exact amount is not required.
 
-Cook the mixture of Tallow and Wood Ash Lye in a cooking pot with LOW heat for about 3 hours to make a bar of Soap.
+Cook the mixture of Tallow and Wood Ash Lye in a [Cooking Pot](Cooking-Pot) with LOW heat for about 3 hours to make liquid Soap.
+
+At last the heat from the [Cooking Pot](Cooking-Pot) and allow the liquid soap to solidify, producing a bar of soap.
 
 ### Usage
 
@@ -35,6 +39,7 @@ Soapy Water can be used to wash freshly cut [Wool](Textile#wool) before it is pr
 ### Notes
 
 * Wood Ash is generated in a [Firepit](Firepit#ash).
+* A bar of Soap can be remelted into liquid soap in a [Cooking Pot](Cooking-Pot).
 
 ### Future enhancements
 
