@@ -190,6 +190,7 @@ The ratio does not need to match exactly. This allows partial containers such as
 | Milk + Vinegar Mix 10 mB | Milk 9 mB | Vinegar 1 mB | n/a | Instant |
 | Goat Milk + Vinegar Mix 10 mB | Goat Milk 9 mB | Vinegar 1 mB | n/a | Instant |
 | Skimmed Milk + Vinegar Mix 10 mB | Skimmed Milk 9 mB | Vinegar 1 mB | n/a | Instant |
+| Tallow + Wood Ash Lye 9 mB | Tallow 5 mB | Wood Ash Lye 4 mB | n/a | Instant |
 
 ### About boiled and steamed status
 
