@@ -30,7 +30,7 @@ At last, remove the heat source from the [Cooking Pot](Cooking-Pot) and allow th
 
 #### Olive Oil + Weak Wood Ash Lye Mix
 
-__Coming Soon!__
+_Coming Soon!_
 
 ### Usage
 
