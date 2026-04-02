@@ -8,9 +8,11 @@ Soap is made from [Tallow](Tallow) and Ash in a [Cooking Pot](Cooking-Pot) invol
 
 #### Wood Ash Lye
 
-First make Weak Wood Ash Lye by soaking Ash in fresh water and leaving it for 24 hours. 500 mB of Fresh Water combined with 1 Ash produces 50 mB of Wood Ash Lye. A [Cooking Pot](Cooking-Pot) full of fresh water will create 500 mB Weak Wood Ash Lye from 10 Ash.
+Make Weak Wood Ash Lye by soaking Ash in Fresh Water and leaving it for 20 hours. Each 200 mB of Fresh Water and 1 Ash produces 200 mB of Weak Wood Ash Lye. A [Cooking Pot](Cooking-Pot) full of Fresh Water will make 5000 mB of Weak Wood Ash Lye consuming 25 Ash.
 
-Then boil Weak Wood Ash Lye in a [Cooking Pot](Cooking-Pot) without a lid to produce stronger, concentrated Wood Ash Lye, while reducing its volume by a half. Volume of 500 mB of Weak Wood Ash Lye becomes 250 mB of Wood Ash Lye.
+Boil Weak Wood Ash Lye in a [Cooking Pot](Cooking-Pot) without a lid to produce concentrated Wood Ash Lye, while reducing its volume by a half. I.e. 1000 mB of Weak Wood Ash Lye becomes 500 mB of Wood Ash Lye.
+
+Add a volume of Wood Ash Lye into a [Cooking Pot](Cooking-Pot) containing equal volume of Fresh Water to dilute the Wood Ash Lye, again producing double the volume of Weak Wood Ash Lye. I.e. 500 mB of Wood Ash Lye added into 500 mB of Fresh Water becomes 1000 mB of Weak Wood Ash Lye.
 
 #### Tallow + Wood Ash Lye Mix
 
