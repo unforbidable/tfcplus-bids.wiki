@@ -145,6 +145,7 @@ When making cheese, a non diary food item can be added for infusion as the input
 | Goat Cheese 16oz | Curdled Goat Milk 1000 mB | NONE | 8 hours |
 | Hard Cheese 16oz | Curdled Skimmed Milk 1000 mB | NONE | 8 hours |
 | Tallow 16oz | Tallow 1000 mB | NONE | 1 hour |
+| Soap 16oz | Tallow + Wood Ash Lye 1000 mB | LOW | 3 hour |
 
 #### Melting
 
