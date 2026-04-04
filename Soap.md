@@ -42,7 +42,7 @@ At last, remove the heat source from the [Cooking Pot](Cooking-Pot) and allow th
 
 #### Uncured Soap
 
-Uncured Soap represents soap made from liquid ingredients such as Olive Oil, which is not suitable to be used directly by the player.
+Uncured Soap represents soap made using liquid fats such as Olive Oil, which is not suitable to be used directly by the player.
 
 Currently there is no way to cure Uncured Soap.
 
