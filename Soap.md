@@ -14,7 +14,7 @@ Boil Weak Wood Ash Lye in a [Cooking Pot](Cooking-Pot) without a lid to produce 
 
 Add a volume of Wood Ash Lye into a [Cooking Pot](Cooking-Pot) containing equal volume of Fresh Water to dilute the Wood Ash Lye, again producing double the volume of Weak Wood Ash Lye. I.e. 500 mB of Wood Ash Lye added into 500 mB of Fresh Water becomes 1000 mB of Weak Wood Ash Lye.
 
-#### Tallow + Wood Ash Lye Mix
+#### Soap From Solid Ingredients
 
 Melt [Tallow](Tallow) in a [Cooking Pot](Cooking-Pot) over a fire, then add appropriate amount of Wood Ash Lye. The required ratio is 5 parts Tallow and 4 parts Wood Ash Lye. 
 
@@ -28,27 +28,43 @@ Cook the mixture of Tallow and Wood Ash Lye in a [Cooking Pot](Cooking-Pot) with
 
 At last, remove the heat source from the [Cooking Pot](Cooking-Pot) and allow the liquid soap to solidify, producing a bar of soap.
 
-#### Olive Oil + Weak Wood Ash Lye Mix
+#### Soap From Liquid Ingredient
 
-_Coming Soon!_
+Put Olive Oil in a [Cooking Pot](Cooking-Pot) over a fire, then add appropriate amount of Weak Wood Ash Lye. The required ratio is 4 parts Olive Oil and 1 part Weak Wood Ash Lye. 
+
+When 2000 mB of Olive Oil is added into a [Cooking Pot](Cooking-Pot) a [Large Bowl](Large-Bowl) can be used to deliver the required amount of Weak Wood Ash Lye.
+
+Other amounts are possible as long as long a container exists that can provide the needed volume of Weak Wood Ash Lye, although as with other [Cooking Pot](Cooking-Pot) mixing recipes the very exact amount is not required.
+
+Cook the mixture of Olive Oil and Weak Wood Ash Lye in a [Cooking Pot](Cooking-Pot) with LOW heat for about 5 hours to make liquid Uncured Soap.
+
+At last, remove the heat source from the [Cooking Pot](Cooking-Pot) and allow the liquid soap to solidify, producing a bar of Uncured Soap.
+
+#### Uncured Soap
+
+Uncured Soap represents soap made from liquid ingredients such as Olive Oil, which is not suitable to be used directly by the player.
+
+Currently there is no way to cure Uncured Soap.
 
 ### Usage
 
-Soap can be used by player by right clicking Fresh Water or a Barrel or a Large Vessel containing Fresh Water. 
+Soap can be used directly by player by right clicking Fresh Water or a Barrel or a Large Vessel containing Fresh Water. 
 
 Using a Soap consumes 1 oz of weight. In addition, the player is rewarded with a small amount of XP, if at least 6 hours has passed since last time the player was rewarded.
 
+Uncured soap cannot be used directly by the player.
+
 #### Soapy Water
 
-Soapy Water is produced by dissolving soap in Fresh Water in a [Cooking Pot](Cooking-Pot). Soap is partially consumed, 1oz per 500 mB of Fresh Water.
+Soapy Water is produced by dissolving Soap or Uncured Soap in Fresh Water in a [Cooking Pot](Cooking-Pot). Soap is partially consumed, 1 oz per 500 mB of Fresh Water, and in case of Uncured Soap, 2 oz per 500 mB.
 
 Soapy Water can be used to wash freshly cut [Wool](Textile#wool) before it is processed. Rinsing wool that has been washed in Soapy Water is instantaneous and consumes less water, as opposed to soaking freshly cut wool, which takes several hours.
 
 ### Notes
 
 * Wood Ash is generated in a [Firepit](Firepit#ash).
-* A bar of Soap can be remelted into liquid soap in a [Cooking Pot](Cooking-Pot).
 
 ### Future enhancements
 
 * Clothes made from textile fabrics can be washed in Soapy Water to improve their durability slightly.
+* Adding components to liquid soap will be possible to receive additional XP reward when used.
