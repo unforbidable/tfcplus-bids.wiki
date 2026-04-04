@@ -4,7 +4,7 @@ Soap is a substance used for washing material, especially wool before its proces
 
 ### Recipes
 
-Soap is made from [Tallow](Tallow) and Ash in a [Cooking Pot](Cooking-Pot) involving several steps.
+Soap is made from fats and ash in a involving several steps.
 
 #### Wood Ash Lye
 
@@ -14,7 +14,7 @@ Boil Weak Wood Ash Lye in a [Cooking Pot](Cooking-Pot) without a lid to produce 
 
 Add a volume of Wood Ash Lye into a [Cooking Pot](Cooking-Pot) containing equal volume of Fresh Water to dilute the Wood Ash Lye, again producing double the volume of Weak Wood Ash Lye. I.e. 500 mB of Wood Ash Lye added into 500 mB of Fresh Water becomes 1000 mB of Weak Wood Ash Lye.
 
-#### Soap From Solid Ingredients
+#### Solid Fats
 
 Melt [Tallow](Tallow) in a [Cooking Pot](Cooking-Pot) over a fire, then add appropriate amount of Wood Ash Lye. The required ratio is 5 parts Tallow and 4 parts Wood Ash Lye. 
 
@@ -28,7 +28,7 @@ Cook the mixture of Tallow and Wood Ash Lye in a [Cooking Pot](Cooking-Pot) with
 
 At last, remove the heat source from the [Cooking Pot](Cooking-Pot) and allow the liquid soap to solidify, producing a bar of soap.
 
-#### Soap From Liquid Ingredient
+#### Liquid Fats
 
 Put Olive Oil in a [Cooking Pot](Cooking-Pot) over a fire, then add appropriate amount of Weak Wood Ash Lye. The required ratio is 4 parts Olive Oil and 1 part Weak Wood Ash Lye. 
 
