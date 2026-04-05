@@ -26,7 +26,7 @@ Environmental conditions can be adjusted the player in the following ways:
 
 Rain causes humidity to raise to 100 even indoors, so a fire source is usually needed to continue drying during rain.
 
-Some recipes require items to be soaked in  rain. The rainfall value is considered when determining the amount of soaking that occurs during rain.
+Some recipes require items to be dampened in  rain. The rainfall value is considered when determining the amount of rainfall that occurs during rain.
 
 ### Recipes
 
