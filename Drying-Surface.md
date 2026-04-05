@@ -15,6 +15,7 @@ Items are processed according to the conditions of the environment specified by 
 * Exposure to rain
 * Temperature
 * Time of day
+* Rainfall
 
 When environmental conditions change and no longer meet the requirements, the processing can either be paused or cancelled, or depending on each recipe.
 
@@ -22,8 +23,16 @@ In extreme cases, items can get ruined.
 
 Environmental conditions can be adjusted the player in the following ways:
 
-* Proximity to fire source enhances temperature and reduces humidity.
+* Proximity to fire source enhances temperature and greatly reduces effective humidity.
 * Roof above prevents exposure to rain and direct sunlight.
 
+Rain causes humidity to raise to 100 even indoors, so a fire source is always needed to continue drying during rain.
 
+Some recipes require items to be soaked in  rain. The rainfall value is considered when determining the amount of soaking that occurs during rain.
+
+### Recipes
+
+#### Mud bricks
+
+Mud bricks are dryed in 2 stages, first one their back, then on their side. 
 
