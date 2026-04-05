@@ -101,6 +101,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Sawmill](Sawmill)
 * [Bow Shaft](Bow-Shaft)
 * [Soap](Soap)
+* [Drying Surface](Drying-Surface)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
