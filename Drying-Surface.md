@@ -51,7 +51,7 @@ Rain can pause or revert progress, including reverting to stage 1.
 
 #### Retting plants
 
-Retting plants requires repeated soaking in rain. Progress occurs during and after rain while the plant is damp.
+Retting plants requires repeated dampening by rain. Progress occurs during and after rain while the plant is damp.
 
 #### Drying plants
 
