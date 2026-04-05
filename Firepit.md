@@ -57,6 +57,8 @@ When enabled, creating a firepit the classic way, by using a fire starter and st
 
 * Firepit can accept fuel and kindling from other mods, however one of the predefined taste profiles needs to be used.
 * By default, TFC logs and chopped logs are not a valid fuel for the new Firepit, although this can be changed in the configuration.
+* Instead of fire particles, a scaled fire block that reflects the current temp is rendered on top of the firepit.
+* Light provided by the firepit changes dynamically and reflects the current temp.
 
 ### Future Features
 
