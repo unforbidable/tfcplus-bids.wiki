@@ -34,5 +34,15 @@ Some recipes require items to be soaked in  rain. The rainfall value is consider
 
 #### Mud bricks
 
-Mud bricks are dryed in 2 stages, first one their back, then on their side. 
+Mud bricks are dryed in 2 stages, first on their back, then on their side with the following conditions:
+
+* Direct sunlight pauses the process
+* Rain can pause, revert or reset progress, including reverting to stage 1
+* Low humidity
+
+### Retting plants
+
+Retting plants requires repeated soaking in rain, with most progress occuring after rain when the plant is soaked until it dries out.
+
+
 
