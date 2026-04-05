@@ -35,7 +35,7 @@ Recipe parameters:
 * Output item 
 * Surface block
 * Requires dry
-* Requires damp
+* Requires wet
 * Requires warm
 * Requires freezing
 * Requires roof
