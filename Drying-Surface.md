@@ -20,7 +20,7 @@ When environmental conditions change and no longer meet the requirements, the pr
 
 In extreme cases, items can get ruined.
 
-Environmental conditions can be adjusted the player in the following ways:
+Environmental conditions can be adjusted by the player in the following ways:
 
 * Proximity to fire source enhances temperature and greatly reduces effective humidity.
 * Roof above prevents exposure to rain, but slightly reduces drying speed.
@@ -29,7 +29,7 @@ Rain causes humidity to raise to 100 even indoors, so a fire source is usually n
 
 Some recipes require items to be dampened in  rain. The rainfall value is considered when determining the amount of rainfall that occurs during rain.
 
-Lack of cover speeds up drying during the day due to breeze and exposure to direct sunlight, but presents a risk of rain.
+Lack of cover speeds up drying during the day due to exposure to direct sunlight, but presents a risk of rain.
 
 Airflow is important for drying and certain measure of open space is expected. Specifically, there needs to be at least 3 blocks of air (or air-like blocks) in any of 2 direcrions and 8 in all directions combined.
 
