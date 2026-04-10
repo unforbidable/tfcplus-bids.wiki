@@ -42,7 +42,11 @@ The speed of drying is very dependant on the environment in the following ways:
 
 |Input|Output|Notes|
 |---|---|---|
-||||
+|Bark Fiber|Coarse Bark Fiber||
+|Rinsed Sisal Fiber|Coarse Sisal Fiber||
+|Jute Fiber|Coarse Jute Fiber||
+|Retted Flax Stalk|Dried Flax Stalk||
+|Washed Wool|Dried Wool||
 
 ### Drying clothes
 
