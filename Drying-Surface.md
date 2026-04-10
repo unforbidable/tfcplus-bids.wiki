@@ -14,6 +14,7 @@ Items are processed according to the conditions of the environment specified by 
 * Exposure to rain and sunlight
 * Temperature
 * Rainfall
+* Airflow
 
 When environmental conditions change and no longer meet the requirements, the processing can either be paused or cancelled, or depending on each recipe.
 
@@ -29,6 +30,8 @@ Rain causes humidity to raise to 100 even indoors, so a fire source is usually n
 Some recipes require items to be dampened in  rain. The rainfall value is considered when determining the amount of rainfall that occurs during rain.
 
 Lack of cover speeds up drying during the day due to breeze and exposure to direct sunlight, but presents a risk of rain.
+
+Airflow is important for drying and certain measure of open space is expected. Specifically, there needs to be at least 3 blocks of air (or air-like blocks) in any of 2 direcrions and 8 in all directions combined.
 
 #### Mud bricks
 
