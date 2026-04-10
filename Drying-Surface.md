@@ -28,7 +28,7 @@ Rain causes humidity to raise to 100 even indoors, so a fire source is usually n
 
 Some recipes require items to be dampened in  rain. The rainfall value is considered when determining the amount of rainfall that occurs during rain.
 
-Lack of cover speeds up drying during the day due to exposure to direct sunlight.
+Lack of cover speeds up drying during the day due to breeze and exposure to direct sunlight, but presents a risk of rain.
 
 #### Mud bricks
 
@@ -48,4 +48,6 @@ Drying plants is paused during and after rain, while the plant is damp.
 
 Drying damp clothes is possible when just placed on the ground, and they will get wet if rained on.
 
+### Notes
 
+* Drying Surface is suitable for retting plants, but less ideal for drying than [Drying Rack](Drying-Rack).
