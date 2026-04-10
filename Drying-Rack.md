@@ -40,6 +40,8 @@ The speed of drying is very dependant on the environment in the following ways:
 * A nearby fire reduces humidity, and enables drying during rain and speeds up drying in areas with high humidity.
 * Cover reduces drying speed slightly.
 
+### Recipes
+
 |Input|Output|Notes|
 |---|---|---|
 |Bark Fiber|Coarse Bark Fiber||
