@@ -37,8 +37,12 @@ The speed of drying is very dependant on the environment in the following ways:
 * The lower humidity, the faster drying
 * If not covered during rain, items get damp and drying is paused, even after the rain stops, until the rain water dries off.
 * If covered during rain, the humidity is 100%, and drying is paused.
-* A nearby fire reduces humidity, and enables drying druing rain and areas with high humidity.
+* A nearby fire reduces humidity, and enables drying during rain and speeds up drying in areas with high humidity.
 * Cover reduces drying speed slightly.
+
+|Input|Output|Notes|
+|---|---|---|
+||||
 
 ### Drying clothes
 
@@ -54,3 +58,4 @@ Food is dried over time, and retains partial drying progress when removed, round
 
 * Drying Rack can support drying recipes from other mods.
 * Drying Rack can support tying equipment from other mods.
+* Many items can also be dried on a [Drying Surface](Drying-Surface) but it is less efficient.
