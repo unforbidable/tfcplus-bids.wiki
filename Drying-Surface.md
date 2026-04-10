@@ -22,26 +22,13 @@ In extreme cases, items can get ruined.
 Environmental conditions can be adjusted the player in the following ways:
 
 * Proximity to fire source enhances temperature and greatly reduces effective humidity.
-* Roof above prevents exposure to rain.
+* Roof above prevents exposure to rain, but slightly reduces drying speed.
 
 Rain causes humidity to raise to 100 even indoors, so a fire source is usually needed to continue drying during rain.
 
 Some recipes require items to be dampened in  rain. The rainfall value is considered when determining the amount of rainfall that occurs during rain.
 
-### Recipes
-
-Recipe parameters:
-* Input item
-* Output item 
-* Surface block
-* Requires dry
-* Requires wet
-* Requires warm
-* Requires freezing
-* Requires roof
-* Ruined when damp
-* Ruins into item
-* Dampness capacity
+Lack of cover speeds up drying during warm days.
 
 #### Mud bricks
 
@@ -57,4 +44,6 @@ Retting plants requires repeated dampening by rain. Progress occurs during and a
 
 Drying plants is paused during and after rain, while the plant is damp.
 
+#### Drying clothes
 
+Drying damp clothes is possible when just placed on the ground, and they will get wet if rained on.
