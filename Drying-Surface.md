@@ -48,6 +48,20 @@ Drying plants is paused during and after rain, while the plant is damp.
 
 Drying damp clothes is possible when just placed on the ground, and they will get wet if rained on.
 
+### Recipes
+
+|Input|Output|Requirements|Notes|
+|---|---|---|---|
+|Uncured Soap|Soap|Dry + Cover||
+|Wet Mud Brick|Drying Mud Brick|Dry||
+|Drying Mud Brick|Mud Brick|Dry||
+|Flax Stalk|Retted Flax Stalk|Wet + Warm||
+|Retted Flax Stalk|Dried Flax Stalk|Dry||
+
+Right click Drying Mud Brick to turn them on their side and begin the second stage drying.
+
+Once Flax stalk finished retting and becomes Retted Flax Stalk, it will begin drying, without need for player interaction, as soon as the coditions are met.
+
 ### Notes
 
 * Drying Surface is suitable for retting plants, but less ideal for drying than [Drying Rack](Drying-Rack).
