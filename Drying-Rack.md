@@ -22,7 +22,7 @@ Simple drying rack can be constructed by placing 2 pole between two solid vertic
 
 ### Usage
 
-Drying Rack can be used for curing [Bark Fiber Strips](Bark-Fiber) and drying meat, cheese and seaweed.
+Drying Rack can be used for drying items and drying meat, cheese and seaweed.
 
 Right click a section of the Drying Rack while holding an item that can be dried in your hand to place it. Up to 4 items can be placed on one section of the Drying Rack.
 
@@ -30,8 +30,27 @@ Depending on the item being placed, a piece of tying equipment might be needed. 
 
 Right click a section of the Drying Rack with an empty hand to retrieve an item being dried. 
 
+### Drying
+
+The speed of drying is very dependant on the environment in the following ways:
+
+* The lower humidity, the faster drying
+* If not covered during rain, items get damp and drying is paused, even after the rain stops, until the rain water dries off.
+* If covered during rain, the humidity is 100%, and drying is paused.
+* A nearby fire reduces humidity, and enables drying druing rain and areas with high humidity.
+* Cover reduces drying speed slightly.
+
+### Drying clothes
+
+Damp clothes can be dried on a drying rack, and they will get damp if rained on.
+
+### Drying food
+
+Drying food takes 12 in game hours, compared to 4 ours in TFC, to simulate reality more closely.
+
+Food is dried over time, and retains partial drying progress when removed, rounded down to 1/4, 1/2 or 3/4. This is due to TFC drying values precision.
+
 ### Notes
 
 * Drying Rack can support drying recipes from other mods.
 * Drying Rack can support tying equipment from other mods.
-* Drying meat and cheese takes 12 in game hours, compared to 4 ours in TFC, to simulate reality more closely.
