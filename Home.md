@@ -103,6 +103,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Soap](Soap)
 * [Drying Surface](Drying-Surface)
 * [Smoke House](Smoke-House)
+* [Edible Seeds](Edible-Seeds)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
