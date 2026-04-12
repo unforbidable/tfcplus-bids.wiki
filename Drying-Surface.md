@@ -1,6 +1,6 @@
 ### Description
 
-Drying surface allows items to be processed naturally without player interaction over a period of time.
+Drying surface allows items to be processed naturally without player interaction over a period of time by the effects of the environment.
 
 ### Construction
 
@@ -16,9 +16,7 @@ Items are processed according to the conditions of the environment specified by 
 * Rainfall
 * Airflow
 
-When environmental conditions change and no longer meet the requirements, the processing can either be paused or cancelled, or depending on each recipe.
-
-In extreme cases, items can get ruined.
+When environmental conditions change and no longer meet the requirements, the processing can either be paused or depending on each recipe, in extreme cases, items can get ruined.
 
 Environmental conditions can be adjusted by the player in the following ways:
 
@@ -31,7 +29,7 @@ Some recipes require items to be dampened in  rain. The rainfall value is consid
 
 Lack of cover speeds up drying during the day due to exposure to direct sunlight, but presents a risk of rain.
 
-Airflow is important for drying and certain measure of open space is expected. Specifically, there needs to be at least 3 blocks of air (or air-like blocks) in any of 2 direcrions and 8 in all directions combined.
+Airflow is important for drying and certain measure of open space is expected. Specifically, there needs to be at least 1 block of air.
 
 #### Mud bricks
 
