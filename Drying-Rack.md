@@ -60,8 +60,13 @@ Drying food takes 12 in game hours, compared to 4 ours in TFC, to simulate reali
 
 Food is dried over time, and retains partial drying progress when removed, rounded down to 1/4, 1/2 or 3/4. This is due to TFC drying values precision.
 
+### Smoking food
+
+_Coming soon!_
+
 ### Notes
 
 * Drying Rack can support drying recipes from other mods.
 * Drying Rack can support tying equipment from other mods.
 * Many items can also be dried on a [Drying Surface](Drying-Surface) but it is less efficient.
+* Drying rack is part of [Smoke House](Smoke-House) structure used for cold smoking.
