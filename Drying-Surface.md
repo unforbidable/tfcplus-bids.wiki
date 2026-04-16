@@ -66,3 +66,4 @@ Once Flax stalk finished retting and becomes Retted Flax Stalk, it will begin dr
 ### Notes
 
 * Drying Surface is suitable for retting plants, but less ideal for drying than [Drying Rack](Drying-Rack).
+* Soil surfaces make items easier to become wet during rain and non-soil surfaces make items easier to reduce their wetness.
