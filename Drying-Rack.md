@@ -4,15 +4,13 @@ Drying rack is a construct that can be used for drying various items.
 
 ### Recipe
 
-Combine two poles and two pieces of string, sinew, or [Bark Cordage](Bark-Fiber) to create a Drying Rack.
+Drying Rack block can no longer be crafted. Instead, it is placed directly in the world using poles and cordage.
 
-![DryingRack](https://user-images.githubusercontent.com/14938119/184512145-d3dfa3f5-49ce-4f9e-bce1-cf821b47f494.png)
+### Construction
 
-### Placement
+Drying Rack needs to be placed between two solid block, which are no more than 3 blocks apart. You will need 2 poles for every block of air between those two block and for Drying Rack size of 2 or longer, also 2 pieces of cordage for every block.
 
-Drying Rack needs to be placed between two solid block, which are no more than 3 blocks apart. You will need one Drying Rack item for every block of air between those two block. 
-
-Place a Drying Rack against the side of a block, holding a large enough stack in your hand, the Drying Rack will extend automatically to close the gap all the way to the opposite block.
+Right-click a side of a block, holding a large enough stack of poles in your hand, and cordage on your hot bar, the Drying Rack will extend automatically to close the gap all the way to the opposite block.
 
 If one segment of the Drying Rack is broken, or either of the two blocks holding it, the whole Drying Rack will collapse.
 
@@ -32,13 +30,16 @@ Right click a section of the Drying Rack with an empty hand to retrieve an item 
 
 ### Drying
 
-The speed of drying is very dependant on the environment in the following ways:
+The speed of drying is very dependent on the environment in the following ways:
 
 * The lower humidity, the faster drying
 * If not covered during rain, items get damp and drying is paused, even after the rain stops, until the rain water dries off.
 * If covered during rain, the humidity is 100%, and drying is paused.
 * A nearby fire reduces humidity, and enables drying during rain and speeds up drying in areas with high humidity.
 * Cover reduces drying speed slightly.
+* Certain airflow is required.
+
+See [Drying Surface](Drying-Surface) for detailed description of the drying process.
 
 ### Recipes
 
