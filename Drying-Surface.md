@@ -33,9 +33,9 @@ Airflow is important for drying and certain measure of open space is expected. S
 
 #### Mud bricks
 
-Mud bricks are dryed in 2 stages - first on their belly, then on their side.
+Mud bricks are dried in 2 stages - first on their belly, then on their side. Once the first stage is finished, activate the second stage by picking the drying mud brick up and placing it again, or by simply right-clicking it.
 
-Rain can pause or revert progress, including reverting to stage 1.
+Extensive rain can ruin a drying mud brick, revering it back into mud. Dry climate or cover is advised for drying mud bricks.
 
 #### Retting plants
 
@@ -44,6 +44,8 @@ Retting plants requires repeated dampening by rain. Progress occurs during and a
 #### Drying plants
 
 Drying plants is paused during and after rain, while the plant is damp.
+
+Plants that finish the retting process will automatically start drying as soon as the drying conditions are met.
 
 #### Drying clothes
 
@@ -54,16 +56,12 @@ Drying damp clothes is possible when just placed on the ground, and they will ge
 |Input|Output|Requirements|Notes|
 |---|---|---|---|
 |Uncured Soap|Soap|Dry + Cover||
-|Wet Mud Brick|Drying Mud Brick|Dry||
-|Drying Mud Brick|Mud Brick|Dry||
+|Wet Mud Brick|Drying Mud Brick|Dry|Destroyed in rain|
+|Drying Mud Brick|Mud Brick|Dry|Destroyed in rain|
 |Flax Stalk|Retted Flax Stalk|Wet + Warm||
 |Retted Flax Stalk|Dried Flax Stalk|Dry||
-
-Right click Drying Mud Brick to turn them on their side and begin the second stage drying.
-
-Once Flax stalk finished retting and becomes Retted Flax Stalk, it will begin drying, without need for player interaction, as soon as the coditions are met.
 
 ### Notes
 
 * Drying Surface is suitable for retting plants, but less ideal for drying than [Drying Rack](Drying-Rack).
-* Soil surfaces make items easier to become wet during rain and non-soil surfaces make items easier to reduce their wetness.
+* Soil surfaces make items easier to become wet during rain and non-soil surfaces make items easier to loose their wetness after rain.
