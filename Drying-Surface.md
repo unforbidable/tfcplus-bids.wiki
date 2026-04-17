@@ -29,7 +29,9 @@ Some recipes require items to be dampened in  rain. The rainfall value is consid
 
 Lack of cover speeds up drying during the day due to exposure to direct sunlight, but presents a risk of rain.
 
-Airflow is important for drying and certain measure of open space is expected. Specifically, there needs to be at least 1 block of air.
+Airflow is important for drying and certain measure of open space is expected. Specifically, there needs to be at least 1 non-solid block above for any airflow to begin with. For maximum airflow, a sufficient number of non-solid blocks is required the sides combined. Chimney is considered a non-solid block, however a roof block is not.
+
+Specifically, each side contributes to airflow `n*(n+1)/2`, where `n` is the furthest consecutive non-solid block, up to the total of 10. For example, 4 non-solid blocks in any direction ensure maximum air flow.
 
 #### Mud bricks
 
