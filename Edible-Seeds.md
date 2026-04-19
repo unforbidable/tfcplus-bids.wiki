@@ -12,3 +12,6 @@ Flax seeds can be pressed into Flax Seed Oil.
 
 Flax Seed Oil can be used as fuel in [Clay Lamp](Clay-Lamp).
 
+### Notes
+
+* Flax Seed is commonly referred to as Linseed.
