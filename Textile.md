@@ -44,6 +44,8 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 | Right-click stalks to scutch them by hand or on a [Surface](Processing-Surface) using a [Scutching Knife](Scutching-Knife) | Coarse Flax Fibers |
 | (Optional) Use a [Heckle](Heckle) to split and align coarse fibers | Refined Flax Fibers |
 
+Refining Flax with a knife produces Flax Stalks as well as edible [Flax Seeds](Edible-Seeds#Flax).
+
 ### Cotton
 
 | Step | Output |
