@@ -83,6 +83,9 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Woodworking](Woodworking)
 * [Wooden Mallet](Wooden-Mallet)
 * [Scutching Knife](Scutching-Knife)
+* [Soap](Soap)
+* [Drying Surface](Drying-Surface)
+* [Edible Seeds](Edible-Seeds)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
