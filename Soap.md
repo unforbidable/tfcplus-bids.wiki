@@ -40,11 +40,13 @@ Cook the mixture of Olive Oil and Weak Wood Ash Lye in a [Cooking Pot](Cooking-P
 
 At last, remove the heat source from the [Cooking Pot](Cooking-Pot) and allow the liquid soap to solidify, producing a bar of Uncured Soap.
 
+[Fish Oil](Fish-Oil) and [Linseed Oil](Edible-Seeds#Linserd) can be also be used to make Uncured Soap.
+
 #### Uncured Soap
 
 Uncured Soap represents soap made using liquid fats such as Olive Oil, which is not suitable to be used directly by the player.
 
-Currently there is no way to cure Uncured Soap.
+Uncured Soap can be cured by placing on [Drying Surface](Drying-Surface) in shade and leaving it for severals days to dry.
 
 ### Usage
 
