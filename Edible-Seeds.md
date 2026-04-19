@@ -4,7 +4,7 @@ Edible seeds represent non-cereal seeds of certain plants that are separated fro
 
 ### Flax
 
-Craft flax with a knife to acquire [Flax Stalk](Textiles#Flax) and Flax Seeds.
+Craft flax with a knife to acquire [Flax Stalk](Textile#Flax) and Flax Seeds.
 
 Flax seeds can be consumed directly as Protein, or added into various meals.
 
