@@ -2,14 +2,13 @@
 
 Edible seeds represent non-cereal seeds of certain plants that are separated from mature plant by refining or threshing that can be consumed or otherwise processed.
 
-### Recipe
+### Flax
 
 Craft flax with a knife to acquire [Flax Stalk](Textiles#Flax) and Flax Seeds.
-
-### Usage
 
 Flax seeds can be consumed directly as Protein, or added into various meals.
 
 Flax seeds can be pressed into Flax Seed Oil.
 
 Flax Seed Oil can be used as fuel in [Clay Lamp](Clay-Lamp).
+
