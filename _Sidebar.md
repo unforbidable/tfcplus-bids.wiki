@@ -32,7 +32,8 @@ Food -
 [Pemmican](Tallow#Pemmican),
 [Bamboo Shoots](Bamboo-Shoots),
 [Unshaped Dough](Unshaped-Dough),
-[Butter](Butter)
+[Butter](Butter),
+[Linseed](Edible-Seeds#Flax)
 
 Devices - 
 [Clay Crucible](Crucible),
@@ -57,14 +58,16 @@ Devices -
 [More Kilns](Kiln),
 [Processing Surface](Processing-Surface),
 [Decorative Surface](Decorative-Surface),
-[Soaking Surface](Soaking-Surface)
+[Soaking Surface](Soaking-Surface),
+[Drying Surface](Drying-Surface)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
 [Shot Glass](Drinking-Glass),
 [Glass Jug](Drinking-Glass),
 [Clay Mug](Clay-Mug),
-[Birch Bark Cup](Birch-Bark-Sheet)
+[Birch Bark Cup](Birch-Bark-Sheet),
+[Pail](Pail)
 
 Building Blocks - 
 [Mud Brick Chimney](Mud-brick-Chimney),
@@ -101,7 +104,10 @@ Materials -
 [Board](Woodworkings#board),
 [Shaft](Woodworkings#shaft),
 [Wooden Comb Paddle](Card#wooden-comb-paddle),
-[Bone Knife Blade](Heckle#bone-knife-blade)
+[Bone Knife Blade](Heckle#bone-knife-blade),
+[Wood Ash Lye](Soap#wood-ash-lye),
+[Soap](Soap),
+[Linseed Oil](Edible-Seeds#flax)
 
 World Gen -
 [Aquifer](Aquifer),
