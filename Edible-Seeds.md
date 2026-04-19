@@ -14,4 +14,4 @@ Flax Seed Oil can be used as fuel in [Clay Lamp](Clay-Lamp).
 
 ### Notes
 
-* Flax Seed is commonly referred to as Linseed.
+* Flax Seed and Flax Seed Oil are commonly referred to as Linseed and Linseed Oil.
