@@ -67,4 +67,6 @@ Refining Flax with a knife produces Flax Stalks as well as edible [Flax Seeds](E
 ### Notes
 
 * Coarse and refined or smooth fibers can be spun using a [Spindle](Spindle) into strings, yarn, [Twine](Twine) or cords.
+* [Drying Surface](Drying-Surface) can be used instead of [Drying Rack](Drying-Rack) to dry plants and fibers.
+* [Drying Surface](Drying-Surface) can be used instead of [Soaking Surface](Soaking-Surface) to ret plants, as long as while the environment is wet.
 
