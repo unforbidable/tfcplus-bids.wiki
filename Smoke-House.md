@@ -24,5 +24,5 @@ Cold smoked food has the same rate of decay as smoked meat, but the decay proces
 
 ### Notes
 
-* Food drying is diable in the Smoke House due to lack of airflow.
+* Food drying is diabled in the Smoke House due to lack of airflow.
 * Only new [Firepit](Firepit) can be used to smoke food in the Smoke House.
