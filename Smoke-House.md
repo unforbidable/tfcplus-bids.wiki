@@ -4,6 +4,18 @@ Smoke house is a multi block structure used for cold smoking food.
 
 ### Construction
 
+Smoke house is a loose structure requiring a number of drying racks to be setup in a specific way.
+
+A valid setup for a singular drying rack in a smoke house is as follows:
+
+* Solid block above and air below
+* Solid block to a side and air below and chimney below the air block
+* Firepit next to the chimney with solid block above and solid block on two of the three remaining sides.
+
+...
+
+
+
 Build a small chamber with the interior 2 blocks high, and 1-3 blocks wide in both directions. Place [Drying Racks](Drying-Rack) in the top row, wall to wall.
 
 Place one chimney block anywhere in the roof and another chimney block in the floor below it. 
