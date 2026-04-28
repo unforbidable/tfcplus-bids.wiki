@@ -53,8 +53,9 @@ Once completed, a masonry block is automatically converted to the target block, 
 | Corner | 0.25 | Place up or down, and rotate East, West, North or South |
 | Chimney | 0.75 | Not available for rough bricks and rough tiles |
 
-Material required refers to the multiplier, where 1 consumes the whole amount, i.e. 2 or 4, depending on the building material. The final value is rounded up. For example, if 2 mud bricks are needed to build a full block, and the plan for chimney requires 0.75, the resulting amount of 1.5 mud bricks is is rounded up, and 2 bricks will be needed to build a mud brick chimeny.
+Material required refers to the multiplier, where 1 consumes the whole amount, i.e. 2 or 4, depending on the building material. The final value is rounded up. For example, if 2 mud bricks are needed to build a full block, and the plan for chimney requires 0.75, the resulting amount of 1.5 mud bricks is is rounded up, and 2 bricks will be needed to build a mud brick chimney.
 
 ### Future features
 
-* Stove will be created from various materials using masonry
+* Stove will be created from various materials using masonry.
+* Some plans may require a certain level player skill.
