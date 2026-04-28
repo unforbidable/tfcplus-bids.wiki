@@ -104,6 +104,7 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 * [Sawmill](Sawmill)
 * [Bow Shaft](Bow-Shaft)
 * [Smoke House](Smoke-House)
+* [Masonry](Masonry)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
