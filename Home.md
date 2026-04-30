@@ -14,9 +14,9 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 
 [Configuration](Config)
 
-### Features
+### Content
 
-Features are sorted into several categories.
+Mod content is sorted into several categories.
 
 #### Blocks
 
