@@ -15,77 +15,103 @@ Specifically, among other things, this mod expands the Stone Age period of the g
 [Configuration](Config)
 
 ### Features
-* [Clay and Fireclay Crucible](Crucible)
-* [Ore Bits](Ore-Bits)
-* [Metal Blowpipe](Metal-Blowpipe)
-* [Drinking Glass, Shot Glass and Glass Jug](Drinking-Glass)
-* [Furnace](Furnace)
-* [Ceramic Pipe](Ceramic-Pipe)
+
+Features are sorted into several categories.
+
+#### Blocks
+
 * [Mud Brick Chimney](Mud-Brick-Chimney)
-* [Clay Mug](Clay-Mug)
-* [Drill](Drill)
-* [Quarry](Quarry)
 * [Rough Stone and Rough Stone Bricks](Rough-Stone)
-* [Adze](Adze)
-* [Stone and Wood Carving](Carving)
-* [Peeled Logs](Peeled-Log)
 * [Log Walls](Log-Wall)
+* [Wattle Trapdoor](Wattle-Trapdoor)
+* [Wattle Gate](Wattle-Gate)
+* [Aquifer](Aquifer)
+* [Palisade](Palisade)
+* [Fire Brick Chimney](Fire-Brick-Chimney)
+* [Rough Stone Fence](Rough-Stone-Fence)
+
+#### Devices
+
+* [Clay and Fireclay Crucible](Crucible)
+* [Furnace](Furnace)
+* [Quarry](Quarry)
+* [Stone and Wood Carving](Carving)
 * [Wood Pile](Wood-Pile)
 * [Firepit](Firepit)
-* [Kindling](Kindling)
-* [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
 * [Drying Rack](Drying-Rack)
-* [Bark](Bark)
-* [Firewood](Firewood)
 * [Chopping Block](Chopping-Block)
-* [Birch Bark Sheet](Birch-Bark-Sheet)
-* [Wattle Trapdoor](Wattle-Trapdoor)
 * [Trapping Pit](Trapping-Pit)
 * [Saddle Quern](Saddle-Quern)
-* [Coarse Flour](Coarse-Flour)
-* [Plug and Feather](Plug-and-Feather)
 * [Stone Press](Stone-Press)
 * [Clay Lamp](Clay-Lamp)
 * [Wall Hook](Wall-Hook)
-* [Aquifer](Aquifer)
-* [Bucket and Rope](Bucket-and-Rope)
-* [Large Bowl](Large-Bowl)
-* [Unfinished Anvil](Unfinished-Anvil)
 * [Cooking Pot](Cooking-Pot)
-* [Steaming Mesh](Steaming-Mesh)
-* [Fish Oil](Fish-Oil)
-* [More Milk](More-Milk)
 * [Cooking Prep](Cooking-Prep)
-* [More Crops](More-Crops)
-* [Tallow](Tallow)
 * [Axle Wall Bearing](Axle-Wall-Bearing)
 * [Screw Press](Screw-Press)
-* [Wattle Gate](Wattle-Gate)
-* [Palisade](Palisade)
 * [Straw Nest](Straw-Nest)
 * [More Kilns](Kiln)
-* [Fire Brick Chimney](Fire-Brick-Chimney)
-* [Unshaped Dough](Unshaped-Dough)
-* [Rough Stone Fence](Rough-Stone-Fence)
-* [Pail](Pail)
-* [Butter](Butter)
-* [Hand Axe](Hand-Axe)
-* [Composite Tools](Composite-Tools)
 * [Processing Surface](Processing-Surface)
 * [Decorative Surface](Decorative-Surface)
 * [Soaking Surface](Soaking-Surface)
-* [Textile](Textile)
+* [Drying Surface](Drying-Surface)
+
+#### Tools
+
+* [Metal Blowpipe](Metal-Blowpipe)
+* [Drill](Drill)
+* [Adze](Adze)
+* [Hand Axe](Hand-Axe)
+* [Composite Tools](Composite-Tools)
 * [Card](Card)
 * [Hackle](Hackle)
 * [Spindle](Spindle)
-* [Twine](Twine)
 * [Primitive Rope Maker](Primitive-Rope-Maker)
-* [Woodworking](Woodworking)
 * [Wooden Mallet](Wooden-Mallet)
 * [Scutching Knife](Scutching-Knife)
+
+#### Material
+
+* [Ore Bits](Ore-Bits)
+* [Ceramic Pipe](Ceramic-Pipe)
+* [Peeled Logs](Peeled-Log)
+* [Kindling](Kindling)
+* [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
+* [Bark](Bark)
+* [Firewood](Firewood)
+* [Birch Bark Sheet](Birch-Bark-Sheet)
+* [Plug and Feather](Plug-and-Feather)
+* [Unfinished Anvil](Unfinished-Anvil)
+* [Steaming Mesh](Steaming-Mesh)
+* [Textile](Textile)
+* [Twine](Twine)
 * [Soap](Soap)
-* [Drying Surface](Drying-Surface)
+
+#### Containers
+
+* [Drinking Glass, Shot Glass and Glass Jug](Drinking-Glass)
+* [Clay Mug](Clay-Mug)
+* [Bucket and Rope](Bucket-and-Rope)
+* [Large Bowl](Large-Bowl)
+* [Pail](Pail)
+
+#### Food
+
+* [Coarse Flour](Coarse-Flour)
+* [Tallow](Tallow)
+* [Unshaped Dough](Unshaped-Dough)
+* [Butter](Butter)
+* [Fish Oil](Fish-Oil)
+* [More Milk](More-Milk)
 * [Edible Seeds](Edible-Seeds)
+
+#### Plants
+
+* [More Crops](More-Crops)
+
+#### Crafting
+
+* [Woodworking](Woodworking)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
