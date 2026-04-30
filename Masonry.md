@@ -47,7 +47,7 @@ Once completed, a masonry block is automatically converted to the target block, 
 | Plan | Material required | Notes |
 |---|---|---|
 | Full block | 1 | |
-| Post block | 0.25 | |
+| Fence | 0.25 | |
 | Slab | 0.5 | Place up or down |
 | Stair | 0.75 | Place up or down, and rotate East, West, North or South |
 | Corner | 0.25 | Place up or down, and rotate East, West, North or South |
