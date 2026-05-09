@@ -131,6 +131,7 @@ Mod content is sorted into several categories.
 * [Bow Shaft](Bow-Shaft)
 * [Smoke House](Smoke-House)
 * [Masonry](Masonry)
+* [Hide](Hide)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
