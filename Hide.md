@@ -4,3 +4,11 @@ Hide (and Pelt) relpaces Rawhide (and Fur) as drops from butchered animals, whic
 
 ### Process
 
+
+
+#### Scraping
+
+#### Salting
+
+#### Drying
+
