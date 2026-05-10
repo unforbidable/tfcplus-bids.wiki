@@ -6,20 +6,30 @@ Hide (and Pelt) relpaces Rawhide (and Fur) as drops from butchered animals, whic
 
 Fresh animal hide decays rapidly and in doing so the yield of Rawhide and Fur is reduced. Each processing step reduces the decay rate.
 
+#### Soaking in lye (optional)
+
+Soak fresh hide in Weak Woodash Lye for several hours to significantly reduce the decay rate and make scraping easier. 
+
 #### Scraping
 
 Remove fleshy remains from the fresh hide using a scraping tool on a [Processing Surface](Processing-Surface).
+
+#### Dehairing (optional)
+
+Dehairing turns a pelt into hide by remaving hair.
+
+Hide needs to be soaked before the hairs can be removed.
 
 #### Salting
 
 Salt the clean hide by combining it with salt in the crafting grid, much like food is done.
 
-#### Soaking
+Then soak the salted hide in fresh water, allowing the salt to get into the material.
 
-Soak the salted hide in fresh water, allowing the salt to get into the material.
+#### Stretching
 
-#### Drying
+Place thw soaked hide on a Stretching Rack and let it dry for several hours.
 
-Dry the soaked hide.
+#### 
 
 
