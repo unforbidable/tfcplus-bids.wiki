@@ -38,18 +38,16 @@ Then place salted hide or fur in fresh water for a short time to allow the salt 
 
 Salting reduces the decay rate. Salting can be repeated any number of times with diminishing gain.
 
-#### Drying and stretching
-
-Place the hide on a Stretching Rack and let it dry for several hours.
-
-This part of the process is time consuming and a poorly preserved hide or pelt can partially spoil and in the end yield less Rawhide and Fur.
-
 #### Tanning
+
+Place scrapped hide into tannin for several hours to make tanned hide.
+
+Pelt needs to be dehaired first before it can be tanned.
 
 Finished rawhide needs to be soaked in fresh water first to became soft hide again.
 
-Pelr and finished fur needs to be dehaired first.
+#### Stretching
 
-Place hide into tannin for several hours to make tanned hide.
+Place the hide, pelt or tanned hide on a Stretching Rack and let it dry for several hours.
 
-Then place tanned hide on a stretching rack to make leather.
+This part of the process is time consuming and a poorly preserved hide or pelt can partially spoil and in the end yield less Rawhide and Fur.
