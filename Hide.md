@@ -38,7 +38,7 @@ Then place salted hide or fur in fresh water for a short time to allow the salt 
 
 Salting reduces the decay rate. Salting can be repeated any number of times with diminishing gain.
 
-#### Tanning
+#### Tanning (optional)
 
 Place scrapped hide into tannin for several hours to make tanned hide.
 
