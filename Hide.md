@@ -46,6 +46,10 @@ This part of the process is time consuming and a poorly preserved hide or pelt c
 
 #### Tanning
 
+Finished rawhide needs to be soaked in fresh water first to became soft hide again.
 
+Pelr and finished fur needs to be dehaired first.
 
+Place hide into tannin for several hours to make tanned hide.
 
+Then place tanned hide on a stretching rack to make leather.
