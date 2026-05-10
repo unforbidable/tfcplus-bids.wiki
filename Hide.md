@@ -42,8 +42,10 @@ Salting reduces the decay rate. Salting can be repeated any number of times with
 
 Place the hide on a Stretching Rack and let it dry for several hours.
 
-This part of the process is time consuming and a poorly preserved hide or pelt can partially spoil and yield less Rawhide and Fur.
+This part of the process is time consuming and a poorly preserved hide or pelt can partially spoil and in the end yield less Rawhide and Fur.
 
-#### 
+#### Tanning
+
+
 
 
