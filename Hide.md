@@ -30,7 +30,7 @@ The pelt needs to be soaked in fresh water or lye solution before its hair can b
 
 Dehairing has no effect on the decay rate.
 
-#### Salting (optional)
+#### Salting (optional, repeatable)
 
 Salt the clean hide or pelt by combining it with salt in the crafting grid, much like food is done.
 
@@ -46,8 +46,8 @@ Pelt needs to be dehaired first before it can be tanned.
 
 Finished rawhide needs to be soaked in fresh water first to became soft hide again.
 
-#### Stretching
+#### Drying
 
-Place the hide, pelt or tanned hide on a Stretching Rack and let it dry for several hours.
+Place the hide, pelt or tanned hide on a [Drying Frame](drying-frame) and let it dry for several hours.
 
 This part of the process is time consuming and a poorly preserved hide or pelt can partially spoil and in the end yield less Rawhide and Fur.
