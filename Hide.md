@@ -6,19 +6,19 @@ Hide (and Pelt) relpaces Rawhide (and Fur) as drops from butchered animals, whic
 
 Fresh animal hide decays rapidly and in doing so the yield of Rawhide and Fur is reduced. Some of the processing step reduce the decay rate.
 
-There is no particular order of processing, however some steps are a prerequisit to others. Some steps are optional.
+While there is no particular order of processing, some steps are a prerequisit to others. Some steps are optional, and some can be repeated.
 
-#### Soaking (optional)
+#### Soaking
 
-Soak fresh hide in Weak Woodash Lye for several hours to significantly reduce the decay rate and make scraping easier and allow dehairing.
+Soak fresh hide in Weak Woodash Lye for several hours to significantly reduce the decay rate and make scraping easier.
 
-Alternativelly, soak hide in fresh water to make scraping easier and allow dehairing, however with no effect on the decay rate.
+Alternativelly, soak hide in fresh water to allow scraping, however with no effect on the decay rate.
 
 #### Scraping
 
 Remove fleshy remains from the fresh hide using a scraping tool on a [Processing Surface](Processing-Surface).
 
-If the hide has been soaked in fresh water or lye solution, the hide is easier to scrape.
+The fresh hide needs to be soaked in fresh water or lye solution to scrape.
 
 Scaping reduces the decay rate.
 
@@ -34,9 +34,13 @@ Dehairing has no effect on the decay rate.
 
 Salt the clean hide or pelt by combining it with salt in the crafting grid, much like food is done.
 
-Then place salted hide or fur in fresh water for a short time to allow the salt to seep into the hide.
+Salted hide or pelt does not decay.
 
-Salting reduces the decay rate. Salting can be repeated any number of times with diminishing gain.
+Then place salted hide or fur in fresh water or brine for a short time to allow the salt to seep into the hide.
+
+Soaking salted hide or pelt reduces the decay rate, more so if brine is used. 
+
+Salting can be repeated any number of times with diminishing gain.
 
 #### Tanning (optional)
 
@@ -46,8 +50,22 @@ Pelt needs to be dehaired first before it can be tanned.
 
 Finished rawhide needs to be soaked in fresh water first to became soft hide again.
 
+Tanning reduces decay rate.
+
 #### Drying
 
 Place the hide, pelt or tanned hide on a [Drying Frame](drying-frame) and let it dry for several hours.
 
-This part of the process is time consuming and a poorly preserved hide or pelt can partially spoil and in the end yield less Rawhide and Fur.
+When the drying is finished, right click the frame to retrive appropriate amount of Rawhide, Fur or Leather.
+
+This part of the process is time consuming and a poorly preserved hide or pelt can partially spoil and in the end yield less Rawhide, Fur or Leather.
+
+### Yield
+
+Animals now drop double the amount of fresh hide with minimal butchering skill.
+
+
+### Notes
+
+* Processing hides and pelts raises the player's butchering skill.
+
