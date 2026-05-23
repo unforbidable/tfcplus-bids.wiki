@@ -1,12 +1,12 @@
 ### Description
 
-Hide (and Pelt) relpaces Rawhide (and Fur) as drops from butchered animals, which spoils, much like food does, until processed and preserved, becoming Rawhide and Fur.
+Hide (and Pelt) relpaces Rawhide (and Fur) as drops from butchered animals. It spoils, much like food does, until preserved, or until processed into Rawhide, Fur or Leather.
 
 ### Process
 
 Fresh animal hide decays rapidly and in doing so the yield of Rawhide and Fur is reduced. Some of the processing step reduce the decay rate.
 
-While there is no particular order of processing, some steps are a prerequisit to others. Some steps are optional, and some can be repeated.
+While the order of processing tasks is not linear, some steps are a prerequisit to others, some are optional, and some can be repeated.
 
 #### Soaking
 
