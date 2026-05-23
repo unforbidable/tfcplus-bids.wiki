@@ -62,7 +62,7 @@ This part of the process is time consuming and a poorly preserved hide or pelt c
 
 ### Yield
 
-Animal mobs now drop double the amount of fresh hide and fur with no butchering skill, up to 4 times the amount with maximum butchering skill.
+Instead of a large, medium or small hide or fur, animal mobs now drop enough fresh hide and fur to produce double the amount with no butchering skill, up to 4 times the amount with maximum butchering skill.
 
 The material may decay during the processing, which reduces the final yield.
 
