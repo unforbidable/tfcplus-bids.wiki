@@ -132,6 +132,7 @@ Mod content is sorted into several categories.
 * [Smoke House](Smoke-House)
 * [Masonry](Masonry)
 * [Hide](Hide)
+* [Basketwork](Basketwork)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
