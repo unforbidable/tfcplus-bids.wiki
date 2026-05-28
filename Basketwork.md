@@ -12,6 +12,7 @@ Basketwork represents means of crafting objects by weaving pliable plant branche
 
 * Coracle
 * Basket
+* Drying mat
 
 ### Notes
 * A basket can be used to contain and transfer small animals, such as chicken
