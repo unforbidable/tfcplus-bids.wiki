@@ -12,7 +12,7 @@ Basketwork represents means of crafting objects by weaving pliable plant branche
 
 * Coracle
 * Small basket (carry-on container)
-* Large basket (block container)
+* Large basket (placed container)
 * Drying mat
 
 ### Notes
