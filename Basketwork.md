@@ -16,4 +16,4 @@ Basketwork represents means of crafting objects by weaving pliable plant branche
 * Drying mat
 
 ### Notes
-* A latge basket can be used to contain and transfer small animals, such as chicken
+* A large basket can be used to contain and transfer small animals, such as chicken
