@@ -11,8 +11,9 @@ Basketwork represents means of crafting objects by weaving pliable plant branche
 ### Recipes
 
 * Coracle
-* Basket
+* Small basket (carry-on container)
+* Large basket (block container)
 * Drying mat
 
 ### Notes
-* A basket can be used to contain and transfer small animals, such as chicken
+* A latge basket can be used to contain and transfer small animals, such as chicken
