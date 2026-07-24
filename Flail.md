@@ -14,7 +14,7 @@ Drop grain on hard surface and then right click the top of the block when holdin
 
 Whole grain is threshed 4 units at a time, producing 2 units of grain and 1 piece of straw. The threshing speed depends on the tool and the kind of grain being threshed.
 
-A simple Pole can be used to thresh grain before binding material can be acquired to make a Flail, however using a pole is 4 times slower.
+A simple Pole can be used to thresh grain before binding material can be acquired to make a Flail, however using a pole is 4 times slower compared to a wooden fial.
 
 ### Notes
 
