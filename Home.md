@@ -133,7 +133,7 @@ Mod content is sorted into several categories.
 * [Masonry](Masonry)
 * [Hide](Hide)
 * [Basketwork](Basketwork)
-" [Flail](Flail)
+* [Flail](Flail)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
