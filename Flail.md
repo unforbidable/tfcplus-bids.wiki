@@ -4,9 +4,7 @@ Flail is mainly a tool that is used to separate grain from straw. It can also be
 
 ### Recipe
 
-[Carve](Woodworking) a flail handle and a flail swipple from a wooden shaft each.
-
-Craft the handle and swipple together with a binding material to make a wooden flail.
+Craft a pole and a stick with binding material together to make a Wooden Flail.
 
 ### Threshing
 
