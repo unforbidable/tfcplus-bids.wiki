@@ -1,5 +1,7 @@
 ### Description
 
+_Kindling has been discontinued and replaced by new [Firestarter](Firestarter) mechanics, although sticks and [Bundles of Sticks](Stick-Bundle) still act like kindling._
+
 Kindling with tinder is a small bunch of sticks with some tinder material that makes lighting fires easier.
 
 ### Recipe
