@@ -134,6 +134,7 @@ Mod content is sorted into several categories.
 * [Hide](Hide)
 * [Basketwork](Basketwork)
 * [Flail](Flail)
+* [Firestarter](Firestarter)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
