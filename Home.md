@@ -75,7 +75,6 @@ Mod content is sorted into several categories.
 * [Ore Bits](Ore-Bits)
 * [Ceramic Pipe](Ceramic-Pipe)
 * [Peeled Logs](Peeled-Log)
-* [Kindling](Kindling)
 * [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
 * [Bark](Bark)
 * [Firewood](Firewood)
@@ -140,3 +139,4 @@ Mod content is sorted into several categories.
 * [~~Fluid Mixing~~](Fluid-Mixing)
 * [~~Porridge~~](Porridge)
 * [~~Bark Fiber~~](Bark-Fiber)
+* [~~Kindling~~](Kindling)
