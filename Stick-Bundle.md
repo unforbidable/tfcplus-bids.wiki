@@ -22,8 +22,6 @@ Tied Bundle of Sticks can be disassembled back into sticks however the tying equ
 
 Bundles of Sticks can be used as fuel or kindling in a [Firepit](Firepit).
 
-A small bundle of sticks can be used to craft [Kindling with Tinder](Kindling) that is more efficient than a kindling from sticks only.
-
 A tied bundle of sticks can be used to create a [Wood Pile](Wood-Pile) and stored inside it. A small bundle of sticks can be used to create a [Wood Pile](Wood-Pile), but it cannot be stored inside it.
 
 ### Notes
