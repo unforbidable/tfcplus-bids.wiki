@@ -10,14 +10,6 @@ Using Hand Drill firestarter takes longer than Bow Drill firestarter, however th
 
 The humidity of the environment can also affect ignition chance, but this option is disabled by default.
 
-### Embers
-
-Setting tinder on fire without sticks nearby to create a firepit and on top of a block that cannot be set of fire instead creates burning embers.
-
-Quickly pick burning embers up and use them to set a block of fire.
-
-Blocks such as Lamps, Bloomery and Blast Furnace cannot be set on fire directly, and can only be lit with burning embers.
-
 ### Tinder
 
 To increase the chance of ignition, drop some tinder on the top of the block. The following tinder can be used:
@@ -25,6 +17,14 @@ To increase the chance of ignition, drop some tinder on the top of the block. Th
 * Straw
 * Dry fibers
 * Flamable tree bark
+
+### Embers
+
+Setting tinder on fire without sticks nearby to create a firepit and on top of a block that cannot be set of fire instead creates burning embers.
+
+Quickly pick burning embers up and use them to set a block of fire.
+
+Blocks such as Lamps, Bloomery and Blast Furnace cannot be set on fire directly, and can only be lit with burning embers.
 
 ### Notes
 
