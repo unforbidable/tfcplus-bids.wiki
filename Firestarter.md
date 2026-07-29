@@ -20,11 +20,11 @@ To increase the chance of ignition, drop some tinder on the top of the block. Th
 
 ### Embers
 
-Setting tinder on fire without sticks nearby to create a firepit and on top of a block that cannot be set of fire instead creates burning embers.
+Setting tinder on fire without sticks nearby to create a firepit and on top of a block that cannot be set of fire instead creates smoldering embers.
 
-Quickly pick burning embers up and use them to set a block of fire.
+Quickly pick smoldering embers up and use them to set a block of fire.
 
-Blocks such as Lamps, Bloomery and Blast Furnace cannot be set on fire directly, and can only be lit with burning embers.
+Blocks such as Lamps, Bloomery and Blast Furnace cannot be set on fire directly, and can only be lit with smoldering embers.
 
 ### Notes
 
