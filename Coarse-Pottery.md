@@ -20,7 +20,7 @@ Coarse pottery vessel can be used as container with capacity of 500 mB for the f
 * Salt water
 * Concentrated salt water
 
-#### Making salt
+### Making salt
 
 Place coarse pottery vessel filled with Salt water into a lit firepit and let it cook. When cooked, remove the vessel from the firepit and break it by dropping it on the ground, releasing salt.
 
