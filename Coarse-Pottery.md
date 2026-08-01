@@ -14,7 +14,7 @@ Coarse pottery can be fired in a firepit as well as in a kiln.
 
 ### Coarse Pottery Vessel
 
-Coarse pottery vessel can be used to store fluids as well as items, and it can be used to heat and cook certain materials.
+Coarse pottery vessel can be used to store fluids as well as items, and it can be used to melt and cook certain materials.
 
 #### Liquid Storage
 
