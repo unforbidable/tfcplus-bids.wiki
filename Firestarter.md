@@ -14,30 +14,20 @@ Bow Drill fire starter requires a board, a stick and a bow.
 
 <img width="180" height="116" alt="image" src="https://github.com/user-attachments/assets/59012a5e-bffb-416c-a7ba-baaf982a16ba" />
 
+By default, neither TFC stick fire starter or Bow Drill, can be crafted. To enable the recipes, set the value of `fireStarting.replaceOriginalFirestarterRecipes` to `false` in the configuration. However, this in turn makes Fire plow recipe unavailable.
+
 ### Usage
 
-Right click the top of the block while sneaking and then hold to start fire. 
+Right click the top of the block and then hold to start fire. To light an existing block such as a Firepit or Forge, also hold down shift (sneak) to avoid block activation.
 
-Using Hand Drill fire starter takes longer than Bow Drill fire starter, however the ignition chance is the same and depends on the presence of tinder.
+The time it takes to use a fire starter varies. For example, using Hand Drill takes longer than Bow Drill. The ignition chance is the same for every tool and depends on the presence of [Tinder](Tinder) and its quality.
 
-The humidity of the environment can also affect ignition chance, but this option is disabled by default.
+The humidity of the environment can also affect ignition chance, but this option can be adjusted or disabled by changing the value of `fireStarting.fireStartingHumidityImpact` in the configuration.
 
-### Tinder
+When fire starting operation is successful and for some reason fire cannot started (usually due to lack of fuel), the tinder, if any, used to start the fire instead catches fire and becomes [Smoldering Tinder](Tinder#smoldering). [Smoldering Tinder](Tinder#smoldering) can be used to lit a fire until it burns down. [Tinder](Tinder) can also catch fire from certain fire sources, but [Smoldering Tinder](Tinder#smoldering) created in this manner burns down a lot sooner.
 
-To increase the chance of ignition, drop some tinder on the top of the block. The following tinder can be used:
-
-* Straw
-* Dry fibers
-* Flamable tree bark
-
-### Embers
-
-Setting tinder on fire without sticks nearby to create a firepit and on top of a block that cannot be set of fire instead creates smoldering embers.
-
-Quickly pick smoldering embers up and use them to set a block of fire.
-
-Blocks such as Lamps, Bloomery and Blast Furnace cannot be set on fire directly, and can only be lit with smoldering embers.
+Blocks such as Bloomer and Blast Furnace can only be lit using [Smoldering Tinder](Tinder#smoldering).
 
 ### Notes
 
-* New firestarter functionality replaces now discontinued Kindling items.
+* New fire starting functionality along with [Tinder](Tinder) replaces now discontinued Kindling items.
