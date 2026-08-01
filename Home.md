@@ -69,6 +69,8 @@ Mod content is sorted into several categories.
 * [Primitive Rope Maker](Primitive-Rope-Maker)
 * [Wooden Mallet](Wooden-Mallet)
 * [Scutching Knife](Scutching-Knife)
+* [Flail](Flail)
+* [Firestarter](Firestarter)
 
 #### Material
 
@@ -85,6 +87,7 @@ Mod content is sorted into several categories.
 * [Textile](Textile)
 * [Twine](Twine)
 * [Soap](Soap)
+* [Tinder](Tinder)
 
 #### Containers
 
@@ -132,8 +135,6 @@ Mod content is sorted into several categories.
 * [Masonry](Masonry)
 * [Hide](Hide)
 * [Basketwork](Basketwork)
-* [Flail](Flail)
-* [Firestarter](Firestarter)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
