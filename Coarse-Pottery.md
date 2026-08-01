@@ -14,6 +14,18 @@ Coarse pottery can be fired in a firepit as well as in a kiln.
 
 ### Coarse Pottery Vessel
 
+Coarse pottery vessel can be used as container with capacity of 500 mB for the following liquids:
+
+* Fresh water (partial, drink)
+* Salt water
+* Concentrated salt water
+
+#### Making salt
+
+Place coarse pottery vessel filled with Salt water into a lit firepit and let it cook. When cooked, remove the vessel from the firepit and break it by dropping it on the ground, releasing salt.
+
+Concentrated salt water, prepared in a [Cooking Pot](Cooking-Pot), can be cooked in a coarse pottery vessel to produce double the salt amount.
+
 ### Notes
 
 * Using Coarse pottery vessel to produce salt is based on common prehistoric practices known as Briquetage.
