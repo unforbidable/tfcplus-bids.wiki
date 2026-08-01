@@ -18,7 +18,7 @@ Setting tinder on fire without sticks nearby to create a firepit and on top of a
 
 Quickly pick smoldering tinder up and use them to set a block of fire.
 
-Blocks such as Lamps, Bloomery and Blast Furnace cannot be set on fire directly, and can only be lit with smoldering tinder.
+Blocks such as [Clay Lamp](Clay-Lamp), Bloomery and Blast Furnace cannot be set on fire directly with a fire starter and can only be lit with smoldering tinder.
 
 Better quality tinder stays lit longer before it burns down.
 
