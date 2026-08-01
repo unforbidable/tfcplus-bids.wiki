@@ -135,6 +135,7 @@ Mod content is sorted into several categories.
 * [Masonry](Masonry)
 * [Hide](Hide)
 * [Basketwork](Basketwork)
+* [Coarse Pottery](Coarse-Pottery)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
