@@ -26,7 +26,7 @@ Coarse pottery vessel can be used as container with capacity of 500 mB for the f
 
 #### Solid Storage
 
-Coarse pottery vessel offers 4 inventory slots. Each slot can contain up to 64 items  of size small and tiny.
+Coarse pottery vessel offers 2 inventory slots. Each slot can contain up to 64 items  of size small and tiny.
 
 #### Making Salt
 
