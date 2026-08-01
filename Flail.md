@@ -6,6 +6,8 @@ Flail is mainly a tool that is used to separate grain from straw. It can also be
 
 Craft a pole and a stick with binding material together to make a Wooden Flail.
 
+<img width="180" height="114" alt="image" src="https://github.com/user-attachments/assets/09333c7d-465a-4ced-97a3-d95369374b1f" />
+
 ### Threshing
 
 Drop grain on hard surface and then right click the top of the block when holding a Flail. 
