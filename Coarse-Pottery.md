@@ -1,6 +1,6 @@
 ### Description
 
-Course pottery represets porous low-fired ceramic made from coarse clay.
+Coarse pottery represets porous low-fired ceramics made from coarse clay.
 
 ### Recipe
 
