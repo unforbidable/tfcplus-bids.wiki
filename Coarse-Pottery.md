@@ -6,7 +6,7 @@ Course pottery represets porous low-fired ceramic made from coarse clay.
 
 Create 5 pieces of coarse clay by mixing 2 pieces of normal clay, sand and straw.
 
-Create unfired coarse clay vessel by knapping 5 pieces of coarse in the following pattern.
+Create unfired coarse clay vessel by knapping 5 pieces of coarse clay in the following pattern.
 
 ### Firing
 
