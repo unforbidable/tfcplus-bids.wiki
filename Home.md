@@ -64,7 +64,7 @@ Mod content is sorted into several categories.
 * [Hand Axe](Hand-Axe)
 * [Composite Tools](Composite-Tools)
 * [Card](Card)
-* [Hackle](Hackle)
+* [Heckle](Heckle)
 * [Spindle](Spindle)
 * [Primitive Rope Maker](Primitive-Rope-Maker)
 * [Wooden Mallet](Wooden-Mallet)
