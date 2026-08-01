@@ -14,17 +14,29 @@ Coarse pottery can be fired in a firepit as well as in a kiln.
 
 ### Coarse Pottery Vessel
 
+Coarse pottery vessel can be used to store fluids as well as items, and it can be used to heat and cook certain materials.
+
+#### Liquid Storage
+
 Coarse pottery vessel can be used as container with capacity of 500 mB for the following liquids:
 
 * Fresh water (partial, drink)
 * Salt water
 * Concentrated salt water
 
-### Making salt
+#### Solid Storage
+
+Coarse pottery vessel offers 4 inventory slots. Each slot can contain up to 64 items  of size small and tiny.
+
+#### Making Salt
 
 Place coarse pottery vessel filled with Salt water into a lit firepit and let it cook. When cooked, remove the vessel from the firepit and break it by dropping it on the ground, releasing salt.
 
 Concentrated salt water, prepared in a [Cooking Pot](Cooking-Pot), can be cooked in a coarse pottery vessel to produce double the salt amount.
+
+#### Making Glue
+
+
 
 ### Notes
 
