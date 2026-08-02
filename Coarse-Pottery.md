@@ -1,6 +1,6 @@
 ### Description
 
-Coarse pottery represets porous low-fired ceramics made from coarse clay.
+Coarse pottery represets porous, thick-walled, low-fired ceramics made from coarse clay.
 
 ### Recipe
 
@@ -10,7 +10,7 @@ Create a coarse clay vessel by knapping 5 pieces of coarse clay in the following
 
 ### Firing
 
-Coarse clay pottery can be fired in a firepit as well as in a kiln.
+Coarse clay pottery can be fired in a firepit reaching temperature at least 500C as well as in a kiln.
 
 ### Coarse Ceramic Vessel
 
