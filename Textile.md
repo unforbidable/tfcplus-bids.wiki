@@ -31,18 +31,18 @@ The way TFC fibers are processed has been expanded. This includes Sisal, Jute, F
 | Soak stalks in [Fresh Water](Soaking-Surface) to allow retting | Retted Jute Stalks |
 | Right-click retted stalks to peel away fibers by hand | Jute Fibers |
 | Dry peeled fibers on a [Drying Rack](Drying-Rack) | Coarse Jute Fibers |
-| (Optional) Use a [Heckle](Heckle) to split and align coarse fibers | Refined Jute Fibers |
+| (Optional) Use a [Heckle](Heckle) to split and align coarse fibers | Refined Jute Fibers + Tow |
 
 ### Flax
 
 | Step | Output |
 |---|---|
-| Craft Flax plant with knife to refine stalk | Flax Stalks |
+| Craft Flax plant with knife to refine stalk | Flax Stalks ÷ Seeds |
 | Soak stalks in [Fresh Water](Soaking-Surface) to allow retting | Retted Flax Stalks |
 | Dry retted stalks on a [Drying Rack](Drying-Rack) | Dried Flax Stalks |
 | Right-click stalks to break them by hand or on a [Surface](Processing-Surface) using a [Wooden Mallet](Wooden-Mallet) | Broken Flax Stalks |
 | Right-click stalks to scutch them by hand or on a [Surface](Processing-Surface) using a [Scutching Knife](Scutching-Knife) | Coarse Flax Fibers |
-| (Optional) Use a [Heckle](Heckle) to split and align coarse fibers | Refined Flax Fibers |
+| (Optional) Use a [Heckle](Heckle) to split and align coarse fibers | Refined Flax Fibers + Tow |
 
 Refining Flax with a knife produces Flax Stalks as well as edible [Flax Seeds](Edible-Seeds#Flax).
 
@@ -69,4 +69,5 @@ Refining Flax with a knife produces Flax Stalks as well as edible [Flax Seeds](E
 * Coarse and refined or smooth fibers can be spun using a [Spindle](Spindle) into strings, yarn, [Twine](Twine) or cords.
 * [Drying Surface](Drying-Surface) can be used instead of [Drying Rack](Drying-Rack) to dry plants and fibers.
 * [Drying Surface](Drying-Surface) can be used instead of [Soaking Surface](Soaking-Surface) to ret plants, as long as while the environment is wet.
+* Heckling Flax and Jute creates Tow as a byproduct. Tow can be used as [Tinder](Tinder).
 
