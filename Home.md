@@ -133,7 +133,7 @@ Mod content is sorted into several categories.
 * [Bow Shaft](Bow-Shaft)
 * [Smoke House](Smoke-House)
 * [Masonry](Masonry)
-* [Hide](Hide)
+* [Animal Skin](Animal-Skin)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
 
