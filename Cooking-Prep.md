@@ -63,7 +63,7 @@ The distinct types of Cooking Mixes determine the fluid color and what recipes a
 
 Yeast can grow on eligible fruits depending on configuration.
 
-Set the value of `cooking.forceYeastGrowthAfterDays` to the number of days after which yeast is guaranteed to grow. Value `1` pretty much simulates the way TFC Food Prep grows yeast. Value of `0` disables guaranteed growth and instead yeast growth is based entirely on the following conditions:
+Set the value of `cooking.forceYeastGrowthAfterDays` to the number of days after which yeast is guaranteed to grow. The default value `1` pretty much simulates the way TFC Food Prep grows yeast. Value of `0` disables guaranteed growth and instead yeast growth is based entirely on the following conditions:
 
 * Decay must be at least 1%
 * The more decay the higher chance
