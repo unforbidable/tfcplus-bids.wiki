@@ -77,7 +77,7 @@ Change the value of `cooking.environmentalYeastGrowthBaseChance` to adjust how l
 
 ### Notes
 * Other addons can add new custom salads, sandwiches and cooking mixes
-* Conditional yeast growth allows for a deeper simulation of the cultivation and management of yeast.
+* Conditional yeast growth attempts to provide a deeper simulation of the cultivation and management of yeast.
 
 ### Future features
 * Sandwiches may require to be cooked in order to become an edible meal after crafting.
