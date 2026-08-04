@@ -76,8 +76,8 @@ This means that yeast will have harder time to grow during dry and cold conditio
 Change the value of `cooking.environmentalYeastGrowthBaseChance` to adjust how likely it is for yeast to grow, based on the environmental conditions.
 
 ### Notes
-- Other addons can add new custom salads, sandwiches and cooking mixes
+* Other addons can add new custom salads, sandwiches and cooking mixes
 
 ### Future features
-- Sandwiches may require to be cooked in order to become an edible meal after crafting.
-- More sandwiches such as cabbage rolls and stuffed squash will be added.
+* Sandwiches may require to be cooked in order to become an edible meal after crafting.
+* More sandwiches such as cabbage rolls and stuffed squash will be added.
