@@ -59,6 +59,22 @@ Cooking mixes will decay inside the [Large Bowl](Large-Bowl) and in a [Cooking P
 
 The distinct types of Cooking Mixes determine the fluid color and what recipes are available for them, and they are automatically named by the main ingredient, for example Beef Cooking Mix or Cabbage Cooking Mix.
 
+### Yeast
+
+Yeast can grow on eligible fruits depending on configuration.
+
+Set the value of `cooking.forceYeastGrowthAfterDays` to the number of days after which yeast is guaranteed to grow. Value `1` pretty much simulates the way TFC Food Prep grows yeast. Value of `0` disables guaranteed growth and instead yeast growth is based entirely on the following conditions:
+
+* Decay must be at least 1%
+* The more decay the higher chance
+* The closer the effective temperature is to 25C the higher chance
+* The more effective humidity the higher chance
+* Presence of yeast on other foodstuff on the same Cooking Prep surface increases the chance
+
+This means that yeast will have harder time to grow during dry and cold conditions, but once it does it will spread more easily.
+
+Change the value of `cooking.environmentalYeastGrowthBaseChance` to adjust how likely it is for yeast to grow, based on the environmental conditions.
+
 ### Notes
 - Other addons can add new custom salads, sandwiches and cooking mixes
 
