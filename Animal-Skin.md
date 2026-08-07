@@ -8,6 +8,37 @@ Fresh animal skin decays rapidly and may spoil if not processed or preserved soo
 
 While the order of processing tasks is not linear, some steps are a prerequisit to others, some are optional, and some can be repeated for added effect.
 
+#### Fleshing
+
+Fleshing removes meat and far that remains on the skin.
+
+Place Fresh hide on a Processing Surface and use a scraping tool on it. The fresh skin becomes a fleshed skin.
+
+Fleshing greatly reduces the decay rate and should be done as soon as possible.
+
+#### Rinsing
+
+Place fleshed skin in fresh water to rinse it thoroughly. Fleshed hide becomes Clean skin.
+
+Rinsing a fleshed skin reduces the decay rate even more.
+
+#### Salting and Smoking
+
+Clean skin can be salted and smoked to reduce its decay rate even further.
+
+Combine cleaned skin with with salt in the crafting grid to salt it the same way food is done.
+
+Place clean skin on a Drying Rack located over a lit firepit to smoke it.
+
+Smoked clean skin can be finished (see Finishing below) to produce preserved skin that can be used to make clothing and for decoration. Preserved skin no longer decays.
+
+### Liming
+
+To make rawhide or leather, first the hair needs to be removed from the skin. Liming allows the hair to loosen up and prepares the skin for dehairing.
+
+Soak clean skin in lime water to prepare it. 
+
+
 #### Soaking
 
 Soak fresh animal skin in Weak Woodash Lye for several hours to significantly reduce the decay rate and make scraping easier.
