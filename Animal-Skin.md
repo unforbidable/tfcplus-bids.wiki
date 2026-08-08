@@ -34,7 +34,7 @@ Salting and smoking effects are removed when the skin is soaked.
 
 Smoked clean skin can be finished to produce preserved skin that can be used to make clothing and for decoration. 
 
-To make Preserved Skin, simply place smoked clean skin on a Drying Frame and let it dry off.
+To make Preserved Skin, simply place smoked clean skin on a [Drying Frame](Drying-Frame) and let it dry off.
 
 Preserved skin no longer decays.
 
@@ -66,7 +66,7 @@ Dehairing does affect the decay rate.
 
 Dehaired skin can be finished into a rawhide.
 
-To make rawhide, place dehaired skin on a Drying Frame and let it dry off.
+To make rawhide, place dehaired skin on a [Drying Frame](Drying-Frame) and let it dry off.
 
 Rawhide no longer decays.
 
@@ -84,16 +84,16 @@ Tanning greatly reduces decay rate.
 
 Making leather from tanned skin consists of drying and staking the skin.
 
-To make Leather, start by placing a tanned skin on a Drying Frame to dry it. After a while the skin will stop drying, which means it is time to work the skin.
+To make Leather, start by placing a tanned skin on a [Drying Frame](Drying-Frame) to dry it. After a while the skin will stop drying, which means it is time to work the skin.
 
 Work the skin by using it against a [Staking Post](Staking-Post). After a while working the skin will stop making progress, which means it is time to dry the skin again.
 
 Drying and staking intervals are not exactly defined, although the process is bound to the following rules:
 
-* The process is started and finished by drying
+* The process is started and finished with drying
 * More staking is needed at the start of the process than near the end.
 
-Repeat until skin has been sufficiently dried and worked, and the tanned skin turns into leather. Typically multiple pieces of leather are retrieved, depening on the skin size and final decay.
+Repeat until skin has been sufficiently dried and worked, and the tanned skin turns into leather. Typically multiple pieces of leather are retrieved, depending on the skin size and final decay.
 
 Preserved Skin can be soaked and dehaired and eventually turned into rawhide or leather.
 
