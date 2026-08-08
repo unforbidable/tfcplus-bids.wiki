@@ -30,7 +30,7 @@ Place a skin on a Drying Rack located over a lit firepit to smoke it.
 
 Salting and smoking effects are removed when the skin is soaked.
 
-#### Full Preservation
+#### Complete Preservation
 
 Smoked clean skin can be finished to produce preserved skin that can be used to make clothing and for decoration. 
 
