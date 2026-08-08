@@ -22,11 +22,13 @@ Rinsing a fleshed skin reduces the decay rate even more.
 
 #### Salting and Smoking
 
-Clean skin can be salted and smoked to reduce its decay rate even further.
+Fresh, Fleshed and Clean skin can be salted and smoked to reduce its decay rate even further.
 
-Combine cleaned skin with with salt in the crafting grid to salt it the same way food is done.
+Combine the skin with with salt in the crafting grid to salt it the same way food is done.
 
-Place clean skin on a Drying Rack located over a lit firepit to smoke it.
+Place a skin on a Drying Rack located over a lit firepit to smoke it.
+
+Salting and smoking effects are removed when the skin is soaked.
 
 #### Full Preservation
 
