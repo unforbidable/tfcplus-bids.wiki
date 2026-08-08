@@ -28,7 +28,13 @@ Combine cleaned skin with with salt in the crafting grid to salt it the same way
 
 Place clean skin on a Drying Rack located over a lit firepit to smoke it.
 
-Smoked clean skin can be finished (see Finishing below) to produce preserved skin that can be used to make clothing and for decoration. Preserved skin no longer decays.
+#### Preservation
+
+Smoked clean skin can be finished to produce preserved skin that can be used to make clothing and for decoration. 
+
+To make Preserved Skin, simply place smoked clean skin on a Drying Frame and let it dry off.
+
+Preserved skin no longer decays.
 
 #### Liming
 
@@ -42,13 +48,19 @@ If neither lime or lye is available, sufficiently decayed skin loosen its hair o
 
 #### Dehairing
 
-Dehairing allows Finishing a skin into rawhide and eventually into leather.
+Dehairing allows finishing a skin into rawhide and eventually into leather.
 
 To dehair a prepared skin, place it on a Processing surface and use a scrapping tool repeatedly. Prepared skin becomes dehaired skin.
 
-More hairy skins will take longer and require more effor to dehair.
+More hairy skins will take longer and require more effor to dehair. Preparing skin in lime and lye greatly reduces the effort needed.
 
-Dehaired skin can be Finished into a rawhide. Rawhide no longer decays.
+#### Rawhide
+
+Dehaired skin can be finished into a rawhide.
+
+To make rawhide, place dehaired skin on a Drying Frame and let it dry off.
+
+Rawhide no longer decays.
 
 #### Tanning
 
@@ -58,21 +70,19 @@ Soak a dehaired skin in Tannin to tan it. Dehaired skin becomes Tanned skin.
 
 Tanned skin can be finished into leather.
 
-#### Finishing
+#### Leather
 
-Finishing represents the last step of skin processing, although Preserved Skins and Rawhide can be rehydrated to continue with more processing.
+Finishing represents the last step of skin processing, although Preserved Skins and Rawhide can be rehydrated to continue with further processing.
 
-Finishing consists of repeated drying and working of the skin.
+Finishing consists of drying the skin, and in case of making leather, also staking.
 
-Start by placing a skin on a drying rack to dry it. After a while the skin will stop drying, which means it is time to work the skin.
+To make Preserved Skin or Rawhide, simply place the skin on a Drying Frame.
 
-Work the skin by using it against a log. After a while working the skin will stop making progress, which means it is time to dry the skin again.
+To make Leather, start by placing a skin on a Drying Frame to dry it. After a while the skin will stop drying, which means it is time to work the skin.
 
-Repeat until skin has been sufficiently dried and worked, and the skin becomes one of the following products:
+Work the skin by using it against a Stake. After a while working the skin will stop making progress, which means it is time to dry the skin again.
 
-* Smoked Clean Skin becomes Preserved Skin.
-* Dehaired Skin becomes Rawhide.
-* Tanned Skin becomes Leather.
+Repeat until skin has been sufficiently dried and worked, and the skin becomes leather. Typically multiple pieces of leather are retrieved, depening on the skin size and final decay.
 
 Preserved Skin can be soaked and dehaired and eventually turned into rawhide or leather.
 
@@ -80,7 +90,9 @@ Rawhide can be soaked, tanned and then finished into leather.
 
 ### Yield
 
-The player's butchering skill affects the yield. Processed skin that suffered little decay yields extra material.
+The player's butchering skill affects the yield as more fresh skin is harvested from animals.
+
+Processed skin that suffered little decay yields extra material.
 
 ### Notes
 
