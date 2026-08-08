@@ -137,6 +137,7 @@ Mod content is sorted into several categories.
 * [Staking Post](Staking-Post)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
+* [Nettle](Nettle)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
