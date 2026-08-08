@@ -134,6 +134,7 @@ Mod content is sorted into several categories.
 * [Smoke House](Smoke-House)
 * [Masonry](Masonry)
 * [Animal Skin](Animal-Skin)
+* [Staking Post](Staking-Post)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
 
