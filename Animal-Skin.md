@@ -1,6 +1,6 @@
 ### Description
 
-Animal skin relpaces Rawhide and Fur as drops from butchered animals. It spoils, much like food does, until preserved, or until processed into Rawhide, Fur or Leather.
+Animal skin relpaces Rawhide and Fur as drops from butchered animals. It spoils, much like food does, until processed into Preserved hide or fur, Rawhide or Leather.
 
 ### Process
 
