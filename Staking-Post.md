@@ -8,7 +8,6 @@ To make a wooden staking post, take a log and shape it in the following pattern 
 
 <img width="147" height="268" alt="{9D0B1590-7128-4436-ABB4-6AA5734E10E5}" src="https://github.com/user-attachments/assets/b8a6933c-eb74-4e38-9364-2c03b80ae18e" />
 
-
 ### Placement
 
 Wooden staking post needs to be placed in soil.
