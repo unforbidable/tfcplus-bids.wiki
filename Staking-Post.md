@@ -1,6 +1,6 @@
 ### Description
 
-A staking post is a log with rounded top placed in the ground used for [Staking](Skin#leather) leather.
+A staking post is a log with rounded top placed in the ground used for [Staking](Animal-Skin#leather) leather.
 
 ### Recipe
 
