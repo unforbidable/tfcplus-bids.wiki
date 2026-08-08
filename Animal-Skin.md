@@ -66,7 +66,7 @@ Finishing consists of repeated drying and working of the skin.
 
 Start by placing a skin on a drying rack to dry it. After a while the skin will stop drying, which means it is time to work the skin.
 
-Work the skin by using in against a log. After a while working the skin will stop making progress, which means it is time to dry the skin again.
+Work the skin by using it against a log. After a while working the skin will stop making progress, which means it is time to dry the skin again.
 
 Repeat until skin has been sufficiently dried and worked, and the skin becomes one of the following products:
 
@@ -74,9 +74,9 @@ Repeat until skin has been sufficiently dried and worked, and the skin becomes o
 * Dehaired Skin becomes Rawhide.
 * Tanned Skin becomes Leather.
 
-Preserved Skin can be soaked and dehaired and evwntuqlly turned into rawhide or leather.
+Preserved Skin can be soaked and dehaired and eventually turned into rawhide or leather.
 
-Rawhide can be soaked and tanned and then finished into leather.
+Rawhide can be soaked, tanned and then finished into leather.
 
 ### Yield
 
@@ -85,4 +85,4 @@ The player's butchering skill affects the yield. Processed skin that suffered li
 ### Notes
 
 * Fleshing, dehairing and finishing animal skins raises the player's butchering skill.
-
+* Skins cannot be placed in small vessels currently to prevent slowing down the decay.
