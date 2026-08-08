@@ -86,7 +86,7 @@ Making leather from tanned skin consists of drying and staking the skin.
 
 To make Leather, start by placing a tanned skin on a Drying Frame to dry it. After a while the skin will stop drying, which means it is time to work the skin.
 
-Work the skin by using it against a Stake. After a while working the skin will stop making progress, which means it is time to dry the skin again.
+Work the skin by using it against a [Staking Post](Staking-Post). After a while working the skin will stop making progress, which means it is time to dry the skin again.
 
 Drying and staking intervals are not exactly defined, although the process is bound to the following rules:
 
