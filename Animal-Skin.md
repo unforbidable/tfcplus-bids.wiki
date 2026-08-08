@@ -58,9 +58,9 @@ Dehairing allows finishing a skin into rawhide and eventually into leather.
 
 To dehair a prepared skin, place it on a Processing surface and use a scrapping tool repeatedly. Prepared skin becomes dehaired skin.
 
-More hairy skins will take longer and require more effor to dehair. Preparing skin in lime and lye greatly reduces the effort needed.
+More hairy skins will take longer and require more effort to dehair. Preparing skin in lime and lye greatly reduces the effort needed.
 
-Dehairing does not change the decay rate.
+Dehairing does affect the decay rate.
 
 #### Rawhide
 
