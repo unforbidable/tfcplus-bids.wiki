@@ -28,7 +28,7 @@ Combine cleaned skin with with salt in the crafting grid to salt it the same way
 
 Place clean skin on a Drying Rack located over a lit firepit to smoke it.
 
-#### Preservation
+#### Full Preservation
 
 Smoked clean skin can be finished to produce preserved skin that can be used to make clothing and for decoration. 
 
