@@ -30,7 +30,7 @@ Place clean skin on a Drying Rack located over a lit firepit to smoke it.
 
 Smoked clean skin can be finished (see Finishing below) to produce preserved skin that can be used to make clothing and for decoration. Preserved skin no longer decays.
 
-### Liming
+#### Liming
 
 To make rawhide or leather, first the hair needs to be removed from the skin. Liming allows the hair to loosen up and prepares the skin for dehairing.
 
