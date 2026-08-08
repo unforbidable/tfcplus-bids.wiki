@@ -6,8 +6,6 @@ Animal skin relpaces Rawhide and Fur as drops from butchered animals. It spoils,
 
 Fresh animal skin decays rapidly and may spoil if not processed or preserved soon. Some of the processing step reduce the decay rate.
 
-While the order of processing tasks is not linear, some steps are a prerequisit to others, some are optional, and some can be repeated for added effect.
-
 #### Fleshing
 
 Fleshing removes meat and far that remains on the skin.
@@ -36,58 +34,49 @@ Smoked clean skin can be finished (see Finishing below) to produce preserved ski
 
 To make rawhide or leather, first the hair needs to be removed from the skin. Liming allows the hair to loosen up and prepares the skin for dehairing.
 
-Soak clean skin in lime water to prepare it. 
+Soak clean skin in lime water to prepare it. The clean skin becomes a prepared skin.
 
+In absence of lime, weak wood ash lye can be used to prepare a clean skin.
 
-#### Soaking
+If neither lime or lye is available, sufficiently decayed skin loosen its hair on its own. However, keep in mind that decay will likely reduce the finished yield.
 
-Soak fresh animal skin in Weak Woodash Lye for several hours to significantly reduce the decay rate and make scraping easier.
+#### Dehairing
 
-Alternativelly, soak the animal hide in fresh water to allow scraping, however with no effect on the decay rate.
+Dehairing allows Finishing a skin into rawhide and eventually into leather.
 
-#### Scraping
+To dehair a prepared skin, place it on a Processing surface and use a scrapping tool repeatedly. Prepared skin becomes dehaired skin.
 
-Remove fleshy remains from the fresh animal skin using a scraping tool on a [Processing Surface](Processing-Surface).
+More hairy skins will take longer and require more effor to dehair.
 
-The fresh hide needs to be soaked in fresh water or lye to scrape.
+Dehaired skin can be Finished into a rawhide. Rawhide no longer decays.
 
-Scaping reduces the decay rate.
+#### Tanning
 
-#### Dehairing (optional)
+Tanning allows finishing a skin into leather.
 
-Dehairing turns a pelt into a hide by remaving its hair by using a scraping tool on a [Processing Surface](Processing-Surface) again after scraping the fleshy remains from the pelt.
+Soak a dehaired skin in Tannin to tan it. Dehaired skin becomes Tanned skin.
 
-The pelt needs to be soaked in fresh water or lye solution before its hair can be removed. Soaking pelt in lye solution makes dehairing quite easier.
+Tanned skin can be finished into leather.
 
-Dehairing has no effect on the decay rate.
+#### Finishing
 
-#### Salting (optional, repeatable)
+Finishing represents the last step of skin processing, although Preserved Skins and Rawhide can be rehydrated to continue with more processing.
 
-Salt the clean hide or pelt by combining it with salt in the crafting grid, much like food is done.
+Finishing consists of repeated drying and working of the skin.
 
-Salted animal skin does decays very slowly.
+Start by placing a skin on a drying rack to dry it. After a while the skin will stop drying, which means it is time to work the skin.
 
-Then place salted animal skin in fresh water for a short time to allow the salt to seep into the hide.
+Work the skin by using in against a log. After a while working the skin will stop making progress, which means it is time to dry the skin again.
 
-Soaking salted animal hide reduces the decay rate. 
+Repeat until skin has been sufficiently dried and worked, and the skin becomes one of the following products:
 
-Salting can be repeated any number of times for added effect with diminishing gain.
+* Smoked Clean Skin becomes Preserved Skin.
+* Dehaired Skin becomes Rawhide.
+* Tanned Skin becomes Leather.
 
-#### Tanning (optional)
+Preserved Skin can be soaked and dehaired and evwntuqlly turned into rawhide or leather.
 
-Place animal skin into tannin for several hours to make tanned hide.
-
-If an animal skin has hair, it needs to be dehaired first before it can be tanned.
-
-Finished rawhide needs to be soaked in fresh water first to became soft hide again.
-
-Tanning reduces decay rate.
-
-#### Drying
-
-Place the animal skin on a [Drying Frame](drying-frame) and let it dry for several hours.
-
-When the drying is finished, right click the frame to retrive appropriate amount of Rawhide, Fur or Leather.
+Rawhide can be soaked and tanned and then finished into leather.
 
 ### Yield
 
@@ -95,5 +84,5 @@ The player's butchering skill affects the yield. Processed skin that suffered li
 
 ### Notes
 
-* Scraping and dehairing animal skins raises the player's butchering skill.
+* Fleshing, dehairing and finishing animal skins raises the player's butchering skill.
 
