@@ -1,6 +1,6 @@
-### Decription
+### Description
 
-Drying frame is a construction that allows stretching material while it is dried.
+Drying frame is a construction that allows material to get stretched while it dries.
 
 ### Construction
 
