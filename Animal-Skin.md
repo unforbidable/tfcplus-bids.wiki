@@ -44,7 +44,11 @@ Soak clean skin in lime water to prepare it. The clean skin becomes a prepared s
 
 In absence of lime, weak wood ash lye can be used to prepare a clean skin.
 
-If neither lime or lye is available, sufficiently decayed skin loosen its hair on its own. However, keep in mind that decay will likely reduce the finished yield.
+If neither lime or lye is available, sufficiently decayed skin loosen its hair on its own. However, keep in mind that decay will likely reduce the finished yield. 
+
+Taking advantage of decay in this way may be difficult in cold environment when decay rate is reduced. Salted or smoked skins can be washed to remove these modifier.
+
+Although soaking a skin in lime or lye washes of any salt and removes the effect of smoking, doing so greatly reduces the decay rate on its own.
 
 #### Dehairing
 
@@ -53,6 +57,8 @@ Dehairing allows finishing a skin into rawhide and eventually into leather.
 To dehair a prepared skin, place it on a Processing surface and use a scrapping tool repeatedly. Prepared skin becomes dehaired skin.
 
 More hairy skins will take longer and require more effor to dehair. Preparing skin in lime and lye greatly reduces the effort needed.
+
+Dehairing does not change the decay rate.
 
 #### Rawhide
 
@@ -69,6 +75,8 @@ Tanning allows finishing a skin into leather.
 Soak a dehaired skin in Tannin to tan it. Dehaired skin becomes Tanned skin.
 
 Tanned skin can be finished into leather.
+
+Tanning greatly reduces decay rate.
 
 #### Leather
 
