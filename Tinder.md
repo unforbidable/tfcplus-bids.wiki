@@ -8,7 +8,7 @@ Two pieces of basic straw tinder are created from a single bunch of Straw.
 
 <img width="182" height="117" alt="image" src="https://github.com/user-attachments/assets/2eae265a-9d92-4b59-a2b7-71eee84d92da" />
 
-Several other materials can be used to make good quality tinder, such as [Birch Bark](Birch-Bark), most [Fibers](Textile) and [Twine](Twine).
+Several other materials can be used to make good quality tinder, such as [Birch Bark](Bark), most [Fibers](Textile) and [Twine](Twine).
 
 ### Usage
 
