@@ -28,6 +28,7 @@ The following materials can be twisted into rope.
 |---|---|---|
 | Linen String | 16 | 4 | 
 | Bark Cordage | 12 | 6 |
+| [Nettle Twine](Nettle) | 16 | 8 |
 | [Sisal Twine](Twine) | 8 | 4 |
 | [Jute Twine](Twine) | 12 | 6 |
 
