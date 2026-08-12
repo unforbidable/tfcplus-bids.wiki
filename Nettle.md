@@ -10,7 +10,7 @@ Nettles can be found in clusters near bodies of water, more abundantly so near r
 
 ### Usage
 
-Nettles can be processed into fibers and those can be spun into [Twine](Twine), twisted into rope and woven onto burlap.
+Nettles can be processed into fibers and those can be spun into [Twine](Twine), twisted into [Ropes](Primitive-Rope-Maker) and woven onto burlap.
 
 | Step | Output |
 |---|---|
