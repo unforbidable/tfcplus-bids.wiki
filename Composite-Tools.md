@@ -36,4 +36,4 @@ Set the value of `Crafting.removeOriginalStoneToolRecipes` to `true` to prevent 
 
 ### Notes
 
-* A [Hand Axe](Hand-Axe) can be crafted prior to crafting composite tools to help harvest straw, sticks and perform other tasks.
+* A [Hand Axe](Hand-Axe) can be crafted prior to crafting composite tools to help harvest straw, sticks, and even tree branches easily, and perform other tasks such as scraping material on a [Processing Surface](Processing-Surface).
