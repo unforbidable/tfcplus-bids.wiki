@@ -23,10 +23,10 @@ Dependind on what kind of binding is used, composite tools get a durability and 
 
 | Bidning | Bonus |
 |---|---|
-| Grass cordage | 10% |
-| Sinew | 50% |
-| Bark cordage | 100% |
-| String | 100% |
+| Grass cordage | 20% |
+| Yarns | 20% |
+| Bark cordage and twines | 100% |
+| Sinew, String | 100% |
 
 ### TFC Compatibility
 
