@@ -26,7 +26,7 @@ The humidity of the environment can also affect ignition chance, but this option
 
 When fire starting operation is successful and for some reason fire cannot started (usually due to lack of fuel), the tinder, if any, used to start the fire instead catches fire and becomes [Smoldering Tinder](Tinder#smoldering). [Smoldering Tinder](Tinder#smoldering) can be used to lit a fire until it burns down. [Tinder](Tinder) can also catch fire from certain fire sources, but [Smoldering Tinder](Tinder#smoldering) created in this manner burns down a lot sooner.
 
-Blocks such as Bloomer and Blast Furnace can only be lit using [Smoldering Tinder](Tinder#smoldering).
+Blocks such as Bloomery and Blast Furnace can only be lit using [Smoldering Tinder](Tinder#smoldering).
 
 ### Notes
 
