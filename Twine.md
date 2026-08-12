@@ -4,7 +4,7 @@ Twine is thick and strong cordage made by spinning and twisting strands of certa
 
 ### Recipe
 
-Twines are spun using a [Spindle](Spindle) from [Jute](Textile#Jute) or [Sisal](Textile#Sisal) fibers.
+Twines are spun using a [Spindle](Spindle) from [Nettle](Nettle), [Jute](Textile#Jute) or [Sisal](Textile#Sisal) fibers.
 
 ### Usage
 
