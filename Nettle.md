@@ -23,3 +23,4 @@ Nettles can be processed into fibers and those can be spun into [Twine](Twine), 
 ### Notes
 
 * Heckling Nettle fibers mainly removes woody parts and does not produce tow.
+* Nettles currently do not regenerate in Spring.
