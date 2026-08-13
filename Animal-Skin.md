@@ -60,7 +60,7 @@ To dehair a prepared skin, place it on a Processing surface and use a scrapping 
 
 More hairy skins will take longer and require more effort to dehair. Preparing skin in lime and lye greatly reduces the effort needed.
 
-Dehairing does affect the decay rate.
+Dehairing does not affect the decay rate.
 
 #### Rawhide
 
