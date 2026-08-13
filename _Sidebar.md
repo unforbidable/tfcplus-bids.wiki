@@ -15,7 +15,7 @@ Tools -
 [Bone Heckle](Heckle),
 [Primitive Rope Maker](Primitive-Rope-Maker),
 [Wooden Mallet](Wooden-Mallet),
-[Scutching Knife](Scutching-Knife)
+[Scutching Knife](Scutching-Knife),
 [Firestarters](Firestarter)
 
 Equipment -
@@ -107,7 +107,8 @@ Materials -
 [Bone Knife Blade](Heckle#bone-knife-blade),
 [Wood Ash Lye](Soap#wood-ash-lye),
 [Soap](Soap),
-[Linseed Oil](Edible-Seeds#flax)
+[Linseed Oil](Edible-Seeds#flax),
+[Tinder](Tinder)
 
 World Gen -
 [Aquifer](Aquifer),
