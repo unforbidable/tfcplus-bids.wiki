@@ -16,7 +16,7 @@ Tools -
 [Primitive Rope Maker](Primitive-Rope-Maker),
 [Wooden Mallet](Wooden-Mallet),
 [Scutching Knife](Scutching-Knife)
-
+[Firestarters](Firestarter)
 
 Equipment -
 [Birch Bark Bag](Birch-Bark-Sheet),
@@ -111,7 +111,8 @@ Materials -
 
 World Gen -
 [Aquifer](Aquifer),
-[More Crops](More-Crops)
+[More Crops](More-Crops),
+[Nettle](Nettle)
 
 Crafting -
 [Woodworking](Woodworking)
