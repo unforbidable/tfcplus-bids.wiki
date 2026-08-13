@@ -91,7 +91,7 @@ Work the skin by using it against a [Staking Post](Staking-Post). After a while 
 Drying and staking intervals are not exactly defined, although the process is bound to the following rules:
 
 * The process is started and finished with drying
-* More staking is needed at the start of the process than near the end.
+* Neither drying nor staking progress can be pushed too far ahead of one another.
 
 Repeat until skin has been sufficiently dried and worked, and the tanned skin turns into leather. Typically multiple pieces of leather are retrieved, depending on the skin size and final decay.
 
