@@ -1,6 +1,6 @@
 ### About Bids and Pieces
 
-This addon is a collection of features that try to come together to extend the world of TFC+ far and wide, and especially back.
+This addon is a collection of features that try to come together to extend the world of TFC+ far and wide, but especially back.
 
 You won't find huge conceptual changes here, or anything that upsets the progression and balance... much. To the contrary, many features simply add things to do in the early tech levels, perhaps even lessening the urge to progress, although with limited scope and function, so that the reasons to progress are not entirely removed.
 
