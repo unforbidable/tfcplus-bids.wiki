@@ -1,12 +1,10 @@
 ### About Bids and Pieces
 
-This addon is inspired by suggestions and in some case bare mentions of features in the official TFC+ discord, and in some cases years old. 
+This addon is a collection of features that try to come together to extend the world of TFC+ far and wide, and especially back.
 
-Any addition is designed in a way that fits into the world of TFC, and especially of TFC+ as envisioned by Dunk, as close as possible, considering my limited skill and my own biases, while adhering to the historical record of the world, as truly as possible. 
+You won't find huge conceptual changes here, or anything that upsets the progression and balance... much. To the contrary, many features simply add things to do in the early tech levels, perhaps even lessening the urge to progress, although with limited scope and function, so that the reasons to progress are not entirely removed.
 
-As such you won't find huge conceptual changes here, or anything that upsets the progression and balance... much. To the contrary, many features simply add things to do in the lower tech levels, perhaps even lessening the urge to progress, although with limited scope and function, so that the reasons to progress are not entirely removed.
-
-Specifically, among other things, this mod expands the Stone Age period of the game by adding means to quarry and carve stone and create simple stone machines for grinding and pressing, and allows rough stone and logs as material for buildings and fences, all quite appropriate for the Neolithic period.
+While TFC+ places you into Neolithic era one step away from metallurgy, with this addon, you are at liberty to hang back and survive as a post-glacial Mesolithic hunter-gatherer and then prosper as a Neolithic farmer shaping stone and wood alike to your advantage.
 
 [Getting Started](How-To-Play)
 
