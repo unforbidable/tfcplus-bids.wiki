@@ -10,7 +10,7 @@ Bracken Fern can slowly regenerate after being harvested as long as some plants 
 
 ### Usage
 
-Braken Fern can hatvested to yield rhizomes. They are harvested by hand or [Hand Axe](Hand-Axe) which takes a while. Harvest during fall and winter yields more weight.
+Braken Fern can hatvested to yield rhizomes. They are harvested by hand or [Hand Axe](Hand-Axe) which takes a while. Harvest during fall and winter yields bigger rhizomes.
 
 Braken Fern rhyzomes can be eaten when cooked or turned into flour.
 
