@@ -4,7 +4,7 @@ This addon is a collection of features that try to come together to extend the w
 
 You won't find huge conceptual changes here, or anything that upsets the progression and balance... much. To the contrary, many features simply add things to do in the early tech levels, perhaps even lessening the urge to progress, although with limited scope and function, so that the reasons to progress are not entirely removed.
 
-While TFC+ places you into Neolithic era one step away from metallurgy, with this addon, you are at liberty to hang back and survive as a post-glacial Mesolithic hunter-gatherer utilizing enhanced stone tools, weapons and pre-pottery textiles and then prosper as a Neolithic farmer shaping stone and wood alike to your advantage.
+While TFC+ places you into Neolithic era one step away from metallurgy, with this addon, you are at liberty to hang back and survive as a post-glacial Mesolithic hunter-gatherer utilizing enhanced stone tools, weapons and pre-pottery textiles and then prosper as a Neolithic farmer-builder shaping stone and wood alike to your advantage.
 
 [Getting Started](How-To-Play)
 
