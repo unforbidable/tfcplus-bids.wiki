@@ -138,6 +138,7 @@ Mod content is sorted into several categories.
 * [Staking Post](Staking-Post)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
+* [Bracken Fern](Bracken-Fern)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
