@@ -8,6 +8,7 @@ Right click when holding a Woodworking material to open the woodworking GUI, the
 
 * Log
 * Board
+* Pole
 * [Bone](Woodworking#bone-carving)
 
 The outline of the material placed in the input slot is displayed in the crafting area. Material is always placed with vertical grain orientation.
@@ -16,13 +17,13 @@ The outline of the material placed in the input slot is displayed in the craftin
 
 Depending on the tools available to the player, different actions are available.
 
-* Knife - cut out a triangle of material from an edge
+* Knife - cut out a triangle or square of material from an edge
 * [Drill](Drill) - cut out a hole in the material
 * Axe - cut (wide) material all the way through along the grain (vertically) or cut out a rhombus from an edge against the grain (horizontally)
 * Saw - partially cut (narrow) material along or across the grain from an edge
 * Chisel - cut out a short line from an edge or where the material has been cut or drilled.
 
-Knife, chisel and drill can only work flat material such as a board. Axes cannot be used to work delicate material.
+Knife, chisel and drill can only work flat material such as a board. Axes cannot be used to work delicate material such as poles.
 
 Some tools offer more than one action, different orientations and shapes. Right click to select the next available action. When possible, such action is chosen that is most fitting given the location of the cursor and other context.
 
@@ -59,6 +60,7 @@ Following items can be produced by Woodworking:
 * Lumber
 * Support Beam
 * Paddle
+* Wooden Spear
 * [Wooden Mallet](Wooden-Mallet)
 * [Scutching Knife](Scutching-Knife)
 * [Wooden Comb Paddle](Card#Comb-Paddle)
