@@ -93,7 +93,7 @@ Drying and staking intervals are not exactly defined, although the process is bo
 * The process is started and finished with drying
 * Neither drying nor staking progress can be pushed too far ahead of one another.
 
-Repeat until skin has been sufficiently dried and worked, and the tanned skin turns into leather. Typically multiple pieces of leather are retrieved, depending on the skin size and final decay.
+Repeat until skin has been sufficiently dried and worked, and the tanned skin turns into leather. 
 
 Preserved Skin can be soaked and dehaired and eventually turned into rawhide or leather.
 
@@ -111,7 +111,7 @@ Skins have weight, much like food does, which specifies how much fur, rawhide, o
 
 When a skin is looted from a butchered animal, the initial weight is always larger than the original rawhide or fur size, partially depending on the size of the specific animal, and more so on the butchering skill of the player.
 
-The final weight may be reduced if the skin sustains significant decay.
+The final weight may be reduced if the skin sustains significant decay during its processing.
 
 ### Knapping
 
