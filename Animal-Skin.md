@@ -22,13 +22,11 @@ Rinsing a fleshed skin reduces the decay rate even more.
 
 #### Salting and Smoking
 
-Fresh, Fleshed and Clean skin can be salted and smoked to reduce its decay rate even further.
+Fresh, Fleshed and Clean skin can be salted and smoked to reduce its decay rate, although these effects are removed when the skin is soaked.
 
 Combine the skin with with salt in the crafting grid to salt it the same way food is done.
 
 Place a skin on a Drying Rack located over a lit firepit to smoke it.
-
-Salting and smoking effects are removed when the skin is soaked.
 
 #### Complete Preservation
 
@@ -101,11 +99,35 @@ Preserved Skin can be soaked and dehaired and eventually turned into rawhide or 
 
 Rawhide can be soaked, tanned and then finished into leather.
 
-### Yield
+### Weight
 
-The player's butchering skill affects the yield as more fresh skin is harvested from animals.
+Skins have weight, much like food does, which specifies how much fur, rawhide, or leather can be taken from it. 
 
-Processed skin that suffered little decay yields extra material.
+* Large - 64 oz
+* Medium - 32 oz
+* Small - 16 oz
+* Tiny - 8 oz
+* Repair patch - 1 oz
+
+When a skin is looted from a butchered animal, the initial weight is always larger than the original rawhide or fur size, partially depending on the size of the specific animal, and more so on the butchering skill of the player.
+
+The final weight may be reduced if the skin sustains significant decay.
+
+### Knapping
+
+Preserved fur, rawhide and leather can be used to make parts of clothing. Right click an eligible skin to open the knapping GUI.
+
+Each time an item is knapped, 16 oz of weight is consumed. Skin that are smaller than 16 oz can be cut into repair patches.
+
+### Cutting
+
+Preserved fur, rawhide and leather can be cut up into fur, rawhide and leather of fixed size. Only fur, rawhide and leather of fixed size can be used in crafting and construction.
+
+Craft a preserved fur, rawhide and leather with a knife in the crafting grid to cut it. Larger sizes are cut first, as long as sufficent weight is available.
+
+* Preserved fur can be cut into Large, Medium, Small size or repair patches.
+* Rawhide can cut into Large, Medium, Small, Tiny size.
+* Leather can be cut into Small size or repair patches.
 
 ### Notes
 
