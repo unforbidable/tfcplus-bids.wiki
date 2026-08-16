@@ -4,7 +4,7 @@ Animal skin relpaces Rawhide and Fur as drops from butchered animals. It spoils,
 
 ### Process
 
-Fresh animal skin decays rapidly and may spoil if not processed or preserved soon. Some of the processing step reduce the decay rate.
+Fresh animal skin decays rapidly and may spoil if not processed or preserved soon. Some of the processing step reduce the decay rate or stop it entirely.
 
 #### Fleshing
 
