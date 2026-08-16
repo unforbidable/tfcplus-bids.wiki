@@ -10,7 +10,7 @@ Fresh animal skin decays rapidly and may spoil if not processed or preserved soo
 
 Fleshing removes meat and far that remains on the skin.
 
-Place Fresh hide on a Processing Surface and use a scraping tool on it. The fresh skin becomes a fleshed skin.
+Place Fresh hide on a [Processing Surface](Processing-Surface) and use a scraping tool on it. The fresh skin becomes a fleshed skin.
 
 Fleshing greatly reduces the decay rate and should be done as soon as possible.
 
@@ -56,7 +56,7 @@ Although soaking a skin in lime or lye washes of any salt and removes the effect
 
 Dehairing allows finishing a skin into rawhide and eventually into leather.
 
-To dehair a prepared skin, place it on a Processing surface and use a scrapping tool repeatedly. Prepared skin becomes dehaired skin.
+To dehair a prepared skin, place it on a [Processing Surface](Processing-Surface) and use a scrapping tool repeatedly. Prepared skin becomes dehaired skin.
 
 More hairy skins will take longer and require more effort to dehair. Preparing skin in lime and lye greatly reduces the effort needed.
 
