@@ -131,5 +131,5 @@ Craft a preserved fur, rawhide and leather with a knife in the crafting grid to 
 
 ### Notes
 
-* Fleshing, dehairing and finishing animal skins raises the player's butchering skill.
+* Fleshing, dehairing and working animal skins raises the player's butchering skill.
 * Skins cannot be placed in small vessels currently to prevent slowing down the decay.
