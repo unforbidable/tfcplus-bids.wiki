@@ -32,11 +32,13 @@ Salting and smoking effects are removed when the skin is soaked.
 
 #### Complete Preservation
 
-Smoked clean skin can be finished to produce preserved skin that can be used to make clothing and for decoration. 
+Smoked clean skin can be finished to produce preserved skin that can be used to make clothing (fur) and for decoration. 
 
 To make Preserved Skin, simply place smoked clean skin on a [Drying Frame](Drying-Frame) and let it dry off.
 
 Preserved skin no longer decays.
+
+Preserved skin can be soaked, turning into Clean skin again, and then in can be processed into rawhide or leather.
 
 #### Liming
 
