@@ -129,6 +129,13 @@ Craft a preserved fur, rawhide and leather with a knife in the crafting grid to 
 * Rawhide can cut into Large, Medium, Small, Tiny size.
 * Leather can be cut into Small size or repair patches.
 
+### Merging
+
+In lieu of normal item stacking, certain skins can be merged together to produce one skin of combined weight.
+
+* Preserved fur and rawhide - only left-over pieces smaller than 16 oz can be merged together
+* Leather - pieces of any size can be merged together up to the maximum weight of 160 oz
+
 ### Notes
 
 * Fleshing, dehairing and working animal skins raises the player's butchering skill.
