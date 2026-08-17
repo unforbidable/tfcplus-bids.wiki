@@ -41,54 +41,44 @@ Content is organized by technological age when it becomes relevant.
 
 ### Neolithic
 
+* Use [Drill](Drill) to [Quarry](Quarry) [Rough Stone](Rough-Stone) to build walls and floors and [Fences](Rough-Stone-Fence)
+* [Carve](Carving) rough stone to create stone devices such as [Saddle Quern](Saddle-Quern) and [Stone Press](Stone-Press)
 * [More Crops](More-Crops) with cultivation, fall sowing and more
-
+* [Mud Brick Chimney](Mud-Brick-Chimney) enabling basic [Kilns](Kiln)
+* [Log Walls](Log-Wall) from [Peeled Logs](Peeled-Log) for log cabin style buildings
+* Find [Aquifer](Aquifer) to setup wells and use [Bucket and Rope](Bucket-and-Rope) to draw water.
+* [Clay Crucibles](Crucible) with limited features
+* [Furnace](Furnace) for making glass in a crucible
+* Prepare meals and cooking mixtures in [Large Bowls](Large-Bowl) using a [Cooking Prep](Cooking-Prep)
+* [Cooking Pot](Cooking-Pot) for cooking food, cooking mixes into meals, and more
+* Simple [Straw Nest](Straw-Nest) for chicken to lay a small amount of eggs
 
 ### Modern
 
 * [Ore Bits](Ore-Bits) to make smelting and the math easier
-
+* New [Fireclay Crucible](Crucible) with more features
+* [Fire Brick Chimney](Fire-Brick-Chimney)
+enabling more advanced [Kilns](Kiln)
+* [Palisade](Palisade) as for defense and to create terrases
+* [Axle Wall Bearing](Axle-Wall-Bearing) for seamless passage of axles through walls
+* [Screw Press](Screw-Press) using the power of mechanisms
 
 _TODO rest to be sorted into ages also_
 
 
-#### Blocks
-
-* [Mud Brick Chimney](Mud-Brick-Chimney)
-* [Rough Stone and Rough Stone Bricks](Rough-Stone)
-* [Log Walls](Log-Wall)
-* [Palisade](Palisade)
-* [Fire Brick Chimney](Fire-Brick-Chimney)
-* [Rough Stone Fence](Rough-Stone-Fence)
-* [Aquifer](Aquifer) as a source of fresh water 
-
 #### Devices
 
-* [Clay and Fireclay Crucible](Crucible)
-* [Furnace](Furnace)
-* [Quarry](Quarry)
-* [Stone and Wood Carving](Carving)
 * [Trapping Pit](Trapping-Pit)
-* [Saddle Quern](Saddle-Quern)
-* [Stone Press](Stone-Press)
 * [Clay Lamp](Clay-Lamp)
 * [Wall Hook](Wall-Hook)
-* [Cooking Pot](Cooking-Pot)
-* [Cooking Prep](Cooking-Prep)
-* [Axle Wall Bearing](Axle-Wall-Bearing)
-* [Screw Press](Screw-Press)
-* [Straw Nest](Straw-Nest)
-* [More Kilns](Kiln)
 
 #### Tools
 
 * [Metal Blowpipe](Metal-Blowpipe)
-* [Drill](Drill)
 * [Flail](Flail)
 
 #### Material
 
-* [Peeled Logs](Peeled-Log)
 * [Ceramic Pipe](Ceramic-Pipe)
 * [Plug and Feather](Plug-and-Feather)
 * [Unfinished Anvil](Unfinished-Anvil)
@@ -99,8 +89,6 @@ _TODO rest to be sorted into ages also_
 
 * [Drinking Glass, Shot Glass and Glass Jug](Drinking-Glass)
 * [Clay Mug](Clay-Mug)
-* [Bucket and Rope](Bucket-and-Rope)
-* [Large Bowl](Large-Bowl)
 * [Pail](Pail)
 
 #### Food
