@@ -22,7 +22,6 @@ Content is organized by technological age when it becomes relevant.
 * Enhanced [Firepit](Firepit) and Straw [Tinder](Tinder) with [Fire Plow](Firestarter) as the basic fire starter
 * Basic [Woodworking](Woodworking) can be used to craft wooden spears
 * [Hardened Wooden Spear](Hardened-Wooden-Spear) using firepit
-* [Wattle Trapdoor](Wattle-Trapdoor) and [Wattle Gate](Wattle-Gate) to complement wattle fences
 * [Processing Surface](Processing-Surface), [Soaking Surface](Soaking-Surface), [Drying Surface](Drying-Surface) to process, soak and dry materials
 * [Decorative Surface](Decorative-Surface) to place certain items on floors and walls
 * Single block [Drying Rack](Drying-Rack)
@@ -38,6 +37,7 @@ Content is organized by technological age when it becomes relevant.
 * [Bark](Bark) and [Nettle](Nettle) as an alternative source for ropes, cordage, twine and burlap
 * [Birch Bark Sheet](Birch-Bark-Sheet) for containers and clothing
 * Expanded [Textile](Textile) processing into [Twine](Twine) and more using new tools such as [Card](Card), [Heckle](Heckle), [Spindle](Spindle), [Primitive Rope Maker](Primitive-Rope-Maker), [Wooden Mallet](Wooden-Mallet), [Scutching Knife](Scutching-Knife)
+* [Wattle Trapdoor](Wattle-Trapdoor) and [Wattle Gate](Wattle-Gate) to complement wattle fences
 
 ### Neolithic
 
