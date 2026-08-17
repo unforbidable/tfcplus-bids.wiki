@@ -20,27 +20,25 @@ Place fleshed skin in fresh water to rinse it thoroughly. Fleshed hide becomes C
 
 Rinsing a fleshed skin reduces the decay rate even more.
 
-#### Salting and Smoking
+#### Salting
 
-Fresh, Fleshed and Clean skin can be salted and smoked to reduce its decay rate, although these effects are removed when the skin is soaked.
+Skin can be salted  to reduce its decay rate, although the effect is removed when the skin is soaked.
 
-Combine the skin with with salt in the crafting grid to salt it the same way food is done.
-
-Place a skin on a Drying Rack located over a lit firepit to smoke it.
+Combine the skin with salt in the crafting grid to salt it the same way food is done.
 
 #### Complete Preservation
 
-Smoked clean skin can be finished to produce preserved skin that can be used to make clothing (fur) and for decoration. 
+Clean skin can be finished to produce preserved skin that can be used to make clothing (fur) and for decoration. 
 
-To make Preserved Skin, simply place smoked clean skin on a [Drying Frame](Drying-Frame) and let it dry off.
+To make Preserved Skin, simply place Clean skin on a [Drying Rack](Drying-Rack) located over a lit firepit to smoke it.
 
 Preserved skin no longer decays.
 
-Preserved skin can be soaked, turning into Clean skin again, and then in can be processed into rawhide or leather.
+Preserved skin can be soaked again, turning back into Clean skin, and then in can be processed into rawhide or leather.
 
 #### Liming
 
-To make rawhide or leather, first the hair needs to be removed from the skin. Liming allows the hair to loosen up and prepares the skin for dehairing.
+To make rawhide or leather, any hair needs to be removed from the skin first. Liming allows the hair to loosen up and prepares the skin for dehairing.
 
 Soak clean skin in lime water to prepare it. The clean skin becomes a prepared skin.
 
@@ -48,9 +46,9 @@ In absence of lime, weak wood ash lye can be used to prepare a clean skin.
 
 If neither lime or lye is available, sufficiently decayed skin loosen its hair on its own. However, keep in mind that decay will likely reduce the finished yield. 
 
-Taking advantage of decay in this way may be difficult in cold environment when decay rate is reduced. Salted or smoked skins can be washed to remove these modifier.
+Taking advantage of decay in this way may be difficult in cold environment when decay rate is reduced. Salted skins can be soaked to remove these modifier.
 
-Although soaking a skin in lime or lye washes of any salt and removes the effect of smoking, doing so greatly reduces the decay rate on its own.
+Although soaking a skin in lime or lye washes of any salt, doing so greatly reduces the decay rate on its own.
 
 #### Dehairing
 
