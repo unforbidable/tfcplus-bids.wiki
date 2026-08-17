@@ -14,19 +14,52 @@ While TFC+ places you into Neolithic era one step away from metallurgy, with thi
 
 ### Content
 
-Mod content is sorted into several categories.
+Content is organized by technological age when it becomes relevant.
+
+#### Paleolithic
+
+* [Hand Axe](Hand-Axe) as the very first tool
+* Enhanced [Firepit](Firepit) and Straw [Tinder](Tinder) with [Fire Plow](Firestarter) as the basic fire starter
+* Basic [Woodworking](Woodworking) can be used to craft wooden spears
+* [Wattle Trapdoor](Wattle-Trapdoor) and [Wattle Gate](Wattle-Gate) to complement wattle fences
+* [Processing Surface](Processing-Surface), [Soaking Surface](Soaking-Surface), [Drying Surface](Drying-Surface) to process, soak and dry materials
+* [Decorative Surface](Decorative-Surface) to place certain items on floors and walls
+* Single block [Drying Rack](Drying-Rack)
+* [Stick Bundles](Stick-Bundle) to organize your sticks
+
+#### Mesolithic
+
+* Stone [Composite Tools](Composite-Tools) using binding
+* Extended [Drying Rack](Drying-Rack) using binding
+* [Adze](Adze) for [Wood Carving](Carving), peeling bark and more
+* [Wood Pile](Wood-Pile) for wood storage and more 
+* [Chopping Block](Chopping-Block) for making [Firewood](Firewood)
+* [Bark](Bark) and [Nettle](Nettle) as an alternative source for ropes, cordage, twine and burlap
+* [Birch Bark Sheet](Birch-Bark-Sheet) for containers and clothing
+* Expanded [Textile](Textile) processing into [Twine](Twine) and more using new tools such as [Card](Card), [Heckle](Heckle), [Spindle](Spindle), [Primitive Rope Maker](Primitive-Rope-Maker), [Wooden Mallet](Wooden-Mallet), [Scutching Knife](Scutching-Knife)
+
+### Neolithic
+
+* [More Crops](More-Crops) with cultivation, fall sowing and more
+
+
+### Modern
+
+* [Ore Bits](Ore-Bits) to make smelting and the math easier
+
+
+_TODO rest to be sorted into ages also_
+
 
 #### Blocks
 
 * [Mud Brick Chimney](Mud-Brick-Chimney)
 * [Rough Stone and Rough Stone Bricks](Rough-Stone)
 * [Log Walls](Log-Wall)
-* [Wattle Trapdoor](Wattle-Trapdoor)
-* [Wattle Gate](Wattle-Gate)
-* [Aquifer](Aquifer)
 * [Palisade](Palisade)
 * [Fire Brick Chimney](Fire-Brick-Chimney)
 * [Rough Stone Fence](Rough-Stone-Fence)
+* [Aquifer](Aquifer) as a source of fresh water 
 
 #### Devices
 
@@ -34,10 +67,6 @@ Mod content is sorted into several categories.
 * [Furnace](Furnace)
 * [Quarry](Quarry)
 * [Stone and Wood Carving](Carving)
-* [Wood Pile](Wood-Pile)
-* [Firepit](Firepit)
-* [Drying Rack](Drying-Rack)
-* [Chopping Block](Chopping-Block)
 * [Trapping Pit](Trapping-Pit)
 * [Saddle Quern](Saddle-Quern)
 * [Stone Press](Stone-Press)
@@ -49,43 +78,21 @@ Mod content is sorted into several categories.
 * [Screw Press](Screw-Press)
 * [Straw Nest](Straw-Nest)
 * [More Kilns](Kiln)
-* [Processing Surface](Processing-Surface)
-* [Decorative Surface](Decorative-Surface)
-* [Soaking Surface](Soaking-Surface)
-* [Drying Surface](Drying-Surface)
 
 #### Tools
 
 * [Metal Blowpipe](Metal-Blowpipe)
 * [Drill](Drill)
-* [Adze](Adze)
-* [Hand Axe](Hand-Axe)
-* [Composite Tools](Composite-Tools)
-* [Card](Card)
-* [Heckle](Heckle)
-* [Spindle](Spindle)
-* [Primitive Rope Maker](Primitive-Rope-Maker)
-* [Wooden Mallet](Wooden-Mallet)
-* [Scutching Knife](Scutching-Knife)
 * [Flail](Flail)
-* [Firestarter](Firestarter)
 
 #### Material
 
-* [Ore Bits](Ore-Bits)
-* [Ceramic Pipe](Ceramic-Pipe)
 * [Peeled Logs](Peeled-Log)
-* [Small Bundle of Sticks and Tied Bundle of Sticks](Stick-Bundle)
-* [Bark](Bark)
-* [Firewood](Firewood)
-* [Birch Bark Sheet](Birch-Bark-Sheet)
+* [Ceramic Pipe](Ceramic-Pipe)
 * [Plug and Feather](Plug-and-Feather)
 * [Unfinished Anvil](Unfinished-Anvil)
 * [Steaming Mesh](Steaming-Mesh)
-* [Textile](Textile)
-* [Twine](Twine)
 * [Soap](Soap)
-* [Tinder](Tinder)
 
 #### Containers
 
@@ -104,15 +111,6 @@ Mod content is sorted into several categories.
 * [Fish Oil](Fish-Oil)
 * [More Milk](More-Milk)
 * [Edible Seeds](Edible-Seeds)
-
-#### Plants
-
-* [More Crops](More-Crops)
-* [Nettle](Nettle)
-
-#### Crafting
-
-* [Woodworking](Woodworking)
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
