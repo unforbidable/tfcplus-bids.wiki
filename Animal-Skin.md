@@ -12,7 +12,7 @@ Fleshing removes meat and far that remains on the skin.
 
 Place Fresh hide on a [Processing Surface](Processing-Surface) and use a scraping tool on it. The fresh skin becomes a fleshed skin.
 
-Fleshing greatly reduces the decay rate and should be done as soon as possible.
+Fleshing greatly reduces the decay rate and should be done as soon as possible. In addition, a portion of decay is restored.
 
 #### Rinsing
 
@@ -28,7 +28,7 @@ Combine the skin with salt in the crafting grid to salt it the same way food is 
 
 #### Complete Preservation
 
-Clean skin can be finished to produce preserved skin that can be used to make clothing (fur) and for decoration. 
+Clean skin can be finished to produce preserved skin that can used for decoration, fur clothing, or simply to postpone further processing.
 
 To make Preserved Skin, simply place Clean skin on a [Drying Rack](Drying-Rack) located over a lit firepit to smoke it.
 
@@ -58,7 +58,7 @@ To dehair a prepared skin, place it on a [Processing Surface](Processing-Surface
 
 More hairy skins will take longer and require more effort to dehair. Preparing skin in lime and lye greatly reduces the effort needed.
 
-Dehairing does not affect the decay rate.
+Dehairing does not affect the decay rate, but some of existing decay is restored.
 
 #### Rawhide
 
