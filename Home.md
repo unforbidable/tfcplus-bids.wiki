@@ -124,6 +124,8 @@ _TODO rest to be sorted into ages also_
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
 * [Bracken Fern](Bracken-Fern)
+* [Digging Stick](Digging-Stick)
+* [Drying Pegs](Drying-Pegs)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
