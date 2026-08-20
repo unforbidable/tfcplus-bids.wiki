@@ -4,4 +4,6 @@ Drying frame is a construction that allows material to get stretched while it dr
 
 ### Construction
 
-Wooden shafts are needed for the construction of a drying frame.
+The total of 4 Wooden shafts and 4 strings or twine are needed for the construction of a Drying Frame.
+
+Place down two shafts with a single block between them. 
