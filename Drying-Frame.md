@@ -4,4 +4,4 @@ Drying frame is a construction that allows material to get stretched while it dr
 
 The construction requires a saw.
 
-See [Geound Pegging](Ground-Pegging) for a more primitive method using [Digging Sticks](Digging-Stick) as pegs.
+See [Drying Pegs](Drying-Pegs) for a more primitive method using [Digging Sticks](Digging-Stick) as pegs.
