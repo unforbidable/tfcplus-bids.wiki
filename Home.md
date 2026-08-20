@@ -31,7 +31,7 @@ Content is organized by technological age when it becomes relevant.
 
 * Stone [Composite Tools](Composite-Tools) using binding
 * Extended [Drying Rack](Drying-Rack) using binding
-* [Adze](Adze) for [Wood Carving](Carving), peeling bark and more
+* [Adze](Adze) for [Block Carving](Carving), peeling bark and more
 * [Wood Pile](Wood-Pile) for wood storage and more 
 * [Chopping Block](Chopping-Block) for making [Firewood](Firewood)
 * [Bark](Bark) and [Nettle](Nettle) as an alternative source for ropes, cordage, twine and burlap
