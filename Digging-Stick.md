@@ -13,7 +13,7 @@ Digging stick is an effective tool for harvesting the following blocks:
 * [Bracken Fern](Bracken-Fern)
 * Crops of root vegetables
 
-Digging stick can be placed in the ground creating a wooden peg.
+Digging stick can be placed in the soil creating a wooden peg.
 
 ### Notes
 
