@@ -13,9 +13,18 @@ Digging stick is an effective tool for harvesting the following blocks:
 * [Bracken Fern](Bracken-Fern)
 * Crops of root vegetables
 
-Digging stick can be placed in the soil creating a wooden peg.
+Hardened digging stick can be placed in the soil creating a wooden peg.
+
+### Wooden Peg
+
+Hold a hardened digging stick and right click the top of a grass, dirt or clay block while sneaking to place a wood peg.
+
+Damaged digging sticks can be used as well, although they might loose some durability in the process.
+
+Wooden pegs can be simply broken to retrieve a hardened digging stick.
+
+A single animal can be leashed to a wooden peg.
 
 ### Notes
 
 * Digging sticks can be used to form [Drying Pegs](Drying-Pegs).
-
