@@ -20,6 +20,6 @@ Roast, break, soak, strain, dry.
 
 ### Notes
 
-* Although Bracken Fern cannot be cultivated there are sometimes ways to encourage its regrowth.
+* Bracken Fern cannot be cultivated but there are sometimes ways to encourage its regrowth.
 * Although being a lenthy process, making flour from rhizomes and then baking it into flat bread results in much greater nutrition.
 * Fern flour has lower decay rate than the rhizomes and thus is ideal for preservation.
