@@ -64,7 +64,7 @@ Dehairing does not affect the decay rate, but some of existing decay is restored
 
 Dehaired skin can be finished into a rawhide.
 
-To make rawhide, place dehaired skin on a [Drying Frame](Drying-Frame) and let it dry off.
+To make rawhide, place dehaired skin on [Drying Pegs](Drying-Pegs) or a [Drying Frame](Drying-Frame) and let it dry out while stretched.
 
 Rawhide no longer decays.
 
@@ -82,7 +82,7 @@ Tanning greatly reduces decay rate.
 
 Making leather from tanned skin consists of drying and staking the skin.
 
-To make Leather, start by placing a tanned skin on a [Drying Frame](Drying-Frame) to dry it. After a while the skin will stop drying, which means it is time to work the skin.
+To make Leather, start by placing a tanned skin on [Drying Pegs](Drying-Pegs) or a [Drying Frame](Drying-Frame) to dry it while stretched. After a while the skin will stop drying, which means it is time to work the skin.
 
 Work the skin by using it against a [Staking Post](Staking-Post). After a while working the skin will stop making progress, which means it is time to dry the skin again.
 
