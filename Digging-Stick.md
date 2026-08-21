@@ -1,6 +1,6 @@
 ### Digging Stick
 
-Digging stick is a tool that helps mainly helps with harvesting certain plants and crops.
+Digging stick is a primitive tool that mainly helps with harvesting certain plants and crops.
 
 ### Recipe
 
