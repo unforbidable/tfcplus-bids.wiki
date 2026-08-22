@@ -6,6 +6,14 @@ Animal skin relpaces Rawhide and Fur as drops from butchered animals. It spoils,
 
 Fresh animal skin decays rapidly and may spoil if not processed or preserved soon. Some of the processing step reduce the decay rate or stop it entirely.
 
+#### Salting
+
+Skin can be salted to reduce its decay rate, although the effect is removed when the skin is soaked or scraped.
+
+Some processing steps require that salted skin is rinsed off first.
+
+Combine the skin with salt in the crafting grid to salt it the same way food is done.
+
 #### Fleshing
 
 Fleshing removes meat and far that remains on the skin.
@@ -19,12 +27,6 @@ Fleshing greatly reduces the decay rate and should be done as soon as possible. 
 Place fleshed skin in fresh water to rinse it thoroughly. Fleshed hide becomes Clean skin.
 
 Rinsing a fleshed skin reduces the decay rate even more.
-
-#### Salting
-
-Skin can be salted  to reduce its decay rate, although the effect is removed when the skin is soaked.
-
-Combine the skin with salt in the crafting grid to salt it the same way food is done.
 
 #### Complete Preservation
 
