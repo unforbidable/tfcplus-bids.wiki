@@ -126,6 +126,7 @@ _TODO rest to be sorted into ages also_
 * [Bracken Fern](Bracken-Fern)
 * [Digging Stick](Digging-Stick)
 * [Drying Pegs](Drying-Pegs)
+* [Smoother](Smoother)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
