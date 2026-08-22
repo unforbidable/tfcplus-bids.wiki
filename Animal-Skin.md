@@ -82,16 +82,11 @@ Tanning greatly reduces decay rate.
 
 #### Leather
 
-Making leather from tanned skin consists of drying and staking the skin.
+Making leather from tanned skin consists of drying and working the skin.
 
 To make Leather, start by placing a tanned skin on [Drying Pegs](Drying-Pegs) or a [Drying Frame](Drying-Frame) to dry it while stretched. After a while the skin will stop drying, which means it is time to work the skin.
 
-Work the skin by using it against a [Staking Post](Staking-Post). After a while working the skin will stop making progress, which means it is time to dry the skin again.
-
-Drying and staking intervals are not exactly defined, although the process is bound to the following rules:
-
-* The process is started and finished with drying
-* Neither drying nor staking progress can be pushed too far ahead of one another.
+To work the skin, place it on a [Processing Surface](Processing-Surface) and use a [Smoother](Smoother) on it repeatedly. After a while working the skin will stop making progress, which means it is time to dry the skin again.
 
 Repeat until skin has been sufficiently dried and worked, and the tanned skin turns into leather. 
 
