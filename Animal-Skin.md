@@ -140,3 +140,4 @@ In lieu of normal item stacking, certain skins can be merged together to produce
 
 * Fleshing, dehairing and working animal skins raises the player's butchering skill.
 * Skins cannot be placed in small vessels currently to prevent slowing down the decay.
+* Dehaired skins can be tanned on a [Soaking Surface](Soaking-Surface) in the naturally occuring tannin water in the world.
