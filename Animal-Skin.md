@@ -117,7 +117,7 @@ The final weight may be reduced if the skin sustains significant decay during it
 
 Preserved fur, rawhide and leather can be used to make parts of clothing. Right click an eligible skin to open the knapping GUI.
 
-Each time an item is knapped, 16 oz of weight is consumed. Skin that are smaller than 16 oz can be cut into repair patches.
+Each time an item is knapped, 16 oz of weight is consumed. Skin that are smaller than 16 oz cannot be knapped and can only be cut into repair patches, or merged together.
 
 ### Cutting
 
