@@ -1,6 +1,6 @@
 ### Description
 
-Drying Pegs represent a construction that is used for drying [Rawhide and Leather](Animal-Skin) while stretched.
+Drying Pegs represent a construction that is used for drying [Rawhide and Leather](Animal-Skin) under tension.
 
 ### Construction
 
