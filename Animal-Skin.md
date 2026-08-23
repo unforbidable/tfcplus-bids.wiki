@@ -8,7 +8,7 @@ Fresh animal skin decays rapidly and may spoil if not processed or preserved soo
 
 Skin processing stage overview:
 
-|Stage|Action|Notes|
+|Stage|Acquisition|Notes|
 |---|---|---|
 |Fresh|Animals drop fresh hide||
 |Fleshed|Scrape fresh skin||
@@ -24,11 +24,11 @@ Skin processing stage overview:
 
 Skin product overview:
 
-|Product|Require|Usage|
+|Product|Required|Usage|
 |---|---|---|
-|Preserved skin|Scraping tool, Fire (smoke)|Preserved skin with fur can be used as TFC fur|
-|Rawhide|Scraping tool, Cordage, Lime or Lye (optional)|As TFC Raw Hide|
-|Leather|Scraping tool, Smoothing tool, Cordage, Tannin, Lime or Lye (optional)|As TFC Leather|
+|Preserved skin|Scraping tool, Fire (smoke)|Fur-bearing preserved skin can be used as TFC fur|
+|Rawhide|Scraping tool, Lime or Lye (optional), Cordage|As TFC Raw Hide|
+|Leather|Scraping tool, Lime or Lye (optional), Tannin, Cordage, Smoothing tool|As TFC Leather|
 
 #### Salting
 
