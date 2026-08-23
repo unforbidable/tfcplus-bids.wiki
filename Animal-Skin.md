@@ -40,7 +40,7 @@ Combine the skin with salt in the crafting grid to salt it the same way food is 
 
 #### Fleshing
 
-Fleshing removes meat and far that remains on the skin.
+Fleshing removes any meat and fat that remains on the skin.
 
 Place Fresh hide on a [Processing Surface](Processing-Surface) and use a scraping tool on it. The fresh skin becomes a fleshed skin.
 
