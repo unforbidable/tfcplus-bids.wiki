@@ -6,6 +6,28 @@ Animal skin relpaces Rawhide and Fur as drops from butchered animals. It spoils,
 
 Fresh animal skin decays rapidly and may spoil if not processed or preserved soon. Some of the processing step reduce the decay rate or stop it entirely.
 
+Quick overview:
+
+|Stage|Action|Notes|
+|---|---|---|
+|Fresh|Animals drop fresh hide||
+|Fleshed|Scrape fresh skin||
+|Clean|Rinse fleshed skin||
+|**Preserved**|Smoke clean skin|Soak to revert back to Clean|
+|Prepared|Soak clean hide in Lime, Lye or let it decay||
+|Dehaired|Scrape prepared hide||
+|**Rawhide**|Dry dehaired skin under tension|Soak to revert back to Dehaired|
+|Tanned|Soak in Tannin||
+|Dried|Dry tanned skin under tension||
+|Smooth|Work dried skin||
+|**Leather**|Continue drying smooth skin under tension||
+
+|Product|Require|Optional|Usage|
+|---|---|---|---|
+|Preserved skin|Scraping tool, Fire||Preserved skin with fur can be used as TFC fur|
+|Rawhide|Scraping tool, Cordage|Lime or Lye|As TFC Raw Hide|
+|Leather|Scraping tool, Smoothing tool, Cordage, Tannin|As TFC Leather|
+
 #### Salting
 
 Skin can be salted to reduce its decay rate, although the effect is removed when the skin is soaked or scraped.
