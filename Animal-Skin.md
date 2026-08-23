@@ -60,7 +60,7 @@ To make Preserved Skin, simply place Clean skin on a [Drying Rack](Drying-Rack) 
 
 Preserved skin no longer decays.
 
-Preserved skin can be soaked again, turning back into Clean skin, and then in can be processed into rawhide or leather.
+Preserved skin can be soaked again, turning back into Clean skin, and then it can be processed into rawhide or leather.
 
 #### Liming
 
