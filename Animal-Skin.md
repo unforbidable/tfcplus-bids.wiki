@@ -14,7 +14,7 @@ Skin processing stage overview:
 |Fleshed|Scrape fresh skin||
 |Clean|Rinse fleshed skin||
 |**Preserved**|Smoke clean skin|Soak to revert back to Clean|
-|Prepared|Soak clean hide in Lime, Lye|Or loosen hair with skin decay|
+|Prepared|Soak clean hide in Lime or Lye|Or loosen hair with skin decay|
 |Dehaired|Scrape prepared hide||
 |**Rawhide**|Dry dehaired skin under tension|Soak to revert back to Dehaired|
 |Tanned|Soak in Tannin||
