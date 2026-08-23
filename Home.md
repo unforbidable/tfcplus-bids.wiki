@@ -20,7 +20,7 @@ Content is organized by technological age when it becomes relevant.
 
 * [Hand Axe](Hand-Axe) as the very first tool
 * Enhanced [Firepit](Firepit) and Straw [Tinder](Tinder) with [Fire Plow](Firestarter) as the basic fire starter
-* Basic [Woodworking](Woodworking) can be used to craft wooden spears
+* Basic [Woodworking](Woodworking) can be used to craft wooden spears, [Digging Stick](Digging-Stick) and more
 * [Hardened Wooden Spear](Hardened-Wooden-Spear) using firepit
 * [Processing Surface](Processing-Surface), [Soaking Surface](Soaking-Surface), [Drying Surface](Drying-Surface) to process, soak and dry materials
 * [Decorative Surface](Decorative-Surface) to place certain items on floors and walls
