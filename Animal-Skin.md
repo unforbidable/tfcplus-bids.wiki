@@ -22,11 +22,11 @@ Quick overview:
 |Smooth|Work dried skin||
 |**Leather**|Continue drying smooth skin under tension||
 
-|Product|Require|Optional|Usage|
-|---|---|---|---|
-|Preserved skin|Scraping tool, Fire||Preserved skin with fur can be used as TFC fur|
-|Rawhide|Scraping tool, Cordage|Lime or Lye|As TFC Raw Hide|
-|Leather|Scraping tool, Smoothing tool, Cordage, Tannin|As TFC Leather|
+|Product|Require|Usage|
+|---|---|---|
+|Preserved skin|Scraping tool, Fire (smoke)|Preserved skin with fur can be used as TFC fur|
+|Rawhide|Scraping tool, Cordage, Lime or Lye (optional)|As TFC Raw Hide|
+|Leather|Scraping tool, Smoothing tool, Cordage, Tannin, Lime or Lye (optional)|As TFC Leather|
 
 #### Salting
 
