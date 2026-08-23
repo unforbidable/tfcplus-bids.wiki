@@ -27,4 +27,4 @@ A single animal can be leashed to a wooden peg.
 
 ### Notes
 
-* Digging sticks can be used to construct [Drying Pegs](Drying-Pegs).
+* Hardened digging sticks can be used to construct [Drying Pegs](Drying-Pegs).
