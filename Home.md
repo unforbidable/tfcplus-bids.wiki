@@ -62,6 +62,7 @@ enabling more advanced [Kilns](Kiln)
 * [Palisade](Palisade) as for defense and to create terrases
 * [Axle Wall Bearing](Axle-Wall-Bearing) for seamless passage of axles through walls
 * [Screw Press](Screw-Press) using the power of mechanisms
+* [Pail](Pail) for milking multiple animals in one go
 
 _TODO rest to be sorted into ages also_
 
@@ -89,7 +90,6 @@ _TODO rest to be sorted into ages also_
 
 * [Drinking Glass, Shot Glass and Glass Jug](Drinking-Glass)
 * [Clay Mug](Clay-Mug)
-* [Pail](Pail)
 
 #### Food
 
