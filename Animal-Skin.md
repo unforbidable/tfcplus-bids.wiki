@@ -118,6 +118,12 @@ Preserved Skin can be soaked and dehaired and eventually turned into rawhide or 
 
 Rawhide can be soaked, tanned and then finished into leather.
 
+### Wool
+
+Skin from a domesticated sheep that has not been sheered will drop a Speepskin with wool. 
+
+Place Clean or Preserved Sheepskin on a [Processing Surface](Processing-Surface) and use a knife to sheer it. The skin becomes a sheered Sheepskin, and wool is given to the player.
+
 ### Weight
 
 Skins have weight, much like food does, which specifies how much fur, rawhide, or leather can be taken from it. 
@@ -160,3 +166,4 @@ In lieu of normal item stacking, certain skins can be merged together to produce
 * Fleshing, dehairing and working animal skins raises the player's butchering skill.
 * Skins cannot be placed in small vessels currently to prevent slowing down the decay.
 * Dehaired skins can be tanned on a [Soaking Surface](Soaking-Surface) in the naturally occuring tannin water in the world.
+* Butchering animals in hot weather should be avoided without exessive use of salt to slow down skin decay.
