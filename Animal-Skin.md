@@ -1,6 +1,6 @@
 ### Description
 
-Animal skin relpaces Rawhide and Fur as drops from butchered animals. It spoils, much like food does, until processed into Preserved hide or fur, Rawhide or Leather.
+Animal skin relpaces Rawhide and Fur as drops from butchered animals. It drcay, much like food does, until processed into Preserved hide or fur, Rawhide or Leather.
 
 ### Process
 
@@ -10,12 +10,12 @@ Skin processing stage overview:
 
 |Stage|Acquisition|Notes|
 |---|---|---|
-|Fresh|Animals drop fresh hide||
-|Fleshed|Scrape fresh skin||
-|Clean|Rinse fleshed skin||
+|Fresh|Animals drop fresh hide|Can be salted|
+|Fleshed|Scrape fresh skin|Can be salted|
+|Clean|Rinse fleshed skin|Can be salted|
 |**Preserved**|Smoke clean skin|Soak to revert back to Clean|
 |Prepared|Soak clean hide in Lime or Lye|Or loosen hair with skin decay|
-|Dehaired|Scrape prepared hide||
+|Dehaired|Scrape prepared hide|Can be salted|
 |**Rawhide**|Dry dehaired skin under tension|Soak to revert back to Dehaired|
 |Tanned|Soak in Tannin||
 |Dried|Dry tanned skin under tension||
