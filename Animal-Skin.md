@@ -32,11 +32,11 @@ Skin product overview:
 
 #### Salting
 
-Skin can be salted to reduce its decay rate, although the effect is removed when the skin is soaked or scraped.
-
-Some processing steps require that salted skin is rinsed off first.
+Fresh, Fleshed, Clean and Dehaired skin can be salted to reduce its decay rate.
 
 Combine the skin with salt in the crafting grid to salt it the same way food is done.
+
+Some processing steps such as Liming and Tanning require that salted skin is rinsed off first. Steps that involve soaking and scrapping remove salt from the skin.
 
 #### Fleshing
 
