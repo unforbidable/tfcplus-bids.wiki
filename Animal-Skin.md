@@ -30,14 +30,6 @@ Skin product overview:
 |Rawhide|Scraping tool, Lime or Lye (optional), Cordage|As TFC Raw Hide|
 |Leather|Scraping tool, Lime or Lye (optional), Tannin, Cordage, Smoothing tool|As TFC Leather|
 
-#### Salting
-
-Fresh, Fleshed, Clean and Dehaired skin can be salted to reduce its decay rate.
-
-Combine the skin with salt in the crafting grid to salt it the same way food is done.
-
-Some processing steps such as Liming and Tanning require that salted skin is rinsed off first. Steps that involve soaking and scrapping remove salt from the skin.
-
 #### Fleshing
 
 Fleshing removes any meat and fat that remains on the skin.
@@ -117,6 +109,14 @@ Repeat until skin has been sufficiently dried and worked, and the tanned skin tu
 Preserved Skin can be soaked and dehaired and eventually turned into rawhide or leather.
 
 Rawhide can be soaked, tanned and then finished into leather.
+
+### Salting
+
+Fresh, Fleshed, Clean and Dehaired skin can be salted to reduce its decay rate.
+
+Combine the skin with salt in the crafting grid to salt it the same way food is done.
+
+Some processing steps such as Liming and Tanning require that salted skin is rinsed off first. Steps that involve soaking and scrapping remove salt from the skin.
 
 ### Wool
 
