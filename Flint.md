@@ -10,8 +10,8 @@ Flint knapping is based on the [Woodworking](Woodworking) system introducing new
 
 * Flint - base material as well as tool
 * Flint Core - material created from flint using a Hammerstone
-* Flint Blade - material dropped when removing bigger chunks from a flint or a Flint Core with a Hammerstone
-* Flint Flake - material dropped when removing smaller chunks from a flint or a Flint Core with a Hammerstone
+* Flint Blade - material crafted from Flint Core using a Hammerstone
+* Flint Flake - material dropped when removing chunks from a flint or a Flint Core with a Hammerstone
 
 Flint knapping tools:
 
