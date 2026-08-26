@@ -127,6 +127,7 @@ _TODO rest to be sorted into ages also_
 * [Digging Stick](Digging-Stick)
 * [Drying Pegs](Drying-Pegs)
 * [Smoother](Smoother)
+* [Flint](Flint)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
