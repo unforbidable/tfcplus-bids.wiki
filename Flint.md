@@ -43,5 +43,5 @@ Composite flint tools require hefting, which can be done with either of the foll
 |Flint Adze|Flint Adze Head + stick|Rawhide strip OR Cordage + Glue|
 |Flint Knife|Flint Knife Blade + stick|Rawhide strip OR Cordage + Glue|
 |Flint Javelin|Flint Knife Blade + pole|Rawhide strip OR Cordage + Glue|
-|Flint Drill Shaft|Flint Drill Head + stick|Rawhide scrap OR Cordage + Glue|
-|Flint Arrow Shaft|Flint Arrowhead + stick|Rawhide scrap OR Cordage + Glue|
+|Flint Drill Shaft|Flint Drill Head + stick|Rawhide scrap OR Glue|
+|Flint Arrow Shaft|Flint Arrowhead + stick|Rawhide scrap OR Glue|
