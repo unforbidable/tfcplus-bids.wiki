@@ -34,7 +34,7 @@ The following rocks are suitable as soft hammerstones:
 * Sandstone
 * Limestone
 
-Alternatively, an antler can be used as a soft hammer. 
+Alternatively, an antler [Billet](Billet) can be used as a soft hammer. 
 
 There is no alternative to rocks when it comes to a hard hammer.
 
