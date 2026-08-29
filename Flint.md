@@ -6,16 +6,38 @@ Compared to Copper, Flint tools are slightly more efficient and do slightly more
 
 ### Knapping
 
-Flint knapping is based on the [Woodworking](Woodworking) system introducing new workable materials:
+Flint knapping is based on the [Woodworking](Woodworking) introducing new tools and workable materials.
 
-* Flint - base material found in the world
-* Flint Core - intermediate material created from flint
-* Flint Flake - material dropped when removing chunks from a flint or a Flint Core
+First step is to reduce a flint found in the world into a flint core using a hard hammerstone.
 
-Flint knapping tools:
+Flint cores are then further reduced and shaped into final products using a soft hammerstone and often a pressure flaker.
 
-* Hammerstone - most rocks can be used, but less durable rocks tend to break more often
-* Pressure Flaker - made from bone, allows for finer flint knapping
+During flint reduction, flint flakes are usually created as a by product. Flint flakes can be shaped into smaller flint products, such as arrowheads and drill heads.
+
+### Hammerstones
+
+Not every rock type is suitable to be used as a hammerstone. To be able to knap flint, specific rock types are needed.
+
+The following rocks are suitable as hard hammerstones:
+
+* Quartzite (best durability)
+* Andesite
+* Gabbro
+* Dacite
+* Diorite
+* Granite
+* Schist
+
+The following rocks are suitable as soft hammerstones:
+
+* Sandstone
+* Limestone
+
+Alternatively, an antler can be used as a soft hammer. 
+
+There is no alternative to rocks when it comes to a hard hammer.
+
+### Recipes
 
 Flint core can be shaped into several products:
 
