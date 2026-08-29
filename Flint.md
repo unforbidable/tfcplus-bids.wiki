@@ -21,6 +21,7 @@ Not every rock type is suitable to be used as a hammerstone. To be able to knap 
 The following rocks are suitable as hard hammerstones:
 
 * Quartzite (best durability)
+* Basalt
 * Andesite
 * Gabbro
 * Dacite
