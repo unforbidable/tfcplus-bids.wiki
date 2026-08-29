@@ -19,7 +19,7 @@ Flint knapping tools:
 
 Flint core can be shaped into several products:
 
-* Flint Hand Axe - flint equivalent of stone [Hand Axe](Hand-Axe)
+* Flint [Hand Axe](Hand-Axe)
 * Flint Axe Head
 * Flint Adze Head
 * Flint Knife Blade
