@@ -1,6 +1,6 @@
 ### Description
 
-Flint can be used to knap Flint tools and tool heads. 
+Flint can be used to create Flint tools and Flint tool heads. 
 
 Compared to Copper, Flint tools are slightly more efficient and do slightly more damage, however their durability is much lower.
 
