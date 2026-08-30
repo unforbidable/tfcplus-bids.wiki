@@ -33,6 +33,7 @@ The following rocks are suitable as soft hammerstones:
 
 * Sandstone
 * Limestone
+* Dolomite
 
 Alternatively, an antler [Billet](Billet) can be used as a soft hammer. 
 
