@@ -41,17 +41,21 @@ Content is organized by technological age when it becomes relevant.
 
 ### Neolithic
 
-* Use [Drill](Drill) to [Quarry](Quarry) [Rough Stone](Rough-Stone) to build walls and floors and [Fences](Rough-Stone-Fence)
+* Use [Drill](Drill) to [Quarry](Quarry) [Rough Stone](Rough-Stone) using [Plug and Feather](Plug-and-Feather) to build stone walls, floors and [Fences](Rough-Stone-Fence)
 * [Carve](Carving) rough stone to create stone devices such as [Saddle Quern](Saddle-Quern) and [Stone Press](Stone-Press)
 * [More Crops](More-Crops) with cultivation, fall sowing and more
-* [Mud Brick Chimney](Mud-Brick-Chimney) enabling basic [Kilns](Kiln)
+* [Mud Brick Chimney](Mud-Brick-Chimney) and [Ceramic Pipe](Ceramic-Pipe) enabling basic [Kilns](Kiln)
 * [Log Walls](Log-Wall) from [Peeled Logs](Peeled-Log) for log cabin style buildings
 * Find [Aquifer](Aquifer) to setup wells and use [Bucket and Rope](Bucket-and-Rope) to draw water.
 * [Clay Crucibles](Crucible) with limited features
 * [Furnace](Furnace) for making glass in a crucible
 * Prepare meals and cooking mixtures in [Large Bowls](Large-Bowl) using a [Cooking Prep](Cooking-Prep)
-* [Cooking Pot](Cooking-Pot) for cooking food, cooking mixes into meals, and more
+* [Cooking Pot](Cooking-Pot) for cooking food, cooking mixes into meals, ateaming with a [Steaming Mesh](Steaming-Mesh) and more
 * Simple [Straw Nest](Straw-Nest) for chicken to lay a small amount of eggs
+* [Flail](Flail) to thresh grains
+* [Metal Blowpipe](Metal-Blowpipe) for blowing glass into various [Drinking Containers](Drinking-Glass)
+* [Clay Mug](Clay-Mug) as a small clay drinking container
+* [Clay Lamp](Clay-Lamp) consuming olive, [Fish](Fish-Oil), [Linseed](Edible-Seeds#Linseed) oils
 
 ### Modern
 
@@ -59,6 +63,7 @@ Content is organized by technological age when it becomes relevant.
 * New [Fireclay Crucible](Crucible) with more features
 * [Fire Brick Chimney](Fire-Brick-Chimney)
 enabling more advanced [Kilns](Kiln)
+* Make anvil by welding double ingots together through [Unfinished Anvil](Unfinished-Anvil)
 * [Palisade](Palisade) as for defense and to create terrases
 * [Axle Wall Bearing](Axle-Wall-Bearing) for seamless passage of axles through walls
 * [Screw Press](Screw-Press) using the power of mechanisms
@@ -70,26 +75,12 @@ _TODO rest to be sorted into ages also_
 #### Devices
 
 * [Trapping Pit](Trapping-Pit)
-* [Clay Lamp](Clay-Lamp)
 * [Wall Hook](Wall-Hook)
-
-#### Tools
-
-* [Metal Blowpipe](Metal-Blowpipe)
-* [Flail](Flail)
 
 #### Material
 
-* [Ceramic Pipe](Ceramic-Pipe)
-* [Plug and Feather](Plug-and-Feather)
-* [Unfinished Anvil](Unfinished-Anvil)
-* [Steaming Mesh](Steaming-Mesh)
+
 * [Soap](Soap)
-
-#### Containers
-
-* [Drinking Glass, Shot Glass and Glass Jug](Drinking-Glass)
-* [Clay Mug](Clay-Mug)
 
 #### Food
 
@@ -97,9 +88,8 @@ _TODO rest to be sorted into ages also_
 * [Tallow](Tallow)
 * [Unshaped Dough](Unshaped-Dough)
 * [Butter](Butter)
-* [Fish Oil](Fish-Oil)
 * [More Milk](More-Milk)
-* [Edible Seeds](Edible-Seeds)
+
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
