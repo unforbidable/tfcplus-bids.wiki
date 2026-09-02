@@ -74,3 +74,4 @@ Composite flint tools require hefting, which can be done with either of the foll
 ### Notes
 
 * Using glue made from rawhide is more cost efficient than using rawhide itself to haft tools, disregarding any cost of cordage.
+* Rocks do not have durability and instead there is a chance they break each time they are used as hammerstones.
