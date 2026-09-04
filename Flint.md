@@ -10,9 +10,9 @@ Flint knapping is based on the [Woodworking](Woodworking) introducing new tools 
 
 First step is to reduce a flint found in the world into a flint core using a hard hammerstone.
 
-Flint cores are then further reduced and shaped into final products using a soft hammerstone and often a pressure flaker.
+Flint cores are then further reduced and shaped into final products using a soft hammerstone and often a [Pressure Flaker](Pressure-Flaker).
 
-During flint reduction, flint flakes are usually created as a by product. Flint flakes can be shaped into smaller flint products, such as arrowheads and drill heads.
+During flint reduction, flint flakes are sometimes created as a byproduct. Flint flakes can be shaped into smaller flint products, such as arrowheads and drill heads.
 
 ### Hammerstones
 
