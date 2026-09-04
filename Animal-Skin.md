@@ -18,7 +18,7 @@ Skin processing stage overview:
 |Dehaired|Scrape prepared hide|Can be salted|
 |**Rawhide**|Dry dehaired skin under tension|Soak to revert back to Dehaired|
 |Tanned|Soak in Tannin||
-|Dried|Dry tanned skin under tension||
+|Cured|Dry tanned skin under tension||
 |Smooth|Work dried skin||
 |**Leather**|Continue drying smooth skin under tension||
 
