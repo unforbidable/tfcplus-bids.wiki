@@ -64,6 +64,8 @@ Following items can be produced by Woodworking:
 * [Wooden Mallet](Wooden-Mallet)
 * [Scutching Knife](Scutching-Knife)
 * [Wooden Comb Paddle](Card#Comb-Paddle)
+* [Digging Stick](Digging-Stick)
+* [Wooden Shovel](Shovel)
 
 ### Board
 
