@@ -48,32 +48,34 @@ Flint core can be shaped into several products:
 * Flint [Hand Axe](Hand-Axe)
 * Flint Knife Blade
 * Flint Axe Head (_coming soon_)
-* Flint Adze Head
-* Flint Javelin Head
+* Flint Adze Head (_coming soon_)
+* Flint Javelin Head (_coming soon_)
 
 Flint flake can be shaped into following products:
 
-* Flint Drill Head
-* Flint Arrowhead
+* Flint Drill Head (_coming soon_)
+* Flint Arrowhead (_coming soon_)
 
 ### Composite Tools
 
-Composite flint tools require hefting, which can be done with either of the following means:
+Composite flint tools require hefting, which can be done with either or both of the following means:
 
-* Rawhide - a strip or scrap of rawhide
 * Cordage - durable string, twine or cordage
 * Glue - certain amount of liquid glue (not to be confused with a slimeball)
 
 |Product|Material|Hefting|
 |---|---|---|
-|Flint Axe|Flint Axe Head + stick|Rawhide strip OR Cordage + Glue|
-|Flint Adze|Flint Adze Head + stick|Rawhide strip OR Cordage + Glue|
-|Flint Knife|Flint Knife Blade + stick|Rawhide strip OR Cordage + Glue|
-|Flint Javelin|Flint Javelin Head + pole|Rawhide strip OR Cordage + Glue|
+|Flint Knife|Flint Knife Blade + stick|Cordage|
+|Flint Axe|Flint Axe Head + stick|Cordage + Glue|
+|Flint Adze|Flint Adze Head + stick|Cordage + Glue|
+|Flint Javelin|Flint Javelin Head + pole|Cordage + Glue|
 |Flint Drill Shaft|Flint Drill Head + stick|Glue|
 |Flint Arrow Shaft|Flint Arrowhead + stick|Glue|
 
+Hefting knife requires only cordage, however heftling larger tools which suffer more impact stress requires also glue.
+
+Hefting smaller points requires only glue.
+
 ### Notes
 
-* Using glue made from rawhide is more cost efficient than using rawhide itself to haft tools, disregarding any cost of cordage.
 * Rocks do not have durability and instead there is a chance they break each time they are used as hammerstones.
