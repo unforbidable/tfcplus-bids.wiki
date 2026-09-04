@@ -6,6 +6,10 @@ Digging stick is a primitive tool for digging soil and helps with harvesting cer
 
 Carve a Digging Stick from a pole through [Woodworking](Woodworking) using the following pattern.
 
+<img width="135" height="193" alt="{7F73522E-E615-4368-A917-A35CB41048A3}" src="https://github.com/user-attachments/assets/5b7af302-37a9-444e-931d-9c428159ff12" />
+
+Digging Stick can be burned in a firepit to become Hardened Digging Stick.
+
 ### Usage
 
 Digging stick is an effective tool for harvesting the following blocks:
@@ -26,7 +30,7 @@ Damaged digging sticks can be used as well, although they might loose some durab
 
 Wooden pegs can be simply broken to retrieve a hardened digging stick.
 
-A single animal can be leashed to a wooden peg.
+Animals can be leashed to a wooden peg.
 
 ### Notes
 
