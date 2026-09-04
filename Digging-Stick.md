@@ -6,7 +6,7 @@ Digging stick is a primitive tool for digging soil and helps with harvesting cer
 
 Carve a Digging Stick from a pole through [Woodworking](Woodworking) using the following pattern.
 
-<img width="135" height="193" alt="{7F73522E-E615-4368-A917-A35CB41048A3}" src="https://github.com/user-attachments/assets/5b7af302-37a9-444e-931d-9c428159ff12" />
+<img width="46" height="172" alt="{2A7B9F32-8008-4270-AD32-DAC4C793ED6B}" src="https://github.com/user-attachments/assets/c1b5316d-3f1e-444d-90ad-a3b4a32fea55" />
 
 Digging Stick can be burned in a firepit to become Hardened Digging Stick.
 
