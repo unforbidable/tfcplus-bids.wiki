@@ -46,7 +46,7 @@ Content is organized by technological age when it becomes relevant.
 * Hang tools, clothes and other items on a [Wall Hook](Wall-Hook)
 * Use a [Trapping Pit](Trapping-Pit) for somewhat immersive hunting
 
-### Neolithic
+#### Neolithic
 
 * Use [Drill](Drill) to [Quarry](Quarry) [Rough Stone](Rough-Stone) using [Plug and Feather](Plug-and-Feather) to build stone walls, floors and [Fences](Rough-Stone-Fence)
 * [Carve](Carving) rough stone to create stone devices such as [Saddle Quern](Saddle-Quern) and [Stone Press](Stone-Press)
@@ -66,7 +66,7 @@ Content is organized by technological age when it becomes relevant.
 * Skimmed Milk, [Cream and Butter](Butter) and even [More Milk](More-Milk)
 * Keep up the hygiene with [Soap](Soap) for comfort
 
-### Modern
+#### Modern
 
 * [Ore Bits](Ore-Bits) to make smelting and the math easier
 * New [Fireclay Crucible](Crucible) with more features
