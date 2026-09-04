@@ -43,6 +43,8 @@ Content is organized by technological age when it becomes relevant.
 * [Birch Bark Sheet](Birch-Bark-Sheet) for containers and clothing
 * Expanded [Textile](Textile) processing into [Twine](Twine) and more using new tools such as [Card](Card), [Heckle](Heckle), [Spindle](Spindle), [Primitive Rope Maker](Primitive-Rope-Maker), [Wooden Mallet](Wooden-Mallet), [Scutching Knife](Scutching-Knife)
 * [Wattle Trapdoor](Wattle-Trapdoor) and [Wattle Gate](Wattle-Gate) to complement wattle fences
+* Hang tools, clothes and other items on a [Wall Hook](Wall-Hook)
+* Use a [Trapping Pit](Trapping-Pit) for somewhat immersive hunting
 
 ### Neolithic
 
@@ -62,6 +64,7 @@ Content is organized by technological age when it becomes relevant.
 * [Clay Mug](Clay-Mug) as a small clay drinking container
 * [Clay Lamp](Clay-Lamp) consuming olive, [Fish](Fish-Oil), [Linseed](Edible-Seeds#Linseed) oils
 * Skimmed Milk, [Cream and Butter](Butter) and even [More Milk](More-Milk)
+* Keep up the hygiene with [Soap](Soap) for comfort
 
 ### Modern
 
@@ -77,23 +80,11 @@ enabling more advanced [Kilns](Kiln)
 
 _TODO rest to be sorted into ages also_
 
-
-#### Devices
-
-* [Trapping Pit](Trapping-Pit)
-* [Wall Hook](Wall-Hook)
-
-#### Material
-
-
-* [Soap](Soap)
-
 #### Food
 
 * [Coarse Flour](Coarse-Flour)
 * [Tallow](Tallow)
 * [Unshaped Dough](Unshaped-Dough)
-
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
