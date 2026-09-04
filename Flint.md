@@ -39,6 +39,8 @@ Alternatively, an antler [Billet](Billet) can be used as a soft hammer.
 
 There is no alternative to rocks when it comes to a hard hammer.
 
+To allow any rock to be usable as a hammerstone, change the value of `crafting.enableFlintKnappingAnyStone` to `true` in the configuration. Still, unsuitable rocks will last very few hits.
+
 ### Recipes
 
 Flint core can be shaped into several products:
