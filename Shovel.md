@@ -4,9 +4,11 @@ Shovel can used to harvest soil.
 
 ### Recipe
 
-Wooden shovel can be created from a Board via [Woodworking](Woodworking).
+Wooden shovel can be created from a Board via [Woodworking](Woodworking) using the following pattern.
 
-Wooden Shovel can be hardened it a firepit becoming a Hardened Wooden Shovel.
+<img width="89" height="160" alt="{1C8C5A89-9639-4FA5-8F01-1B59763EBDB8}" src="https://github.com/user-attachments/assets/bfac2221-a855-4b28-a5bf-3c8b0c6fc611" />
+
+Wooden Shovel can be hardened in a firepit becoming a Hardened Wooden Shovel.
 
 ### Usage
 
