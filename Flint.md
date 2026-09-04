@@ -72,9 +72,9 @@ Composite flint tools require hafting, which can be done with either or both of 
 |Flint Drill Shaft|Flint Drill Head + stick|Glue|
 |Flint Arrow Shaft|Flint Arrowhead + stick|Glue|
 
-Hefting knife requires only cordage, however haftling larger tools which suffer more impact stress requires also glue.
+Hafting knife requires only cordage, however haftling larger tools which suffer more impact stress requires glue as well.
 
-Hefting smaller points requires only glue.
+Hefting smaller flint points requires only glue.
 
 ### Notes
 
