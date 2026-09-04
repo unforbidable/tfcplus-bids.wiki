@@ -1,5 +1,7 @@
 ### Description
 
+_Instead of a staking post, at least for now, [Processing Surface](Processing-Surface) with a [Bone Smoother](Smoother) is used to work leather._
+
 A staking post is a log with rounded top placed in the ground used for [Staking](Animal-Skin#leather) leather.
 
 ### Recipe
