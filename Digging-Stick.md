@@ -10,9 +10,11 @@ Carve a Digging Stick from a pole through [Woodworking](Woodworking) using the f
 
 Digging stick is an effective tool for harvesting the following blocks:
 
-* Soil
+* Dirt and clay
 * [Bracken Fern](Bracken-Fern)
 * Crops of root vegetables
+
+To effectively harvest gravel, sand and peat a (Shovel)[Shovel] is needed.
 
 Hardened digging stick can be placed in the soil creating a wooden peg.
 
