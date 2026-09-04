@@ -14,7 +14,7 @@ Digging stick is an effective tool for harvesting the following blocks:
 * [Bracken Fern](Bracken-Fern)
 * Crops of root vegetables
 
-To effectively harvest gravel, sand and peat a (Shovel)[Shovel] is needed.
+To effectively harvest gravel, sand and peat a [Shovel](Shovel) is needed.
 
 Hardened digging stick can be placed in the soil creating a wooden peg.
 
