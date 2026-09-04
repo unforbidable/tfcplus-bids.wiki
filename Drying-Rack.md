@@ -28,7 +28,11 @@ Cordage is consumed when the drying rack is placed, two per one non-solid block 
 
 ### Drying Rack Cover
 
+It is possible to place cover above the drying rack which will protect the material, and even a firepit below, from exposure to rain.
 
+Right click the top most Drying Rack section or Drying Rack Side while holding a block of thach to place a cover on top of the drying rack.
+
+Even covered, the drying process is slowed down due to humidity caused by the rain.
 
 ### Usage
 
