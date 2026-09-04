@@ -58,12 +58,12 @@ Flint flake can be shaped into following products:
 
 ### Composite Tools
 
-Composite flint tools require hefting, which can be done with either or both of the following means:
+Composite flint tools require hafting, which can be done with either or both of the following means:
 
 * Cordage - durable string, twine or cordage
 * Glue - certain amount of liquid glue (not to be confused with a slimeball)
 
-|Product|Material|Hefting|
+|Product|Material|Hafting|
 |---|---|---|
 |Flint Knife|Flint Knife Blade + stick|Cordage|
 |Flint Axe|Flint Axe Head + stick|Cordage + Glue|
@@ -72,7 +72,7 @@ Composite flint tools require hefting, which can be done with either or both of 
 |Flint Drill Shaft|Flint Drill Head + stick|Glue|
 |Flint Arrow Shaft|Flint Arrowhead + stick|Glue|
 
-Hefting knife requires only cordage, however heftling larger tools which suffer more impact stress requires also glue.
+Hefting knife requires only cordage, however haftling larger tools which suffer more impact stress requires also glue.
 
 Hefting smaller points requires only glue.
 
