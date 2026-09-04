@@ -46,9 +46,9 @@ To allow any rock to be usable as a hammerstone, change the value of `crafting.e
 Flint core can be shaped into several products:
 
 * Flint [Hand Axe](Hand-Axe)
-* Flint Axe Head
-* Flint Adze Head
 * Flint Knife Blade
+* Flint Axe Head (_coming soon_)
+* Flint Adze Head
 * Flint Javelin Head
 
 Flint flake can be shaped into following products:
