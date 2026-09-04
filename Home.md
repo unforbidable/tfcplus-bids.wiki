@@ -120,6 +120,7 @@ _TODO rest to be sorted into ages also_
 * [Flint](Flint)
 * [Pressure Flaker](Pressure-Flaker)
 * [Billet](Billet)
+* [Shovel](Shovel)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
