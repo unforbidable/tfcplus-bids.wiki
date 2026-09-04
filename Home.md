@@ -18,14 +18,19 @@ Content is organized by technological age when it becomes relevant.
 
 #### Paleolithic
 
+* [Flint Knapping](Flint) to replace TFC stone tools using rocks as hammerstones, [Billet](Billet) and [Pressure Flaker](Pressure-Flaker)
 * [Hand Axe](Hand-Axe) as the very first tool
 * Enhanced [Firepit](Firepit) and Straw [Tinder](Tinder) with [Fire Plow](Firestarter) as the basic fire starter
-* Basic [Woodworking](Woodworking) can be used to craft wooden spears, [Digging Stick](Digging-Stick) and more
+* Basic [Woodworking](Woodworking) can be used to craft wooden spears, [Digging Stick](Digging-Stick) and [Wooden Shovel](Shovel)
 * [Hardened Wooden Spear](Hardened-Wooden-Spear) using firepit
-* [Processing Surface](Processing-Surface), [Soaking Surface](Soaking-Surface), [Drying Surface](Drying-Surface) to process, soak and dry materials
+* [Processing Surface](Processing-Surface), [Soaking Surface](Soaking-Surface), [Drying Surface](Drying-Surface) to process, soak and dry materials directly in the world
 * [Decorative Surface](Decorative-Surface) to place certain items on floors and walls
 * Single block [Drying Rack](Drying-Rack)
 * [Stick Bundles](Stick-Bundle) to organize your sticks
+* [Bracken Fern](Bracken-Fern) as source of vegetable throughout the year
+* [Animal Skin](Animal-Skin) as a drop replacing TFC fur and rawhide, with decay and expanded processing
+* [Drying Pegs](Drying-Pegs) for curing hides under tension
+* [Bone Smoother](Smoother) for burnishing leather
 
 #### Mesolithic
 
@@ -56,6 +61,7 @@ Content is organized by technological age when it becomes relevant.
 * [Metal Blowpipe](Metal-Blowpipe) for blowing glass into various [Drinking Containers](Drinking-Glass)
 * [Clay Mug](Clay-Mug) as a small clay drinking container
 * [Clay Lamp](Clay-Lamp) consuming olive, [Fish](Fish-Oil), [Linseed](Edible-Seeds#Linseed) oils
+* Skimmed Milk, [Cream and Butter](Butter) and even [More Milk](More-Milk)
 
 ### Modern
 
@@ -87,8 +93,6 @@ _TODO rest to be sorted into ages also_
 * [Coarse Flour](Coarse-Flour)
 * [Tallow](Tallow)
 * [Unshaped Dough](Unshaped-Dough)
-* [Butter](Butter)
-* [More Milk](More-Milk)
 
 
 ### Planned features
@@ -109,17 +113,8 @@ _TODO rest to be sorted into ages also_
 * [Bow Shaft](Bow-Shaft)
 * [Smoke House](Smoke-House)
 * [Masonry](Masonry)
-* [Animal Skin](Animal-Skin)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
-* [Bracken Fern](Bracken-Fern)
-* [Digging Stick](Digging-Stick)
-* [Drying Pegs](Drying-Pegs)
-* [Smoother](Smoother)
-* [Flint](Flint)
-* [Pressure Flaker](Pressure-Flaker)
-* [Billet](Billet)
-* [Shovel](Shovel)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
