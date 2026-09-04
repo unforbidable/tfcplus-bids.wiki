@@ -110,7 +110,6 @@ _TODO rest to be sorted into ages also_
 * [Smoke House](Smoke-House)
 * [Masonry](Masonry)
 * [Animal Skin](Animal-Skin)
-* [Staking Post](Staking-Post)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
 * [Bracken Fern](Bracken-Fern)
@@ -127,3 +126,4 @@ _TODO rest to be sorted into ages also_
 * [~~Porridge~~](Porridge)
 * [~~Bark Fiber~~](Bark-Fiber)
 * [~~Kindling~~](Kindling)
+* [~~Staking Post~~](Staking-Post)
