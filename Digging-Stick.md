@@ -1,4 +1,4 @@
-### Digging Stick
+### Description
 
 Digging stick is a primitive tool for digging soil and helps with harvesting certain plants and crops.
 
@@ -16,9 +16,9 @@ Digging stick is an effective tool for harvesting the following blocks:
 
 To effectively harvest gravel, sand and peat a [Shovel](Shovel) is needed.
 
-Hardened digging stick can be placed in the soil creating a wooden peg.
-
 ### Wooden Peg
+
+Hardened digging stick can be placed in the soil creating a wooden peg.
 
 Hold a hardened digging stick and right click the top of a grass, dirt or clay block while sneaking to place a wood peg.
 
