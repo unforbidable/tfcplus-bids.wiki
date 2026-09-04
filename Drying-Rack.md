@@ -10,13 +10,25 @@ Drying Rack block can no longer be crafted. Instead, it is placed directly in th
 
 Drying Rack needs to be placed between two solid block, which are no more than 3 blocks apart. You will need 2 poles for every block of air between those two block and for Drying Rack size of 2 or longer, also 2 pieces of cordage for every block.
 
-Right-click a side of a block, holding a large enough stack of poles in your hand, and cordage on your hot bar, the Drying Rack will extend automatically to close the gap all the way to the opposite block.
+Right-click while sneaking a side of a block, holding a large enough stack of poles in your hand, and cordage on your hot bar, the Drying Rack will extend automatically to close the gap all the way to the opposite block.
 
 If one segment of the Drying Rack is broken, or either of the two blocks holding it, the whole Drying Rack will collapse.
 
 ### Simple drying rack 
 
 Simple drying rack can be constructed by placing 2 pole between two solid vertical surfaces. This kind of drying rack can only extend one block in length but the construction does not require any strings.
+
+### Drying rack sides
+
+If enough cordage is available, Drying Rack can be placed between Drying Rack Sides creating a free standing drying rack.
+
+Right-click while sneaking the top side of a block to erect a Drying Rack Side up to 3 blocks tall.
+
+Cordage is consumed when the drying rack is placed, two per one non-solid block connection. A single level free standing drying rack spanning 3 blocks, 5 blocks including the sides, consumes 10 cordage total.
+
+### Drying Rack Cover
+
+
 
 ### Usage
 
@@ -63,7 +75,7 @@ Food is dried over time, and retains partial drying progress when removed, round
 
 ### Smoking food
 
-_Coming soon!_
+Many food stuff can be smoked as well as dried.
 
 ### Notes
 
