@@ -12,4 +12,4 @@ Coarse clay can be shaped into following products:
 
 ### Firing
 
-Coarse clay pottery can be fired in a firepit reaching temperature at least **Faint Red** as well as in a kiln.
+Coarse clay can be fired in a firepit reaching temperature at least **Faint Red** as well as in a kiln.
