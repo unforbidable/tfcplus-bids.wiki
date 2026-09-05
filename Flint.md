@@ -61,7 +61,7 @@ Flint flake can be shaped into following products:
 Composite flint tools require hafting, which can be done with either or both of the following means:
 
 * Cordage - durable string, twine or cordage
-* Glue - certain amount of liquid glue (not to be confused with a slimeball)
+* [Glue](Glue) - certain amount of liquid glue (not to be confused with a slimeball)
 
 |Product|Material|Hafting|
 |---|---|---|
