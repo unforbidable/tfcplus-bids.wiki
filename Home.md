@@ -48,9 +48,9 @@ Content is organized by technological age when it becomes relevant.
 
 #### Neolithic
 
-* Use [Drill](Drill) to [Quarry](Quarry) [Rough Stone](Rough-Stone) using [Plug and Feather](Plug-and-Feather) to build stone walls, floors and [Fences](Rough-Stone-Fence)
+* Use [Drill](Drill) and [Plug and Feather](Plug-and-Feather) to [Quarry](Quarry) [Rough Stone](Rough-Stone) and build stone walls, floors and [Fences](Rough-Stone-Fence)
 * [Carve](Carving) rough stone to create stone devices such as [Saddle Quern](Saddle-Quern) and [Stone Press](Stone-Press)
-* Turn grain into [Coarse Flour](Coarse-Flour) and bakenflat bread
+* Turn grain into [Coarse Flour](Coarse-Flour) and bake flat bread
 * [More Crops](More-Crops) with cultivation, fall sowing and more
 * [Mud Brick Chimney](Mud-Brick-Chimney) and [Ceramic Pipe](Ceramic-Pipe) enabling basic [Kilns](Kiln)
 * [Log Walls](Log-Wall) from [Peeled Logs](Peeled-Log) for log cabin style buildings
@@ -58,7 +58,7 @@ Content is organized by technological age when it becomes relevant.
 * [Clay Crucibles](Crucible) with limited features
 * [Furnace](Furnace) for making glass in a crucible
 * Prepare meals and cooking mixtures in [Large Bowls](Large-Bowl) using a [Cooking Prep](Cooking-Prep)
-* [Cooking Pot](Cooking-Pot) for cooking food, cooking mixes into meals, ateaming with a [Steaming Mesh](Steaming-Mesh) and more
+* [Cooking Pot](Cooking-Pot) for cooking food, cooking mixes into meals, steaming with a [Steaming Mesh](Steaming-Mesh) and more
 * Turn animal suet into [Tallow](Tallow) for Pemmican or candles
 * Simple [Straw Nest](Straw-Nest) for chicken to lay a small amount of eggs
 * [Flail](Flail) to thresh grains
@@ -75,11 +75,11 @@ Content is organized by technological age when it becomes relevant.
 * [Fire Brick Chimney](Fire-Brick-Chimney)
 enabling more advanced [Kilns](Kiln)
 * Make anvil by welding double ingots together through [Unfinished Anvil](Unfinished-Anvil)
-* [Palisade](Palisade) as for defense and to create terrases
+* [Palisade](Palisade) as for defense and to create terases
 * [Axle Wall Bearing](Axle-Wall-Bearing) for seamless passage of axles through walls
 * [Screw Press](Screw-Press) using the power of mechanisms
 * [Pail](Pail) for milking multiple animals in one go
-* Knead [Unshaped Dough](Unshaped-Dough) into bread, flatbead or hardtack
+* Knead [Unshaped Dough](Unshaped-Dough) into bread, flat bead or hardtack
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
