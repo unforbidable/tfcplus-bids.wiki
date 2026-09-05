@@ -50,7 +50,7 @@ Content is organized by technological age when it becomes relevant.
 
 * Use [Drill](Drill) and [Plug and Feather](Plug-and-Feather) to [Quarry](Quarry) [Rough Stone](Rough-Stone) and build stone walls, floors and [Fences](Rough-Stone-Fence)
 * [Carve](Carving) rough stone to create stone devices such as [Saddle Quern](Saddle-Quern) and [Stone Press](Stone-Press)
-* Turn grain into [Coarse Flour](Coarse-Flour) and bake flat bread
+* Turn grain into [Coarse Flour](Coarse-Flour) and bake flatbread
 * [More Crops](More-Crops) with cultivation, fall sowing and more
 * [Mud Brick Chimney](Mud-Brick-Chimney) and [Ceramic Pipe](Ceramic-Pipe) enabling basic [Kilns](Kiln)
 * [Log Walls](Log-Wall) from [Peeled Logs](Peeled-Log) for log cabin style buildings
@@ -79,7 +79,7 @@ enabling more advanced [Kilns](Kiln)
 * [Axle Wall Bearing](Axle-Wall-Bearing) for seamless passage of axles through walls
 * [Screw Press](Screw-Press) using the power of mechanisms
 * [Pail](Pail) for milking multiple animals in one go
-* Knead [Unshaped Dough](Unshaped-Dough) into bread, flat bead or hardtack
+* Knead [Unshaped Dough](Unshaped-Dough) into bread, flatbread or hardtack
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
