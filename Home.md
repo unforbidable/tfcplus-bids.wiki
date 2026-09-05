@@ -28,7 +28,7 @@ Content is organized by technological age when it becomes relevant.
 * Single block [Drying Rack](Drying-Rack)
 * [Stick Bundles](Stick-Bundle) to organize your sticks
 * [Bracken Fern](Bracken-Fern) as source of vegetable throughout the year
-* [Animal Skin](Animal-Skin) as a drop replacing TFC fur and rawhide, with decay and expanded processing
+* [Animal Skin](Animal-Skin) as a drop replacing TFC fur and rawhide, with decay and expanded processing into preserved furs, rawhide and leather
 * [Drying Pegs](Drying-Pegs) for curing hides under tension
 * [Bone Smoother](Smoother) for burnishing leather
 
