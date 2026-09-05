@@ -4,7 +4,7 @@ Coarse ceramic vessel is a low-fired pottery container used for cooking and stor
 
 ### Recipe
 
-Create a coarse clay vessel by knapping 5 pieces of [Coarse Clay](Coarse-Clay) in the following pattern.
+Create a coarse clay vessel by knapping 5 pieces of [Coarse Clay](Coarse-Pottery) in the following pattern.
 
 ### Usage
 
