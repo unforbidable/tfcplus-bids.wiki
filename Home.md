@@ -50,6 +50,7 @@ Content is organized by technological age when it becomes relevant.
 
 * Use [Drill](Drill) to [Quarry](Quarry) [Rough Stone](Rough-Stone) using [Plug and Feather](Plug-and-Feather) to build stone walls, floors and [Fences](Rough-Stone-Fence)
 * [Carve](Carving) rough stone to create stone devices such as [Saddle Quern](Saddle-Quern) and [Stone Press](Stone-Press)
+* Turn grain into [Coarse Flour](Coarse-Flour) and bakenflat bread
 * [More Crops](More-Crops) with cultivation, fall sowing and more
 * [Mud Brick Chimney](Mud-Brick-Chimney) and [Ceramic Pipe](Ceramic-Pipe) enabling basic [Kilns](Kiln)
 * [Log Walls](Log-Wall) from [Peeled Logs](Peeled-Log) for log cabin style buildings
@@ -58,6 +59,7 @@ Content is organized by technological age when it becomes relevant.
 * [Furnace](Furnace) for making glass in a crucible
 * Prepare meals and cooking mixtures in [Large Bowls](Large-Bowl) using a [Cooking Prep](Cooking-Prep)
 * [Cooking Pot](Cooking-Pot) for cooking food, cooking mixes into meals, ateaming with a [Steaming Mesh](Steaming-Mesh) and more
+* Turn animal suet into [Tallow](Tallow) for Pemmican or candles
 * Simple [Straw Nest](Straw-Nest) for chicken to lay a small amount of eggs
 * [Flail](Flail) to thresh grains
 * [Metal Blowpipe](Metal-Blowpipe) for blowing glass into various [Drinking Containers](Drinking-Glass)
@@ -77,14 +79,7 @@ enabling more advanced [Kilns](Kiln)
 * [Axle Wall Bearing](Axle-Wall-Bearing) for seamless passage of axles through walls
 * [Screw Press](Screw-Press) using the power of mechanisms
 * [Pail](Pail) for milking multiple animals in one go
-
-_TODO rest to be sorted into ages also_
-
-#### Food
-
-* [Coarse Flour](Coarse-Flour)
-* [Tallow](Tallow)
-* [Unshaped Dough](Unshaped-Dough)
+* Knead [Unshaped Dough](Unshaped-Dough) into bread, flatbead or hardtack
 
 ### Planned features
 * [Ore Pile](Ore-Pile)
