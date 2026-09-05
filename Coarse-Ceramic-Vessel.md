@@ -10,33 +10,35 @@ Create a coarse clay vessel by knapping 5 pieces of [Coarse Clay](Coarse-Pottery
 
 Coarse ceramic vessel can be used to store fluids as well as items, and it can be used to melt and cook certain materials.
 
+#### Solid Storage
+
+Coarse ceramic vessel offers 1 inventory slots which can contain up to 64 items of size small or smaller.
+
 #### Liquid Storage
 
 Coarse ceramic vessel can be used as container with capacity of 500 mB for the following liquids:
 
-* Fresh water (partial, drink)
+* Fresh water
 * Salt water
 * Concentrated salt water
 
-#### Solid Storage
+### Primitive cooking
 
-Coarse ceramic vessel offers 2 inventory slots. Each slot can contain up to 64 items  of size small and tiny.
+In addition, the following liquids can be created in a coarse ceramic vessel as a result of boiling solid items:
 
-#### Making Salt
+* Liquid [Tallow](Tallow)
+* Liquid wax
+* Liquid [Glue](Glue)
 
-Place coarse ceramic vessel filled with Salt water into a lit firepit and let it cook. When cooked, remove the vessel from the firepit and break it by dropping it on the ground, releasing salt.
+To use wax and glue, place an item into the Coarse ceramic vessel to consume part of the liquid, much like done in a [Cooking Pot](Cooking-Pot) when making candles by dipping strings into liquid wax.
 
-Concentrated salt water, prepared in a [Cooking Pot](Cooking-Pot), can be cooked in a coarse ceramic vessel to produce double the salt amount.
+Liquid tallow solidifies into solid tallow foodstuff that can be simply taken out.
 
-#### Making Glue
+Boiled down salt water becomes crystallized salt. Boiled down concentrated salt water becomes 4 times the amount of crystallized salt.
 
-Place resin shavings and charcoal dust at ratio of 4:1 into a coarse ceramic vessel and let it cook in a firepit. When cooked, the material will have turned into glue.
+Crystallized salt cannot be simply taken out and the vessel needs to be broken, leaving behind certain amount of salt.
 
-An item can be placed in the vessel to receive the glue as long as the glue is liquid.
-
-After a while the glue inside the vessel cools down and solidifies.
-
-Solidified glue can be extracted from a vessel by breaking it. Extracted glue can be stored as is but it cannot be used until placed in a vessel and melted again.
+Likewise vessel containing solidified glue can either be heated up again, or broken, leaving behind a chunk of solidified glue which can be melted later.
 
 ### Notes
 
