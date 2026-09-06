@@ -19,10 +19,9 @@ Hide vessel can be used for simple cooking.
 The following types of [Cooking Pot](Cooking-Pot) recipes are available also for cooking in a Hide vessel:
 
 * Boiling material in Fresh water
-* 
+* Fluid separation 
 
 Right click the ground while sneaking and holding a Hide vessel containing fresh water to place it down.
-
 
 
 
