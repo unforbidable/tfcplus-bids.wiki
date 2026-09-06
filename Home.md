@@ -101,6 +101,7 @@ enabling more advanced [Kilns](Kiln)
 * [Masonry](Masonry)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
+* [Hide Vessel](Hide-Vessel)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
