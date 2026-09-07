@@ -32,8 +32,6 @@ Next place 8 pieces of seasoned [Firewood](Firewood) inside the Unfired Clay Coo
 
 At last, set the Unfired Clay Cooking Pit on fire. After 12 hours, the Clay Lined Cooking Will be ready.
 
-When a clay lined Cooking Pit is destroyed, no material is returned.
-
 ### Usage
 
 The following types of [Cooking Pot](Cooking-Pot) recipes are available also for cooking in a Hide lined Cooking Pit:
