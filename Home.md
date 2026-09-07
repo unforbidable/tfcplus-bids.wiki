@@ -102,6 +102,8 @@ enabling more advanced [Kilns](Kiln)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
 * [Hide Vessel](Hide-Vessel)
+* [Cooking Pit](Cooking-Pit)
+* [Heating Stones](Heating-Stones)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
