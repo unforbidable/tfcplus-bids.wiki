@@ -4,10 +4,10 @@ Cooking Pit allows boiling material prior to pottery.
 
 ### Construction
 
-There are two ways to construct a Cooking Pit:
+To consteuct a Cooking Pit a hole in the ground needs to be lined with an insulating material. The following materials can be used to line a Cooking Pit:
 
-* Hide Lining
-* Clay Lining
+* Hide
+* Clay
 
 | Lining | Required Material | Construction Time | Capacity | Notes |
 |---|---|---|---|---|
