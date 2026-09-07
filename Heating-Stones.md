@@ -4,7 +4,7 @@ Heating stones are special dense, fine grained pieces of rocks that can be used 
 
 ### Recipe
 
-Heating stones can be dropped by chance while mining gravel blocks, much like Flint, however only in areas with higher elevation. Heating stones never not drop from gravel blocks found at Gravel Beaches, Lakes and River beds, basically anywhere near the sea level.
+Heating stones can be dropped by chance while mining gravel blocks, much like Flint, however only in areas with higher elevation. Heating stones never drop from gravel blocks found at Gravel Beaches, Lakes and River beds, basically anywhere near the sea level.
 
 Heating Stones drop at an increased rate when mining gravel blocks of the following rock types:
 
