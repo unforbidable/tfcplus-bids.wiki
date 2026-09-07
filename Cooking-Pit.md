@@ -10,7 +10,7 @@ There are two ways to construct a Cooking Pit:
 * Clay Lining
 
 | Lining | Required Material | Construction Time | Capacity | Notes |
-|---|---|---|---|
+|---|---|---|---|---|
 | Hide | Hide Bag (reusable) | Instant | 1000 | Only Fresh Water |
 | Clay | 25 balls of clay, Fire | Several hours | 2000 | Any fluid |
 
