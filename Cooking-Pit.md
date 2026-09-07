@@ -45,7 +45,7 @@ Clay lined Cooking Pit is able to handle more recipes:
 
 #### Heat Source
 
-Cooking Pit is heated by dropping glowing hot [Stones](Heating Stone), heated in a fire pit, inside the fluid.
+Cooking Pit is heated by dropping glowing hot [Stones](Heating-Stones), heated in a fire pit, inside the fluid.
 
 One hot stone brings the boiling temperature to LOW for one hour. Putting two or more stones at a time only raises the temperature to MID (if the lining material of the Cooking Pit allows it) but does not extend the boiling time beyond one hour. This means that attention and several hot stones might be needed to complete a recipe.
 
