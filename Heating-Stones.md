@@ -17,7 +17,9 @@ Heating Stones drop at an increased rate when mining gravel blocks of the follow
 * Granite
 * Gneiss
 
-Mined heating stones need to be cured in the sun to make sure there is no moisture left inside. Place Heating Stones on a [Drying Surface](Drying-Surface) and allow them to cure for several hours.
+Damp heating stones need to be cured in the sun to make sure there is no moisture left inside. Place Heating Stones on a [Drying Surface](Drying-Surface) and allow them to cure for several hours.
+
+There is a chance to mine a heating stone that is already dry in high elevation.
 
 ### Usage
 
