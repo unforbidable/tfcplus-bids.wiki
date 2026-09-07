@@ -57,4 +57,4 @@ Right click the Cooking Pit with empty hand to retrieve any heating Stones when 
 
 ### Notes
 
-* The technique of using hot stones as a heat source for cooking is called Stone Boling.
+* The trick of using hot stones as a heat source for cooking is called Stone Boling.
