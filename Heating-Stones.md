@@ -25,5 +25,5 @@ Heating stones can be heated in a firepit becoming Glowing Hot Stones. Glowing H
 
 ### Notes
 
-* It will be possible to pile up glowing hot stones creating a temporary source of heat, possibly involving a closed pan.
+* It will be possible to use glowing hot stones creating a temporary, mobile source of heat, possibly involving a closed iron pan.
 * It will be possible to create a steamy air by dropping water on top of glowing hot stones, likely involving a sauna.
