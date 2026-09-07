@@ -40,10 +40,10 @@ The following types of [Cooking Pot](Cooking-Pot) recipes are available also for
 * Solidifying fluid
 * Soaking material in fluid
 
-Clay lined Cooking Pit is able to handle more recipes:
+Clay lined Cooking Pit is able to handle more Cooking recipes and also several Soaking and Barrel recipes:
 
 * Boiling material in any fluid at LOW or MID temperature
-* Dissolving material in any fluid
+* Dissolving material in fluid
 * Solidifying fluid
 * Soaking material in fluid
 
