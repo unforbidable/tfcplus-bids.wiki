@@ -14,11 +14,13 @@ There are two ways to construct a Cooking Pit:
 | Hide | Hide Bag (reusable) | Instant | 1000 | Only Fresh Water |
 | Clay | 25 balls of clay, Firewood | Several hours | 5000 | Any fluid |
 
+While hide lined Cooking pit allows quick fresh water boiling, such as wet-rendering fats and making glue, a clay lined Cooking pit can function as an earth vat type container used to process material in any fluid including liming and tanning hides.
+
 #### Hide Lining
 
 To create a hide lined Cooking Pit, dig a hole in the ground and then Right click the bottom while sneaking and holding a Hide Bag or [Hide Vessel](Hide-Vessel). If the Hide vessel contains fresh water, the created Cooking Pit will be filled with fresh water.
 
-The hide bag takes a point of damage every time a recipe is completed, and also periodically when it is left in the ground, more often so if there is a fluid left inside. Consider deconstructing a hide lined Cooking Pit when cooking is complete and dry the Hide Vessel on a [Drying Rack](Drying-Rack) to prevent unnecessary damage.
+The hide bag takes a point of damage every time a recipe is completed, and also periodically when it is left in the ground, more often so if there is fresh water left sitting inside it. Consider deconstructing a hide lined Cooking Pit when cooking is complete and dry the Hide Vessel on a [Drying Rack](Drying-Rack) to prevent unnecessary damage.
 
 #### Clay Lining
 
