@@ -22,6 +22,8 @@ To create a hide lined Cooking Pit, dig a hole in the ground and then Right clic
 
 The hide bag takes a point of damage every time a recipe is completed, and also periodically when it is left in the ground, more often so if there is fresh water left sitting inside it. Consider deconstructing a hide lined Cooking Pit when cooking is complete and dry the Hide Vessel on a [Drying Rack](Drying-Rack) to prevent unnecessary damage.
 
+When a hide lined Cooking Pit is deconstructed, any fresh water inside is spilled away.
+
 #### Clay Lining
 
 To create a clay lined Cooking Pit, dig a hole in the ground and the Right click each of the 5 sides of the pit while sneaking and holding 5 balls of clay each (25 balls of clay total). The hole becomes an Unfired Clay Cooking Pit.
@@ -29,6 +31,8 @@ To create a clay lined Cooking Pit, dig a hole in the ground and the Right click
 Next place 8 pieces of seasoned [Firewood](Firewood) inside the Unfired Clay Cooking Pit and 4 [Small Bundles of Stick](Stick-Bundles).
 
 At last, set the Unfired Clay Cooking Pit on fire. After 12 hours, the Clay Lined Cooking Will be ready.
+
+When a clay lined Cooking Pit is destroyed, no material is returned.
 
 ### Usage
 
