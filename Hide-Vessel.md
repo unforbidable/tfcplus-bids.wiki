@@ -8,20 +8,18 @@ Right click a block of fresh water while sneaking and holding a Hide bag to fill
 
 Right click a container to empty the Hide vessel into the container. Right click the ground to dump the contents of the Hide vessel.
 
-While hide bag containing items looses durability every day, Hide Vessel filled with water looses durability every 4 hours. Emptied hide vessel looses durability every 12 hours. For best longetivety, hide vessel should always be deried out on a [Drying Rack](Drying-Rack) after use.
+While hide bag containing items looses durability every day, Hide Vessel filled with water looses durability every 4 hours. Emptied hide vessel looses durability every 12 hours. Hide vessel should always be dried out on a [Drying Rack](Drying-Rack) after use to avoid unnecessary damage.
 
 Completely dried Hide Vessel becomes a Hide Bag and can be used to contain items again.
 
+Destroyed hide vessel turns into Ruined Hide Scraps and can be used to make [Glue](Glue).
+
 ### Cooking
 
-Hide vessel can be used for simple cooking. 
+Cooking in a Hide Vessel works much in the same way as cooking in a clay lined pit, see [Cooking Pit](Cooking-Pit) for details on construction and usage.
 
-The following types of [Cooking Pot](Cooking-Pot) recipes are available also for cooking in a Hide vessel:
+### Compatibility
 
-* Boiling material in Fresh water, producing a new fluid
-* Solidifying created fluid
-* Soaking material in created fluid
+By default, when a TFC+ Hide Bag is destroyed, it simply vanishes without a trace.
 
-Right click the ground while sneaking and holding a Hide vessel containing fresh water to place it down.
-
-
+If you want to see Hide Bag turn into Ruined Hide Scraps, set the value of `crafting.replaceHideBag` to `true` in the configuration. This allows broken Hide Bags to be recycled into glue, just like a broken Hide Vessel.
