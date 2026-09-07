@@ -25,6 +25,8 @@ There is a chance to mine a heating stone that is already dry in high elevation.
 
 Heating stones can be heated in a firepit becoming Glowing Hot Stones. Glowing Hot Stones can be dropped into a [Cooking Pit](Cooking-Pit) to boil the contained fluid.
 
+Glowing hot stones cool down over time and they can be dropped in the water to cool them down instantly.
+
 ### Notes
 
 * It will be possible to use glowing hot stones creating a temporary, mobile source of heat, possibly involving a closed iron pan.
