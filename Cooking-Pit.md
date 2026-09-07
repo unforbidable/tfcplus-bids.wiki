@@ -32,13 +32,23 @@ At last, set the Unfired Clay Cooking Pit on fire. After 12 hours, the Clay Line
 
 The following types of [Cooking Pot](Cooking-Pot) recipes are available also for cooking in a Hide lined Cooking Pit:
 
-* Boiling material in fresh water
+* Boiling material in fresh water at LOW temperature
 * Solidifying fluid
 * Soaking material in fluid
 
 Clay lined Cooking Pit is able to handle more recipes:
 
-* Boiling material in any fluid
+* Boiling material in any fluid at LOW or MID temperature
 * Dissolving material in any fluid
 * Solidifying fluid
 * Soaking material in fluid
+
+#### Heat Source
+
+Cooking Pit is heated by dropping glowing hot stones, heated in a fire pit, inside the fluid.
+
+One hot stone brings the boiling temperature to LOW for one hour. Putting two or more stones at a time only raises the temperature to MID (if the lining material of the Cooking Pit allows it) but does not extend the boiling time beyond one hour. This means that attention and several hot stones might be needed to complete a recipe.
+
+### Notes
+
+* The technique of using hot stones as a heat source for cooking is called Stone Boling.
