@@ -47,7 +47,7 @@ Clay lined Cooking Pit is able to handle more recipes:
 
 Cooking Pit is heated by dropping glowing hot [Stones](Heating-Stones), heated in a fire pit, inside the fluid.
 
-One hot stone brings the boiling temperature to LOW for one hour. Putting two or more stones at a time only raises the temperature to MID (if the lining material of the Cooking Pit allows it) but does not extend the boiling time beyond one hour. This means that attention and several hot stones might be needed to complete a recipe.
+One hot stone brings the boiling temperature to LOW for one hour. Putting two or more stones at a time raises the temperature to MID (if the lining material of the Cooking Pit allows it) and does not extend the boiling time beyond one hour. This means that attention and several hot stones might be needed to complete a recipe.
 
 Right click the Cooking Pit with empty hand to retrieve any heating Stones when the temperature goes down. If there is an item stack placed inside the Cooking Pit, make sure to right click the edge to avoid picking it up instead.
 
