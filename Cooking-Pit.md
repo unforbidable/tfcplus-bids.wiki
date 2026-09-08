@@ -1,10 +1,10 @@
 ### Description
 
-Cooking Pit allows boiling material prior to pottery.
+Cooking Pit allows boiling and cooking material prior to pottery.
 
 ### Construction
 
-To consteuct a Cooking Pit a hole in the ground needs to be lined with an insulating material. The following materials can be used to line a Cooking Pit:
+To construct a Cooking Pit a hole in the ground needs to be lined with an insulating material. The following materials can be used to insulate a Cooking Pit:
 
 * Hide
 * Clay
@@ -18,9 +18,9 @@ While hide lined Cooking pit allows quick fresh water boiling, such as wet-rende
 
 #### Hide Lining
 
-To create a hide lined Cooking Pit, dig a hole in the ground and then Right click the bottom while sneaking and holding a Hide Bag or [Hide Vessel](Hide-Vessel). If the Hide vessel contains fresh water, the created Cooking Pit will be filled with fresh water. More fluid can be added later up to the maximum of 2000 mB.
+To create a hide lined Cooking Pit, dig a hole in the ground and then Right click the bottom while sneaking and holding a [Hide Vessel](Hide-Vessel). If the Hide vessel contains fresh water, the created Cooking Pit will be filled with fresh water. More fluid can be added up to the maximum of 2000 mB.
 
-The hide bag looses durablity while cooking and also when it is left in the ground for a long time, more so if there is fresh water left sitting inside it. Consider deconstructing a hide lined Cooking Pit when cooking is complete and dry the Hide Vessel on a [Drying Rack](Drying-Rack) to prevent unnecessary damage.
+The hide bag looses durablity while cooking and also when it is left in the ground for a long time. Consider deconstructing a hide lined Cooking Pit when cooking is complete and dry the Hide Vessel on a [Drying Rack](Drying-Rack) to prevent unnecessary damage.
 
 When a hide lined Cooking Pit is deconstructed, any fresh water inside is spilled away.
 
@@ -58,4 +58,4 @@ Right click the Cooking Pit with empty hand to retrieve any heating Stones when 
 ### Notes
 
 * The trick of using hot stones as a heat source for cooking is called Stone Boling.
-* Clay lined Cooking Pit will allow dry destilation.
+* Clay lined Cooking Pit will be used to perform dry destilation.
