@@ -16,7 +16,7 @@ Destroyed hide vessel turns into Ruined Hide Scraps and can be used to make [Glu
 
 ### Cooking
 
-Cooking in a Hide Vessel works much in the same way as cooking in a clay lined pit, see [Cooking Pit](Cooking-Pit) for details on construction and usage.
+Hide Vessel can be used to construct a [Cooking Pit](Cooking-Pit) that allows simple cooking recipes.
 
 ### Compatibility
 
