@@ -26,7 +26,7 @@ When a hide lined Cooking Pit is deconstructed, any fresh water inside is spille
 
 #### Clay Lining
 
-To create a clay lined Cooking Pit, dig a hole in the ground and the Right click each of the 5 sides of the pit while sneaking and holding 5 balls of clay each (25 balls of clay total). The hole becomes an Unfired Clay Cooking Pit.
+To create a clay lined Cooking Pit, dig a hole in the ground and the Right click each of the 5 sides of the pit, starting at the bottom, while sneaking and holding 5 balls of clay each (25 balls of clay total). The hole becomes an Unfired Clay Cooking Pit.
 
 Next place 8 pieces of seasoned [Firewood](Firewood) inside the Unfired Clay Cooking Pit and 4 [Small Bundles of Stick](Stick-Bundles).
 
@@ -49,7 +49,7 @@ Clay lined Cooking Pit is able to handle more Cooking recipes and also several S
 
 #### Heat Source
 
-Cooking Pit is heated by dropping glowing hot [Stones](Heating-Stones), heated in a fire pit, inside the fluid.
+Cooking Pit uses glowing hot [Stones](Heating-Stones), heated in a fire pit, and thrn dropped inside the fluid, as a heat source.
 
 One hot stone brings the boiling temperature to LOW for one hour. Putting two or more stones at a time raises the temperature to MID (if the lining material of the Cooking Pit allows it) and does not extend the boiling time beyond one hour. This means that attention and several hot stones might be needed to complete a recipe.
 
