@@ -59,3 +59,4 @@ Right click the Cooking Pit with empty hand to retrieve any heating Stones when 
 
 * The trick of using hot stones as a heat source for cooking is called Stone Boling.
 * Clay lined Cooking Pit will be used to perform dry destilation.
+* [Tallow](Tallow) can be made in a Cooking Pit using the wet rendering method.
