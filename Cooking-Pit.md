@@ -28,9 +28,9 @@ When a hide lined Cooking Pit is deconstructed, any fresh water inside is spille
 
 To create a clay lined Cooking Pit, dig a hole in the ground and the Right click each of the 5 sides of the pit, starting at the bottom, while sneaking and holding 5 balls of clay each (25 balls of clay total). The hole becomes an Unfired Clay Cooking Pit.
 
-Next place 8 pieces of seasoned [Firewood](Firewood) inside the Unfired Clay Cooking Pit and then 4 [Small Bundles of Stick](Stick-Bundles) on top.
+Completed unfired Clay cooking pit will start drying. Drying time depends environmental humidity which can be affected by nearby firepit.
 
-At last, set the Unfired Clay Cooking Pit on fire. After 12 hours, the Clay Lined Cooking Pit will be ready.
+Completely dried Clay lined Cooking Pit is ready for use.
 
 ### Usage
 
