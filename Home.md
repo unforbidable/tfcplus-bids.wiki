@@ -104,6 +104,7 @@ enabling more advanced [Kilns](Kiln)
 * [Hide Vessel](Hide-Vessel)
 * [Cooking Pit](Cooking-Pit)
 * [Heating Stones](Heating-Stones)
+* [Glue](Glue)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
