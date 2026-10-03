@@ -15,7 +15,7 @@ Liquid glue will solidify when cooled down for storage and to be melted again la
 Glue has the following usage:
 
 * Hafting composite [Flint](Flint) tools and weapons
-* Coomposite Bow
+* Composite Bow construction
 
 To apply glue to an item, place the item into a Cooking Pot containing liquid glue.
 
