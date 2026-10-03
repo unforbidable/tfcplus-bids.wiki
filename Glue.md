@@ -6,11 +6,13 @@ Glue is a sticky component used for hafting and sealing.
 
 Hide Glue is made by boiling Hide Scraps or Ruined Hide Scraps in fresh water in a [Cooking Pot](Cooking-Pot).
 
-Pitch Glue is made by rendering Resin into Pitch and the mixing it with pieces of solid Wax while it is melted.
+Pitch Glue is made by rendering Resin into Pitch and then the mixing it with solid Wax while it is melted. For each 50mB of Pitch, 1 piece of Wax is needed.
 
-Liquid glue will solidify when cooled down and to be melted again later.
+Liquid glue will solidify when cooled down for storage and to be melted again later.
 
 ### Usage
+
+Glue is used to haft [Flint](Flintknapping) tools.
 
 To apply glue to an item, place the item into a Cooking Pot containing liquid glue.
 
