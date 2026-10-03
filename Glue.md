@@ -12,8 +12,11 @@ Liquid glue will solidify when cooled down for storage and to be melted again la
 
 ### Usage
 
-Glue is used to haft [Flint](Flintknapping) tools.
+Glue has the following usage:
+
+* Hafting composite [Flint](Flint) tools and weapons
+* Coomposite Bow
 
 To apply glue to an item, place the item into a Cooking Pot containing liquid glue.
 
-Different items may require different amount of glue. 
+Different items may require different amount of glue.
