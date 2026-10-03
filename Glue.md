@@ -4,7 +4,7 @@ Glue is a sticky component used for hafting and sealing.
 
 ### Recipe
 
-Hide Glue is made by boiling Hide Scraps or Ruined Hide Scraps in fresh water in a [Cooking Pot](Cooking-Pot).
+Hide Glue is made by boiling [Hide](More-Hide) Scraps or Ruined Hide Scraps in fresh water in a [Cooking Pot](Cooking-Pot).
 
 Pitch Glue is made by rendering Resin into Pitch and then the mixing it with solid Wax while it is melted. For each 50mB of Pitch, 1 piece of Wax is needed.
 
