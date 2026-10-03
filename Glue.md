@@ -20,3 +20,8 @@ Glue has the following usage:
 To apply glue to an item, place the item into a Cooking Pot containing liquid glue.
 
 Different items may require different amount of glue.
+
+### Notes
+
+* Liquid wax solidifies in a Cooking Pot removed from a heat source into 1 Wax item per 50 mB of liquid wax.
+* Liquid pitch solidifies in a Cooking Pot removed from a heat source into 1 Solidified Pitch item per 50 mB of pitch.
