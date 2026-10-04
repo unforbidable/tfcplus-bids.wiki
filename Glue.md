@@ -16,10 +16,11 @@ Liquid glue will solidify when cooled down for storage and to be melted again la
 
 Hide Glue has the following usage:
 
-* Composite Bow construction
+* Composite Bow limb binding
 
 Pitch Glue has the following usage:
 
+* Composite Bow finish
 * Hafting composite [Flint](Flint) tools and weapons
 * Sealing a Waterskin
 * Coracle construction _Coming soon!_
