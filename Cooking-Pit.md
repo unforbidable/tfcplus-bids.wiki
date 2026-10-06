@@ -12,7 +12,7 @@ To construct a Cooking Pit a hole in the ground needs to be lined with an insula
 | Lining | Required Material | Construction Time | Capacity | Notes |
 |---|---|---|---|---|
 | Hide | Hide Bag (reusable) | Instant | 2000 | Only Fresh Water |
-| Clay | 25 balls of clay, Firewood | Several hours | 5000 | Any fluid |
+| Clay | 25 balls of clay | Several hours | 5000 | Any fluid |
 
 While hide lined Cooking pit allows quick fresh water boiling, such as wet-rendering fats and making glue, a clay lined Cooking pit can function as an earth vat type container used to process material in any fluid including liming and tanning hides.
 
@@ -26,7 +26,7 @@ When a hide lined Cooking Pit is deconstructed, any fresh water inside is spille
 
 #### Clay Lining
 
-To create a clay lined Cooking Pit, dig a hole in the ground and the Right click each of the 5 sides of the pit, starting at the bottom, while sneaking and holding 5 balls of clay each (25 balls of clay total). The hole becomes an Unfired Clay Cooking Pit.
+To create a clay lined Cooking Pit, dig a hole in the ground and the Right click the bottom while sneaking and holding 25 balls of clay. The hole becomes a drying Clay Cooking Pit.
 
 Completed unfired Clay cooking pit will start drying. Drying time depends environmental humidity which can be affected by nearby firepit.
 
