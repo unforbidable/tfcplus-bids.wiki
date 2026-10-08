@@ -120,7 +120,9 @@ If the recipe can be instantly completed, the output item is immediately returne
 | Output Item | Input Item| Input Liquid | Heat | Time |
 |---|---|---|---|---|
 | Torch | Stick | Pitch 50 mB | n/a | Instant |
-| Unfinished Waterskin | Leather Bag | Pitch 250 mB | n/a | 1/10 hour |
+| Unfinished Waterskin | Leather Bag | [Pitch Glue](Glue) 250 mB | n/a | 1/10 hour |
+| Unfinished Composite Bow (Glued) | Unfinished Composite Bow (Extended) | [Hide Glue](Glue) 250 mB | n/a | 1/10 hour |
+| Unstrung Composite Bow | Unfinished Composite Bow (Tied) | [Pitch Glue](Glue) 250 mB | n/a | 1/10 hour |
 | Candle | String | Wax 200 mB | n/a | Instant |
 | Candle | String | Tallow 200 mB | n/a | Instant |
 
@@ -151,7 +153,7 @@ When making cheese, a non diary food item can be added for infusion as the input
 
 Melting recipes consume solid input items to craft a new liquid. 
 
-| Output Liquid | Input Item| Heat | Time |
+| Output Liquid | Input Item | Heat | Time |
 |---|---|---|---|
 | Pitch 500 mB | Resin 1x | LOW-HIGH | 3/4 hour |
 | Wax 300 mB | Empty honeycomn 1x | LOW-HIGH | 3/4 hour |
