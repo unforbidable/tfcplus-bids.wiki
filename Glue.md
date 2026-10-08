@@ -23,7 +23,7 @@ Pitch Glue has the following usage:
 * Composite Bow finish
 * Composite [Flint](Flint) tool and weapon hafting
 * Waterskin sealing
-* Coracle construction _Coming soon!_
+* Coracle construction (_Coming soon!_)
 
 To apply glue to an item, place the item into a Cooking Pot containing liquid glue.
 
