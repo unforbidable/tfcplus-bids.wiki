@@ -16,7 +16,7 @@ Liquid glue will solidify when cooled down for storage and to be melted again la
 
 Hide Glue has the following usage:
 
-* Composite Bow limb binding
+* Composite Bow limb attachment
 
 Pitch Glue has the following usage:
 
