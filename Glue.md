@@ -8,7 +8,7 @@ Hide Glue is made by boiling [Hide](More-Hides) Scraps or Ruined Hide Scraps in 
 
 Pitch Glue is made by rendering Resin into Pitch and then mixing it with solid Wax while it is melted. For each 50mB of Pitch,  which is equivalent to 1 piece of Resin, 1 piece of Wax is needed, producing 50 mB of glue.
 
-Tallow can be used instead of Wax at the ratio of 1 oz for Tallow each 50 mB of Pitch, to make Pitch Glue.
+Tallow can be used instead of Wax at the ratio of 1 oz of Tallow for each 50 mB of Pitch to make Pitch Glue.
 
 Liquid glue will solidify when cooled down for storage and to be melted again later.
 
