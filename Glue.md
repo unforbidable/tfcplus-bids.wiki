@@ -10,7 +10,7 @@ Pitch Glue is made by rendering Resin into Pitch and then mixing it with solid W
 
 Tallow can be used instead of Wax at the ratio of 1 oz of Tallow for each 50 mB of Pitch to make Pitch Glue.
 
-Liquid glue will solidify when cooled down for storage and to be melted again later.
+Liquid glue will solidify when cooled down for storage and to be melted again when needed later.
 
 ### Usage
 
