@@ -18,7 +18,7 @@ Content is organized by technological age when it becomes relevant.
 
 #### Paleolithic
 
-* [Flint Knapping](Flint) to replace TFC stone tools using rocks as hammerstones, [Billet](Billet) and [Pressure Flaker](Pressure-Flaker)
+* [Flint Knapping](Flint) to replace TFC stone tools using rocks as hammerstones, antler [Billet](Billet) and bone [Pressure Flaker](Pressure-Flaker)
 * [Hand Axe](Hand-Axe) as the very first tool
 * Enhanced [Firepit](Firepit) and Straw [Tinder](Tinder) with [Fire Plow](Firestarter) as the basic fire starter
 * Basic [Woodworking](Woodworking) can be used to craft wooden spears, [Digging Stick](Digging-Stick) and [Wooden Shovel](Shovel)
