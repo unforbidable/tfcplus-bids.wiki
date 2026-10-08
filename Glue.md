@@ -21,9 +21,9 @@ Hide Glue has the following usage:
 Pitch Glue has the following usage:
 
 * Composite Bow finish
-* Composite [Flint](Flint) tool and weapon hafting
 * Waterskin sealing
-* Coracle construction (_Coming soon!_)
+* Composite [Flint](Flint) tool and weapon hafting (_Coming soon_)
+* Coracle construction (_Coming soon_)
 
 To apply glue to an item, place the item into a Cooking Pot containing liquid glue.
 
