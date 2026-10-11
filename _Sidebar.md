@@ -59,7 +59,9 @@ Devices -
 [Processing Surface](Processing-Surface),
 [Decorative Surface](Decorative-Surface),
 [Soaking Surface](Soaking-Surface),
-[Drying Surface](Drying-Surface)
+[Drying Surface](Drying-Surface),
+[Drying Frame](Drying-Frame),
+[Cooking Pit](Cooking-Pit)
 
 Liquid Containers - 
 [Drinking Glass](Drinking-Glass),
@@ -67,7 +69,8 @@ Liquid Containers -
 [Glass Jug](Drinking-Glass),
 [Clay Mug](Clay-Mug),
 [Birch Bark Cup](Birch-Bark-Sheet),
-[Pail](Pail)
+[Pail](Pail),
+[Hide Vessel](Hide-Vessel)
 
 Building Blocks - 
 [Mud Brick Chimney](Mud-brick-Chimney),
@@ -108,12 +111,15 @@ Materials -
 [Wood Ash Lye](Soap#wood-ash-lye),
 [Soap](Soap),
 [Linseed Oil](Edible-Seeds#flax),
-[Tinder](Tinder)
+[Tinder](Tinder),
+[Flint](Flint),
+[Glue](Glue)
 
 World Gen -
 [Aquifer](Aquifer),
 [More Crops](More-Crops),
-[Nettle](Nettle)
+[Nettle](Nettle),
+[Fern](Fern)
 
 Crafting -
 [Woodworking](Woodworking)
