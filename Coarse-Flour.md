@@ -17,3 +17,4 @@ Mixing Coarse Flour with Fresh Water in a [Cooking Pot](Cooking-Pot) produces Fl
 ### Future Features
 
 * It will be possible to create Coarse Flour with the TFC quern as well by using a rougher millstone. 
+* Coarse flour can be produced on a [Processing Surface](Processing-Surface) as well but it is much slower.
