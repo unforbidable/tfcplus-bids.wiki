@@ -35,6 +35,8 @@ Content is organized by technological age when it becomes relevant.
 #### Mesolithic
 
 * Stone [Composite Tools](Composite-Tools) using binding
+* Use a [Hide Vessel](Hide-Vessel) to transfer fresh water and boil food in a [Cooking Pit](Cooking-Pit) using [Heating Stones](Heating-Stones) and more
+* Make [Glue](Glue)
 * Extended [Drying Rack](Drying-Rack) using binding
 * [Adze](Adze) for [Block Carving](Carving), peeling bark and more
 * [Wood Pile](Wood-Pile) for wood storage and more 
@@ -101,10 +103,6 @@ enabling more advanced [Kilns](Kiln)
 * [Masonry](Masonry)
 * [Basketwork](Basketwork)
 * [Coarse Pottery](Coarse-Pottery)
-* [Hide Vessel](Hide-Vessel)
-* [Cooking Pit](Cooking-Pit)
-* [Heating Stones](Heating-Stones)
-* [Glue](Glue)
 
 ### Discontinued features
 * [~~Fluid Mixing~~](Fluid-Mixing)
