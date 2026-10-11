@@ -4,9 +4,7 @@ Unshaped dough is a mixture of flour and water that has not yet been formed into
 
 ### Recipe
 
-Combine any flour and a large bowl of water to make Unshaped dough.
-
-![image](https://github.com/user-attachments/assets/8b360248-a466-400b-894a-c13c088347a4)
+Combine any flour with fresh water in a [Cooking Pot](Cooking-Pot) to make Unshaped dough.
 
 Only flour that has been ground using a TFC rotary quern can make Unshaped dough. [Coarse Flour](Coarse-Flour) crushed using [Saddle Quern](Saddle-Quern) can only produce Flatbread dough.
 
