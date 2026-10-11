@@ -16,7 +16,9 @@ Tools -
 [Primitive Rope Maker](Primitive-Rope-Maker),
 [Wooden Mallet](Wooden-Mallet),
 [Scutching Knife](Scutching-Knife),
-[Firestarters](Firestarter)
+[Firestarters](Firestarter),
+[Wooden Shovel](Shovel),
+[Digging Stick](Digging-Stick)
 
 Equipment -
 [Birch Bark Bag](Birch-Bark-Sheet),
@@ -60,7 +62,7 @@ Devices -
 [Decorative Surface](Decorative-Surface),
 [Soaking Surface](Soaking-Surface),
 [Drying Surface](Drying-Surface),
-[Drying Frame](Drying-Frame),
+[Drying Pegs](Drying-Pegs),
 [Cooking Pit](Cooking-Pit)
 
 Liquid Containers - 
@@ -119,7 +121,7 @@ World Gen -
 [Aquifer](Aquifer),
 [More Crops](More-Crops),
 [Nettle](Nettle),
-[Fern](Fern)
+[Bracken Fern](Bracken-Fern)
 
 Crafting -
 [Woodworking](Woodworking)
