@@ -33,7 +33,7 @@ Different items may require different amount of glue.
 
 _Coming soon!_
 
-Create a Glue stick buy placing a stick into a Cooking Pot containing liquid Glue.
+Create a Glue stick by placing a stick into a Cooking Pot containing liquid Glue.
 
 Alternatively, combine a stick and a piece of solidified glue in the crafting grid.
 
