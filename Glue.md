@@ -37,9 +37,7 @@ Create a Glue stick by placing a stick into a Cooking Pot containing liquid Glue
 
 Alternatively, combine a stick and a piece of solidified glue in the crafting grid.
 
-A stick can hold up to 250 mB of Glue, which is equal to 5 pieces of Glue.
-
-A glue stick is used in recipes to craft a composite tool.
+A stick can hold up to 250 mB of Glue, which is equal to 5 pieces of Glue. A glue stick is used in recipes to craft composite tools. Glue can be consumed partially.
 
 ### Notes
 
