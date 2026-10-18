@@ -121,4 +121,5 @@ The following items can be carved from a bone:
 
 ### Notes
 
+* [Flint](Flint) knapping is based on Woodworking.
 * [Sawmill](Sawmill) will produce 8 lumber per log.
