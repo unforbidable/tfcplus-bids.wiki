@@ -29,6 +29,18 @@ To apply glue to an item, place the item into a Cooking Pot containing liquid gl
 
 Different items may require different amount of glue.
 
+### Glue Stick
+
+_Coming soon!_
+
+Create a Glue stick buy placing a stick into a Cooking Pot containing liquid Glue.
+
+Alternatively, combine a stick and a piece of solidified glue in the crafting grid.
+
+A stick can hold up to 250 mB of Glue, which is equal to 5 pieces of Glue.
+
+A glue stick is used in recipes to craft a composite tool.
+
 ### Notes
 
 * Liquid wax solidifies in a Cooking Pot removed from a heat source into 1 Wax item per 50 mB of liquid wax.
