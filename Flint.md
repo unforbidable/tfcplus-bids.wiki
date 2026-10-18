@@ -48,12 +48,12 @@ Flint core can be shaped into several products:
 * Flint [Hand Axe](Hand-Axe)
 * Flint Knife Blade
 * Flint Axe Head (_coming soon_)
-* Flint Adze Head (_coming soon_)
+* Flint [Adze](Adze) Head (_coming soon_)
 * Flint Javelin Head (_coming soon_)
 
 Flint flake can be shaped into following products:
 
-* Flint Drill Head (_coming soon_)
+* Flint [Drill](Drill) Head (_coming soon_)
 * Flint Arrowhead (_coming soon_)
 
 ### Composite Tools
