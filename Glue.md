@@ -37,7 +37,7 @@ Create a warm Glue stick by placing a stick into a Cooking Pot containing liquid
 
 A warm Glue stick is used in recipes to craft composite tools. Depending on the recipe, glue can be consumed partially from the stick, or in its entirety.
 
-After a while, a warm Glue stick will cool down and it will need to be heated up again. 
+After a while, a warm Glue stick will cool down and it will need to be heated up again. Solidified glue stick can be heated in the Cooking Pot containing fresh water or directly in the firepit.
 
 ### Notes
 
